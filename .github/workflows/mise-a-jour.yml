@@ -1,0 +1,47 @@
+name: Mise à jour des données
+
+on:
+  schedule:
+    # Tous les jours à 4 h 30 UTC (5 h 30 à Paris en hiver, 6 h 30 en été)
+    - cron: "30 4 * * *"
+  # Permet aussi de lancer le robot à la main depuis l'onglet « Actions »
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mise-a-jour
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Télécharger l'open data de l'Assemblée nationale
+        run: |
+          mkdir -p tmp/scrutins tmp/organes tmp/agenda
+          curl -fsSL -o tmp/scrutins.zip "https://data.assemblee-nationale.fr/static/openData/repository/17/loi/scrutins/Scrutins.json.zip" \
+            && unzip -q -o tmp/scrutins.zip -d tmp/scrutins || echo "Scrutins indisponibles aujourd'hui"
+          curl -fsSL -o tmp/organes.zip "https://data.assemblee-nationale.fr/static/openData/repository/17/amo/deputes_actifs_mandats_actifs_organes/AMO10_deputes_actifs_mandats_actifs_organes.json.zip" \
+            && unzip -q -o tmp/organes.zip -d tmp/organes || echo "Liste des groupes indisponible aujourd'hui"
+          curl -fsSL -o tmp/agenda.zip "https://data.assemblee-nationale.fr/static/openData/repository/17/vp/reunions/Agenda.json.zip" \
+            && unzip -q -o tmp/agenda.zip -d tmp/agenda || echo "Agenda indisponible aujourd'hui"
+
+      - name: Mettre à jour data/data.json
+        run: node scripts/update.mjs
+
+      - name: Enregistrer les nouvelles données
+        run: |
+          git config user.name "civitas-robot"
+          git config user.email "civitas-robot@users.noreply.github.com"
+          git add data/data.json data/deputes.json 2>/dev/null || git add data/data.json
+          git diff --cached --quiet || git commit -m "Mise à jour des données du $(date -u +%Y-%m-%d)"
+          git push
