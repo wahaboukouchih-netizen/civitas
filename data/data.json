@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:13:34.277Z",
+ "updated": "2026-11-30T15:58:20.820Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -5333,7 +5333,7 @@
    "type": "scrutin public ordinaire",
    "cat": "International",
    "res": true,
-   "title": "L'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+   "title": "L'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
    "p": 25,
    "c": 0,
    "a": 14,
@@ -5423,7 +5423,7 @@
    "type": "scrutin public ordinaire",
    "cat": "International",
    "res": true,
-   "title": "L'amendement n° 8 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+   "title": "L'amendement n° 8 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
    "p": 13,
    "c": 5,
    "a": 20,
@@ -5513,7 +5513,7 @@
    "type": "scrutin public ordinaire",
    "cat": "International",
    "res": true,
-   "title": "L'amendement n° 7 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+   "title": "L'amendement n° 7 de la commission des affaires étrangères à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
    "p": 10,
    "c": 5,
    "a": 20,
@@ -5591,7 +5591,7 @@
    "type": "scrutin public ordinaire",
    "cat": "International",
    "res": true,
-   "title": "L'amendement n° 4 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+   "title": "L'amendement n° 4 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
    "p": 28,
    "c": 3,
    "a": 6,
@@ -5675,7 +5675,7 @@
    "type": "scrutin public ordinaire",
    "cat": "International",
    "res": true,
-   "title": "L'amendement n° 3 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+   "title": "L'amendement n° 3 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
    "p": 13,
    "c": 1,
    "a": 23,
@@ -5759,7 +5759,7 @@
    "type": "scrutin public ordinaire",
    "cat": "International",
    "res": true,
-   "title": "L'amendement n° 2 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+   "title": "L'amendement n° 2 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
    "p": 15,
    "c": 0,
    "a": 22,
@@ -5843,7 +5843,7 @@
    "type": "scrutin public ordinaire",
    "cat": "International",
    "res": true,
-   "title": "L'amendement n° 1 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations aux systèmes d'armes autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
+   "title": "L'amendement n° 1 de M. Saintoul à l'article unique de la proposition de résolution européenne en faveur d'un traité juridiquement contraignant prévoyant des interdictions et des réglementations concernant les systèmes d'armes létales autonomes et de l'élaboration d'une position commune européenne sur ce sujet",
    "p": 10,
    "c": 1,
    "a": 24,
@@ -7722,6 +7722,48 @@
  ],
  "news": [
   {
+   "iso": "2026-11-30T15:21:18.000Z",
+   "src": "LCP",
+   "t": "Pensions alimentaires: un texte instaurant une majoration en cas de non-respect du droit de visite et d'hébergement examiné par les députés",
+   "u": "https://lcp.fr/actualites/pensions-alimentaires-un-texte-instaurant-une-majoration-en-cas-de-non-respect-du-droit",
+   "tag": "Social"
+  },
+  {
+   "iso": "2026-11-30T14:57:20.000Z",
+   "src": "LCP",
+   "t": "Financement libyen de la campagne de 2007: Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
+   "u": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-11-30T11:44:24.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: de quoi vont parler Attal, Philippe, Retailleau et Lisnard autour de Larcher ce lundi soir?",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-de-quoi-vont-parler-attal-philippe-retailleau-et-lisnard-autour-de",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-11-30T10:39:44.000Z",
+   "src": "LCP",
+   "t": "Procès pour apologie du terrorisme: Rima Hassan condamnée à six mois de prison avec sursis",
+   "u": "https://lcp.fr/actualites/proces-pour-apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec",
+   "tag": "Sécurité et justice"
+  },
+  {
+   "iso": "2026-11-30T09:41:06.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
+   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-11-30T08:13:58.000Z",
+   "src": "LCP",
+   "t": "\"Vague patriote\" ou \"mauvaise nouvelle\": les réactions françaises à la victoire de la droite et de l'extrême droite en Espagne",
+   "u": "https://lcp.fr/actualites/vague-patriote-ou-mauvaise-nouvelle-les-reactions-francaises-a-la-victoire-de-la-droite",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-11-29T17:05:55.000Z",
    "src": "LCP",
    "t": "Retour en prison ou maintien en liberté? Les scénarios pour Nicolas Sarkozy à l’issue de son procès en appel",
@@ -7958,48 +8000,6 @@
    "t": "Accord électoral entre Génération.s et LFI : Sophie Taillé-Polian dénonce \"une stratégie perdante\"",
    "u": "https://lcp.fr/actualites/accord-electoral-entre-generations-et-lfi-sophie-taille-polian-denonce-une-strategie",
    "tag": "Institutions"
-  },
-  {
-   "iso": "2026-11-24T19:56:48.000Z",
-   "src": "LCP",
-   "t": "Le Parlement entérine le projet de loi qui procède aux derniers ajustements budgétaires de 2026",
-   "u": "https://lcp.fr/actualites/le-parlement-enterine-le-projet-de-loi-qui-procede-aux-derniers-ajustements-budgetaires",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-24T19:05:11.000Z",
-   "src": "LCP",
-   "t": "Constitution: comment le député Pouria Amirshahi veut provoquer le débat contre les référendums promis par Marine Le Pen",
-   "u": "https://lcp.fr/actualites/constitution-comment-le-depute-pouria-amirshahi-veut-provoquer-le-debat-contre-les",
-   "tag": "Institutions"
-  },
-  {
-   "iso": "2026-11-24T17:48:18.000Z",
-   "src": "LCP",
-   "t": "\"Une forfaiture\": une députée dénonce la venue de deux talibans en France",
-   "u": "https://lcp.fr/actualites/une-forfaiture-une-deputee-denonce-la-venue-de-deux-talibans-en-france-445575",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-24T17:02:59.000Z",
-   "src": "LCP",
-   "t": "Logement: les députés adoptent une version du projet de loi réautorisant, à ce stade, la location des passoires thermiques",
-   "u": "https://lcp.fr/actualites/logement-les-deputes-adoptent-une-version-du-projet-de-loi-reautorisant-a-ce-stade-la",
-   "tag": "Logement"
-  },
-  {
-   "iso": "2026-11-24T16:30:30.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: pourquoi autant de maires refusent de donner leur parrainage à un candidat",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-pourquoi-autant-de-maires-refusent-de-donner-leur-parrainage-a-un",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-11-24T11:21:00.000Z",
-   "src": "LCP",
-   "t": "\"Éradiquer le cancer du col de l'utérus\": Édouard Philippe veut rendre obligatoire la vaccination contre le papillomavirus",
-   "u": "https://lcp.fr/actualites/eradiquer-le-cancer-du-col-de-l-uterus-edouard-philippe-veut-rendre-obligatoire-la",
-   "tag": "Politique"
   }
  ],
  "agenda": [
