@@ -1,0 +1,453 @@
+{
+ "updated": "2026-11-29T21:00:00.000Z",
+ "status": {
+  "an": "ok",
+  "eu": "ok",
+  "news": "ok"
+ },
+ "an": [
+  {
+   "id": "an-10168",
+   "inst": "AN",
+   "n": 10168,
+   "date": "2026-11-26",
+   "cat": "Santé",
+   "res": true,
+   "title": "Proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales — vote sur l'ensemble (1re lecture)",
+   "p": 180,
+   "c": 0,
+   "a": 5,
+   "votants": 185,
+   "maj": 91,
+   "brief": "Le texte permet de rouvrir une pharmacie dans une commune qui a perdu sa dernière officine, si elle compte au moins 2 500 habitants ou si elle accueille une maison ou un centre de santé avec au moins un médecin. Une pharmacie ainsi créée ne pourra pas quitter la commune pendant au moins dix ans. Texte déposé par le groupe Droite républicaine.",
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10168"
+    ],
+    [
+     "Dossier législatif",
+     "https://www.assemblee-nationale.fr/dyn/17/dossiers/_maintenir_les_pharmacies_existantes_dans_les_communes_rurales_17e"
+    ]
+   ],
+   "groups": [
+    [
+     "Rassemblement National",
+     37,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     21,
+     0,
+     4
+    ],
+    [
+     "La France insoumise",
+     37,
+     0,
+     0
+    ],
+    [
+     "Socialistes",
+     11,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     30,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     14,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     7,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     7,
+     0,
+     0
+    ],
+    [
+     "LIOT",
+     5,
+     0,
+     1
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     8,
+     0,
+     0
+    ],
+    [
+     "UDR",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrits",
+     1,
+     0,
+     0
+    ]
+   ],
+   "manual": true
+  },
+  {
+   "id": "an-10161",
+   "inst": "AN",
+   "n": 10161,
+   "date": "2026-11-26",
+   "cat": "Santé",
+   "res": true,
+   "title": "Article 3 — proposition de loi sur les pharmacies dans les communes rurales",
+   "p": 137,
+   "c": 1,
+   "a": 7,
+   "brief": "Vote sur l'article 3 du texte sur les pharmacies rurales, adopté avant le vote sur l'ensemble.",
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10161"
+    ],
+    [
+     "Dossier législatif",
+     "https://www.assemblee-nationale.fr/dyn/17/dossiers/_maintenir_les_pharmacies_existantes_dans_les_communes_rurales_17e"
+    ]
+   ],
+   "manual": true
+  },
+  {
+   "id": "an-10167",
+   "inst": "AN",
+   "n": 10167,
+   "date": "2026-11-26",
+   "cat": "Santé",
+   "res": false,
+   "title": "Amendement n° 36 de Mme Voynet — proposition de loi sur les pharmacies dans les communes rurales",
+   "p": 61,
+   "c": 105,
+   "a": 2,
+   "brief": "Amendement proposé au texte sur les pharmacies rurales. Il n'a pas été adopté. Le détail de ce qu'il proposait figure dans le texte de l'amendement.",
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10167"
+    ],
+    [
+     "Texte de l'amendement",
+     "https://www.assemblee-nationale.fr/dyn/17/amendements/3478/AN/36"
+    ]
+   ],
+   "manual": true
+  },
+  {
+   "id": "an-10170",
+   "inst": "AN",
+   "n": 10170,
+   "date": "2026-11-26",
+   "cat": "Social",
+   "res": false,
+   "title": "Amendements de suppression de l'article unique (n° 8 de Mme Allemand et identiques) — proposition de loi visant à suspendre les prestations sociales des fraudeurs récidivistes",
+   "p": 62,
+   "c": 65,
+   "a": 0,
+   "brief": "Ces amendements proposaient de supprimer l'article unique du texte, ce qui revenait à le vider de son contenu. Ils ont été rejetés de 3 voix.",
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10170"
+    ],
+    [
+     "Texte de l'amendement n° 8",
+     "https://www.assemblee-nationale.fr/dyn/17/amendements/3334/AN/8"
+    ]
+   ],
+   "manual": true
+  },
+  {
+   "id": "an-10171",
+   "inst": "AN",
+   "n": 10171,
+   "date": "2026-11-26",
+   "cat": "Social",
+   "res": true,
+   "title": "Amendement n° 1 de M. Ray — proposition de loi visant à suspendre les prestations sociales des fraudeurs récidivistes",
+   "p": 65,
+   "c": 58,
+   "a": 0,
+   "brief": "Amendement adopté sur le texte relatif aux fraudeurs récidivistes. Son contenu exact figure dans le texte de l'amendement.",
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10171"
+    ],
+    [
+     "Texte de l'amendement",
+     "https://www.assemblee-nationale.fr/dyn/17/amendements/3334/AN/1"
+    ]
+   ],
+   "manual": true
+  },
+  {
+   "id": "an-10172",
+   "inst": "AN",
+   "n": 10172,
+   "date": "2026-11-26",
+   "cat": "Social",
+   "res": false,
+   "title": "Amendement n° 48 de Mme K/Bidi — proposition de loi visant à suspendre les prestations sociales des fraudeurs récidivistes",
+   "p": 59,
+   "c": 66,
+   "a": 0,
+   "brief": "Amendement rejeté sur le texte relatif aux fraudeurs récidivistes. Son contenu exact figure dans le texte de l'amendement.",
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10172"
+    ],
+    [
+     "Texte de l'amendement",
+     "https://www.assemblee-nationale.fr/dyn/17/amendements/3334/AN/48"
+    ]
+   ],
+   "manual": true
+  },
+  {
+   "id": "an-10175",
+   "inst": "AN",
+   "n": 10175,
+   "date": "2026-11-26",
+   "cat": "Procédure",
+   "res": true,
+   "title": "Demande de suspension de séance de M. Boyard (article 58) — proposition de loi limitant le versement du RSA à deux ans pour les personnes aptes au travail",
+   "p": 45,
+   "c": 31,
+   "a": 0,
+   "brief": "Vote de procédure : il porte sur une suspension de la séance, pas sur le fond du texte sur le RSA.",
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10175"
+    ]
+   ],
+   "manual": true
+  }
+ ],
+ "eu": [
+  {
+   "id": "eu-200559",
+   "inst": "EU",
+   "date": "2026-11-25",
+   "cat": "International",
+   "res": true,
+   "title": "Accords UE-Suisse : paquet global pour consolider et étendre les relations bilatérales",
+   "p": 584,
+   "c": 13,
+   "a": 60,
+   "fr": [
+    65,
+    0,
+    6
+   ],
+   "brief": "Les eurodéputés ont approuvé l'ensemble d'accords entre l'Union européenne et la Suisse.",
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/200559"
+    ]
+   ],
+   "manual": true,
+   "lang": "fr",
+   "status": "ADOPTED"
+  },
+  {
+   "id": "eu-200563",
+   "inst": "EU",
+   "date": "2026-11-25",
+   "cat": "Santé",
+   "res": true,
+   "title": "Approvisionnement en médicaments critiques : cadre pour renforcer leur disponibilité",
+   "p": 592,
+   "c": 35,
+   "a": 30,
+   "fr": [
+    68,
+    0,
+    0
+   ],
+   "brief": "Texte visant à sécuriser l'approvisionnement en médicaments critiques et l'accès aux médicaments d'intérêt commun dans l'Union.",
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/200563"
+    ]
+   ],
+   "manual": true,
+   "lang": "fr",
+   "status": "ADOPTED"
+  },
+  {
+   "id": "eu-200537",
+   "inst": "EU",
+   "date": "2026-11-25",
+   "cat": "Institutions",
+   "res": true,
+   "title": "Règlement intérieur : vote par procuration pendant la grossesse et après l'accouchement",
+   "p": 627,
+   "c": 25,
+   "a": 5,
+   "fr": [
+    68,
+    2,
+    0
+   ],
+   "brief": "Modification du règlement du Parlement pour permettre aux eurodéputées de voter par procuration pendant leur grossesse et juste après l'accouchement.",
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/200537"
+    ]
+   ],
+   "manual": true,
+   "lang": "fr",
+   "status": "ADOPTED"
+  },
+  {
+   "id": "eu-201499",
+   "inst": "EU",
+   "date": "2026-11-26",
+   "cat": "Énergie",
+   "res": false,
+   "title": "Émissions de méthane dans le secteur de l'énergie : motion de rejet (am. 33) du report de certaines obligations",
+   "p": 136,
+   "c": 398,
+   "a": 61,
+   "fr": [
+    21,
+    47,
+    0
+   ],
+   "brief": "La motion proposait de rejeter le texte qui reporte certaines obligations de réduction du méthane. Elle a été rejetée.",
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201499"
+    ],
+    [
+     "Communiqué du Parlement européen",
+     "https://www.europarl.europa.eu/news/en/press-room/20261123IPR49035"
+    ]
+   ],
+   "manual": true,
+   "lang": "fr",
+   "status": "REJECTED"
+  }
+ ],
+ "news": [
+  {
+   "iso": "2026-11-29T18:00:00.000Z",
+   "src": "LCP",
+   "t": "Salles pleines et inflation : les insoumis face aux conséquences financières de la « dynamique » de Jean-Luc Mélenchon",
+   "u": "https://lcp.fr/actualites/salles-pleines-et-inflation-les-insoumis-face-aux-consequences-financieres-de-la",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-11-28T17:00:00.000Z",
+   "src": "LCP",
+   "t": "Budget 2027 : que sont les ordonnances et dans quels cas le gouvernement peut-il les utiliser ?",
+   "u": "https://lcp.fr/actualites/budget-2027-que-sont-les-ordonnances-et-dans-quels-cas-le-gouvernement-peut-il-les",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-11-27T16:00:00.000Z",
+   "src": "LCP",
+   "t": "Pouvoir d'achat, sécurité, aller-retour dans l'Hexagone : ce que promet Marine Le Pen aux outre-mer pour 2027",
+   "u": "https://lcp.fr/actualites/pouvoir-d-achat-securite-aller-retour-dans-l-hexagone-ce-que-promet-marine-le-pen-aux",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-11-27T15:00:00.000Z",
+   "src": "LCP",
+   "t": "Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
+   "u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-11-27T14:00:00.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027 : huit députés LR soutiennent David Lisnard",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-huit-deputes-lr-soutiennent-david-lisnard-446012",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-11-27T13:00:00.000Z",
+   "src": "Public Sénat",
+   "t": "De 15 à 20 sénateurs derrière David Lisnard : qui sont les soutiens du candidat Nouvelle Energie au Sénat ?",
+   "u": "https://www.publicsenat.fr/actualites/politique/de-15-a-20-senateurs-derriere-david-lisnard-qui-sont-les-soutiens-du-candidat-nouvelle-energie-au-senat",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-11-27T18:00:00.000Z",
+   "src": "LCP",
+   "t": "« Poursuivre l'esprit des purges » : Danielle Simonnet dénonce le refus de LFI de rencontrer ses anciens députés",
+   "u": "https://lcp.fr/actualites/poursuivre-l-esprit-des-purges-danielle-simonnet-denonce-le-refus-de-lfi-de-rencontrer",
+   "tag": "Partis"
+  },
+  {
+   "iso": "2026-11-27T17:00:00.000Z",
+   "src": "LCP",
+   "t": "« Vous humiliez l'Assemblée nationale » : la niche parlementaire des LR s'achève dans la discorde",
+   "u": "https://lcp.fr/actualites/vous-humiliez-l-assemblee-nationale-la-niche-parlementaire-des-lr-s-acheve-dans-la",
+   "tag": "Assemblée"
+  },
+  {
+   "iso": "2026-11-27T16:00:00.000Z",
+   "src": "Public Sénat",
+   "t": "Budget : le Sénat vote une baisse de la TVA pour relancer l'investissement locatif",
+   "u": "https://www.publicsenat.fr/actualites/parlementaire/budget-le-senat-vote-une-baisse-de-la-tva-pour-relancer-linvestissement-locatif",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-11-27T15:00:00.000Z",
+   "src": "Public Sénat",
+   "t": "La proposition de loi mettant fin au devoir conjugal en passe d'être définitivement adoptée par le Parlement",
+   "u": "https://www.publicsenat.fr/actualites/societe/la-proposition-de-loi-mettant-fin-au-devoir-conjugal-en-passe-detre-definitivement-adoptee-par-le-parlement",
+   "tag": "Société"
+  },
+  {
+   "iso": "2026-11-27T14:00:00.000Z",
+   "src": "Public Sénat",
+   "t": "Seniors : le gouvernement modifie le mode de calcul de l'Allocation personnalisée d'autonomie",
+   "u": "https://www.publicsenat.fr/actualites/economie/seniors-le-gouvernement-modifie-le-mode-de-calcul-de-lallocation-personnalisee-dautonomie",
+   "tag": "Gouvernement"
+  },
+  {
+   "iso": "2026-11-26T13:00:00.000Z",
+   "src": "LCP",
+   "t": "Pharmacies : les députés adoptent un texte pour assouplir les règles d'installation en milieu rural",
+   "u": "https://lcp.fr/actualites/pharmacies-les-deputes-adoptent-un-texte-pour-assouplir-les-regles-d-installation-en",
+   "tag": "Assemblée"
+  },
+  {
+   "iso": "2026-11-26T18:00:00.000Z",
+   "src": "LCP",
+   "t": "« Pas créer de doute et de trouble » : Emmanuel Macron recadre Teddy Riner sur l'aide à l'Ukraine",
+   "u": "https://lcp.fr/actualites/pas-creer-de-doute-et-de-trouble-emmanuel-macron-recadre-teddy-riner-sur-l-aide-a-l",
+   "tag": "International"
+  }
+ ]
+}
