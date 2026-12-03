@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:58:16.291Z",
+ "updated": "2026-12-03T04:08:12.669Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,5178 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10271",
+   "inst": "AN",
+   "n": 10271,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 114,
+   "c": 29,
+   "a": 5,
+   "votants": 148,
+   "maj": 72,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 114 voix pour, 29 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     45,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     16,
+     2,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     15,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     10,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     12,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     7,
+     2
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     15,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     6,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10271"
+    ]
+   ]
+  },
+  {
+   "id": "an-10270",
+   "inst": "AN",
+   "n": 10270,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 3 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 89,
+   "c": 19,
+   "a": 2,
+   "votants": 110,
+   "maj": 55,
+   "brief": "Vote sur un article du texte. Adopté par 89 voix pour, 19 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     37,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     11,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     9,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     7,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     15,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10270"
+    ]
+   ]
+  },
+  {
+   "id": "an-10269",
+   "inst": "AN",
+   "n": 10269,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'amendement n° 32 de M. Gernigon après l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 84,
+   "c": 13,
+   "a": 4,
+   "votants": 101,
+   "maj": 49,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 84 voix pour, 13 contre et 4 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     33,
+     1,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     11,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     1,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     7,
+     0,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     5,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     14,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     1,
+     2
+    ],
+    [
+     "Union des droites pour la République",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10269"
+    ]
+   ]
+  },
+  {
+   "id": "an-10268",
+   "inst": "AN",
+   "n": 10268,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 8 de M. Frappé après l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 49,
+   "c": 54,
+   "a": 4,
+   "votants": 107,
+   "maj": 52,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 49 voix pour, 54 contre et 4 abstentions. Écart serré : 5 voix.",
+   "groups": [
+    [
+     "Rassemblement National",
+     38,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     10,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     10,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     10,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     3,
+     3
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     7,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     3,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     7,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10268"
+    ]
+   ]
+  },
+  {
+   "id": "an-10267",
+   "inst": "AN",
+   "n": 10267,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 85,
+   "c": 17,
+   "a": 5,
+   "votants": 107,
+   "maj": 52,
+   "brief": "Vote sur un article du texte. Adopté par 85 voix pour, 17 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     38,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     9,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     10,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     9,
+     0,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     7,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     13,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     4,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10267"
+    ]
+   ]
+  },
+  {
+   "id": "an-10266",
+   "inst": "AN",
+   "n": 10266,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'amendement n° 23 de M. Gernigon à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 38,
+   "c": 17,
+   "a": 45,
+   "votants": 100,
+   "maj": 28,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 38 voix pour, 17 contre et 45 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     37
+    ],
+    [
+     "Ensemble pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     10,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     3
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     7,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     13,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     2
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10266"
+    ]
+   ]
+  },
+  {
+   "id": "an-10265",
+   "inst": "AN",
+   "n": 10265,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 3 de M. Pilato à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 20,
+   "c": 76,
+   "a": 2,
+   "votants": 98,
+   "maj": 49,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 20 voix pour, 76 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     36,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     7,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     10,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     6,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     6,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     7,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     1,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     12,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     2,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10265"
+    ]
+   ]
+  },
+  {
+   "id": "an-10264",
+   "inst": "AN",
+   "n": 10264,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 6 (rect.) de M. Frappé à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 39,
+   "c": 54,
+   "a": 0,
+   "votants": 93,
+   "maj": 47,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 39 voix pour, 54 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     37,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     11,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     6,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     6,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     6,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     3,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     12,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     2,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10264"
+    ]
+   ]
+  },
+  {
+   "id": "an-10263",
+   "inst": "AN",
+   "n": 10263,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 9 de M. Frappé à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 38,
+   "c": 41,
+   "a": 11,
+   "votants": 90,
+   "maj": 40,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 38 voix pour, 41 contre et 11 abstentions. Écart serré : 3 voix.",
+   "groups": [
+    [
+     "Rassemblement National",
+     37,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     1,
+     10
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     6,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     4,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     6,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     3,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     11,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     2,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10263"
+    ]
+   ]
+  },
+  {
+   "id": "an-10262",
+   "inst": "AN",
+   "n": 10262,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'amendement n° 7 de M. Frappé à l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 39,
+   "c": 36,
+   "a": 15,
+   "votants": 90,
+   "maj": 38,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 39 voix pour, 36 contre et 15 abstentions. Écart serré : 3 voix.",
+   "groups": [
+    [
+     "Rassemblement National",
+     37,
+     1,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     7,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     10
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     6,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     3,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     6,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     0,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     10,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10262"
+    ]
+   ]
+  },
+  {
+   "id": "an-10261",
+   "inst": "AN",
+   "n": 10261,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article premier de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 68,
+   "c": 16,
+   "a": 6,
+   "votants": 90,
+   "maj": 43,
+   "brief": "Vote sur un article du texte. Adopté par 68 voix pour, 16 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     38,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     6,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     1,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     1,
+     4
+    ],
+    [
+     "Droite Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     4,
+     0
+    ],
+    [
+     "Les Démocrates",
+     4,
+     0,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     12,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10261"
+    ]
+   ]
+  },
+  {
+   "id": "an-10260",
+   "inst": "AN",
+   "n": 10260,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 29 de M. Labaronne à l'article premier de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 7,
+   "c": 67,
+   "a": 14,
+   "votants": 88,
+   "maj": 38,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 7 voix pour, 67 contre et 14 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     38,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     9
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     0,
+     5
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     1,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     4,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     4,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     11,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     3,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     1,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10260"
+    ]
+   ]
+  },
+  {
+   "id": "an-10259",
+   "inst": "AN",
+   "n": 10259,
+   "date": "2026-12-02",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 1 de M. Pilato de suppression de l'article premier de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
+   "p": 18,
+   "c": 69,
+   "a": 2,
+   "votants": 89,
+   "maj": 44,
+   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 18 voix pour, 69 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     37,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     4,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     8,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     5,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     1,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     5,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     11,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     3,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     1,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10259"
+    ]
+   ]
+  },
+  {
+   "id": "an-10258",
+   "inst": "AN",
+   "n": 10258,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 160,
+   "c": 1,
+   "a": 1,
+   "votants": 162,
+   "maj": 81,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 160 voix pour, 1 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     45,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     21,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     20,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     17,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     19,
+     1,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     9,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     0,
+     1
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     4,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10258"
+    ]
+   ]
+  },
+  {
+   "id": "an-10257",
+   "inst": "AN",
+   "n": 10257,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 41 (rect.) de M. Blairy au titre de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 49,
+   "c": 96,
+   "a": 0,
+   "votants": 145,
+   "maj": 73,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 49 voix pour, 96 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     41,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     17,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     17,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     15,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     1,
+     15,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     9,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     8,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     10,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10257"
+    ]
+   ]
+  },
+  {
+   "id": "an-10256",
+   "inst": "AN",
+   "n": 10256,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 58 de M. Caron après l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 38,
+   "c": 98,
+   "a": 5,
+   "votants": 141,
+   "maj": 69,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 38 voix pour, 98 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     39,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     17,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     11,
+     0,
+     3
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     16,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     7,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     11,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     1
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10256"
+    ]
+   ]
+  },
+  {
+   "id": "an-10255",
+   "inst": "AN",
+   "n": 10255,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 56 de M. Saint-Martin après l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 43,
+   "c": 99,
+   "a": 1,
+   "votants": 143,
+   "maj": 72,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 43 voix pour, 99 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     40,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     17,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     16,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     1
+    ],
+    [
+     "Les Démocrates",
+     0,
+     7,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     11,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10255"
+    ]
+   ]
+  },
+  {
+   "id": "an-10254",
+   "inst": "AN",
+   "n": 10254,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 139,
+   "c": 3,
+   "a": 0,
+   "votants": 142,
+   "maj": 72,
+   "brief": "Vote sur un article du texte. Adopté par 139 voix pour, 3 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     38,
+     1,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     16,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     15,
+     1,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     7,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     11,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10254"
+    ]
+   ]
+  },
+  {
+   "id": "an-10253",
+   "inst": "AN",
+   "n": 10253,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 28 de M. Courbon à l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 45,
+   "c": 92,
+   "a": 1,
+   "votants": 138,
+   "maj": 69,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 45 voix pour, 92 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     38,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     15,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     15,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     6,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     11,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     0,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10253"
+    ]
+   ]
+  },
+  {
+   "id": "an-10252",
+   "inst": "AN",
+   "n": 10252,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 25 de M. Courbon à l'article 3 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 45,
+   "c": 95,
+   "a": 1,
+   "votants": 141,
+   "maj": 71,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 45 voix pour, 95 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     38,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     17,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     16,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     6,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     11,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     0,
+     1
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10252"
+    ]
+   ]
+  },
+  {
+   "id": "an-10251",
+   "inst": "AN",
+   "n": 10251,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 46 de M. Courbon après l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 25,
+   "c": 94,
+   "a": 15,
+   "votants": 134,
+   "maj": 60,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 94 contre et 15 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     39,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     15,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     13
+    ],
+    [
+     "Socialistes et apparentés",
+     14,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     16,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     5,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     9,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     2
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10251"
+    ]
+   ]
+  },
+  {
+   "id": "an-10250",
+   "inst": "AN",
+   "n": 10250,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 7 de M. Lam après l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 48,
+   "c": 81,
+   "a": 6,
+   "votants": 135,
+   "maj": 65,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 48 voix pour, 81 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     39,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     16,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     14,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     2,
+     11,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     4,
+     0,
+     5
+    ],
+    [
+     "Les Démocrates",
+     0,
+     6,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     11,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10250"
+    ]
+   ]
+  },
+  {
+   "id": "an-10249",
+   "inst": "AN",
+   "n": 10249,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 137,
+   "c": 3,
+   "a": 0,
+   "votants": 140,
+   "maj": 71,
+   "brief": "Vote sur un article du texte. Adopté par 137 voix pour, 3 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     42,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     14,
+     2,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     17,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     14,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     14,
+     1,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     6,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     5,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10249"
+    ]
+   ]
+  },
+  {
+   "id": "an-10248",
+   "inst": "AN",
+   "n": 10248,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 60 de M. Saint-Martin à l'article 2 de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 19,
+   "c": 108,
+   "a": 6,
+   "votants": 133,
+   "maj": 64,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 19 voix pour, 108 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     41,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     16,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     15,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     14,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     14,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     4
+    ],
+    [
+     "Les Démocrates",
+     1,
+     5,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     9,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     2
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10248"
+    ]
+   ]
+  },
+  {
+   "id": "an-10247",
+   "inst": "AN",
+   "n": 10247,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 44 de M. Pauget et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 56,
+   "c": 76,
+   "a": 5,
+   "votants": 137,
+   "maj": 67,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 56 voix pour, 76 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     39,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     16,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     18,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     5,
+     3
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     5,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     6,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10247"
+    ]
+   ]
+  },
+  {
+   "id": "an-10246",
+   "inst": "AN",
+   "n": 10246,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'amendement n° 9 de M. Lam et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 82,
+   "c": 51,
+   "a": 5,
+   "votants": 138,
+   "maj": 67,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 82 voix pour, 51 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     41,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     16,
+     2,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     18,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     14,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     7,
+     3,
+     4
+    ],
+    [
+     "Écologiste et Social",
+     7,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     5,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10246"
+    ]
+   ]
+  },
+  {
+   "id": "an-10245",
+   "inst": "AN",
+   "n": 10245,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 43 de M. Pauget et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 47,
+   "c": 76,
+   "a": 5,
+   "votants": 128,
+   "maj": 62,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 47 voix pour, 76 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     39,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     15,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     18,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     4,
+     5,
+     4
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     5,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     3,
+     7,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10245"
+    ]
+   ]
+  },
+  {
+   "id": "an-10244",
+   "inst": "AN",
+   "n": 10244,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 132,
+   "c": 1,
+   "a": 0,
+   "votants": 133,
+   "maj": 67,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 132 voix pour, 1 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     40,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     16,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     17,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     16,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     8,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10244"
+    ]
+   ]
+  },
+  {
+   "id": "an-10243",
+   "inst": "AN",
+   "n": 10243,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "Le sous-amendement n° 74 de M. Boucard à l'amendement n° 5 de M. Lam à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 126,
+   "c": 5,
+   "a": 0,
+   "votants": 131,
+   "maj": 66,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 126 voix pour, 5 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     40,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     16,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     4,
+     4,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10243"
+    ]
+   ]
+  },
+  {
+   "id": "an-10242",
+   "inst": "AN",
+   "n": 10242,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 115,
+   "c": 19,
+   "a": 0,
+   "votants": 134,
+   "maj": 68,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 115 voix pour, 19 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     42,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     16,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     17,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     15,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     8,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     4,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10242"
+    ]
+   ]
+  },
+  {
+   "id": "an-10241",
+   "inst": "AN",
+   "n": 10241,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "Le sous-amendement n° 83 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 25,
+   "c": 89,
+   "a": 16,
+   "votants": 130,
+   "maj": 58,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 89 contre et 16 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     41,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     8
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     17,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     2,
+     11,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     4,
+     1,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     7,
+     3
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     2
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10241"
+    ]
+   ]
+  },
+  {
+   "id": "an-10240",
+   "inst": "AN",
+   "n": 10240,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "Le sous-amendement n° 81 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 20,
+   "c": 113,
+   "a": 1,
+   "votants": 134,
+   "maj": 67,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 20 voix pour, 113 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     41,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     17,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     17,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     14,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     7,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     10,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10240"
+    ]
+   ]
+  },
+  {
+   "id": "an-10239",
+   "inst": "AN",
+   "n": 10239,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "Le sous-amendement n° 82 de M. Courbon à l'amendement n° 68 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 114,
+   "c": 21,
+   "a": 0,
+   "votants": 135,
+   "maj": 68,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 114 voix pour, 21 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     42,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     16,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     17,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     8,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     4,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10239"
+    ]
+   ]
+  },
+  {
+   "id": "an-10238",
+   "inst": "AN",
+   "n": 10238,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 21 de Mme Blin à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 1,
+   "c": 85,
+   "a": 50,
+   "votants": 136,
+   "maj": 44,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 1 voix pour, 85 contre et 50 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     42
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     17,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     17,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     15,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     1,
+     13,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     8,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     9,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     0,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     4
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10238"
+    ]
+   ]
+  },
+  {
+   "id": "an-10237",
+   "inst": "AN",
+   "n": 10237,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 67 (rect.) de M. Courbon à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 37,
+   "c": 71,
+   "a": 2,
+   "votants": 110,
+   "maj": 55,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 37 voix pour, 71 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     28,
+     1
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     13,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     14,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     5,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     6,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10237"
+    ]
+   ]
+  },
+  {
+   "id": "an-10236",
+   "inst": "AN",
+   "n": 10236,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 66 (rect.) de M. Courbon à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 37,
+   "c": 69,
+   "a": 3,
+   "votants": 109,
+   "maj": 54,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 37 voix pour, 69 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     28,
+     1
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     13,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     13,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     13,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     5,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     4,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10236"
+    ]
+   ]
+  },
+  {
+   "id": "an-10235",
+   "inst": "AN",
+   "n": 10235,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 1 (rect.) de M. Fait et l'amendement identique suivant à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 43,
+   "c": 58,
+   "a": 7,
+   "votants": 108,
+   "maj": 51,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 43 voix pour, 58 contre et 7 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     28,
+     1
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     13,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     11,
+     4
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     1,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10235"
+    ]
+   ]
+  },
+  {
+   "id": "an-10234",
+   "inst": "AN",
+   "n": 10234,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 53 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 16,
+   "c": 92,
+   "a": 3,
+   "votants": 111,
+   "maj": 55,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 16 voix pour, 92 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     26,
+     2
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     15,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     15,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     13,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     14,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     7,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     8,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10234"
+    ]
+   ]
+  },
+  {
+   "id": "an-10233",
+   "inst": "AN",
+   "n": 10233,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'amendement n° 65 de M. Boucard à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 89,
+   "c": 1,
+   "a": 6,
+   "votants": 96,
+   "maj": 46,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 89 voix pour, 1 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     29,
+     0,
+     1
+    ],
+    [
+     "Ensemble pour la République",
+     14,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     1,
+     0,
+     5
+    ],
+    [
+     "Socialistes et apparentés",
+     13,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     13,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     3,
+     1,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     7,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10233"
+    ]
+   ]
+  },
+  {
+   "id": "an-10232",
+   "inst": "AN",
+   "n": 10232,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 59 de M. Caron à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 16,
+   "c": 76,
+   "a": 2,
+   "votants": 94,
+   "maj": 47,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 16 voix pour, 76 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     28,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     11,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     13,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     1,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10232"
+    ]
+   ]
+  },
+  {
+   "id": "an-10231",
+   "inst": "AN",
+   "n": 10231,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 37 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 31,
+   "c": 54,
+   "a": 1,
+   "votants": 86,
+   "maj": 43,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 31 voix pour, 54 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     27,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     10,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     16,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     9,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     12,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10231"
+    ]
+   ]
+  },
+  {
+   "id": "an-10230",
+   "inst": "AN",
+   "n": 10230,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 38 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 30,
+   "c": 53,
+   "a": 1,
+   "votants": 84,
+   "maj": 42,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 53 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     26,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     9,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     16,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     9,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     12,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10230"
+    ]
+   ]
+  },
+  {
+   "id": "an-10229",
+   "inst": "AN",
+   "n": 10229,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 39 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 28,
+   "c": 53,
+   "a": 0,
+   "votants": 81,
+   "maj": 41,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 28 voix pour, 53 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     24,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     9,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     16,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     9,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     12,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10229"
+    ]
+   ]
+  },
+  {
+   "id": "an-10228",
+   "inst": "AN",
+   "n": 10228,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 36 de M. Blairy à l'article premier de la proposition de loi interdisant la cession d’animaux de compagnie dans les foires, salons et autres manifestations (première lecture)",
+   "p": 30,
+   "c": 54,
+   "a": 1,
+   "votants": 85,
+   "maj": 43,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 54 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     26,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     9,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     16,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     10,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     11,
+     1
+    ],
+    [
+     "Les Démocrates",
+     0,
+     3,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10228"
+    ]
+   ]
+  },
+  {
+   "id": "an-10227",
+   "inst": "AN",
+   "n": 10227,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 203,
+   "c": 0,
+   "a": 99,
+   "votants": 302,
+   "maj": 102,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 203 voix pour, 0 contre et 99 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     76
+    ],
+    [
+     "Ensemble pour la République",
+     35,
+     0,
+     4
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     41,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     38,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     20,
+     0,
+     3
+    ],
+    [
+     "Écologiste et Social",
+     19,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     10,
+     0,
+     2
+    ],
+    [
+     "Horizons & Indépendants",
+     12,
+     0,
+     5
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     11,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     12,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     8
+    ],
+    [
+     "Non inscrit",
+     5,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10227"
+    ]
+   ]
+  },
+  {
+   "id": "an-10226",
+   "inst": "AN",
+   "n": 10226,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 207,
+   "c": 3,
+   "a": 86,
+   "votants": 296,
+   "maj": 106,
+   "brief": "Vote sur un article du texte. Adopté par 207 voix pour, 3 contre et 86 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     74
+    ],
+    [
+     "Ensemble pour la République",
+     38,
+     0,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     41,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     38,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     22,
+     0,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     19,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     8,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     16,
+     0,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     10,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     11,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     8
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10226"
+    ]
+   ]
+  },
+  {
+   "id": "an-10225",
+   "inst": "AN",
+   "n": 10225,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 2 du Gouvernement à l'article 4 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 121,
+   "c": 164,
+   "a": 4,
+   "votants": 289,
+   "maj": 143,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 121 voix pour, 164 contre et 4 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     68,
+     0,
+     2
+    ],
+    [
+     "Ensemble pour la République",
+     8,
+     31,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     41,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     38,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     18,
+     2,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     18,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     6,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     15,
+     2,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     11,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10225"
+    ]
+   ]
+  },
+  {
+   "id": "an-10224",
+   "inst": "AN",
+   "n": 10224,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 3 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 206,
+   "c": 0,
+   "a": 84,
+   "votants": 290,
+   "maj": 104,
+   "brief": "Vote sur un article du texte. Adopté par 206 voix pour, 0 contre et 84 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     73
+    ],
+    [
+     "Ensemble pour la République",
+     38,
+     0,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     41,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     38,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     21,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     19,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     8,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     16,
+     0,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     10,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     8
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     11,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10224"
+    ]
+   ]
+  },
+  {
+   "id": "an-10223",
+   "inst": "AN",
+   "n": 10223,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 203,
+   "c": 3,
+   "a": 83,
+   "votants": 289,
+   "maj": 104,
+   "brief": "Vote sur un article du texte. Adopté par 203 voix pour, 3 contre et 83 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     73
+    ],
+    [
+     "Ensemble pour la République",
+     35,
+     1,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     41,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     38,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     21,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     19,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     7,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     17,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     10,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     11,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     8
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10223"
+    ]
+   ]
+  },
+  {
+   "id": "an-10222",
+   "inst": "AN",
+   "n": 10222,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 1 de M. Bloch à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 90,
+   "c": 185,
+   "a": 8,
+   "votants": 283,
+   "maj": 138,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 90 voix pour, 185 contre et 8 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     73,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     38,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     40,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     38,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     8,
+     2,
+     7
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     18,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     9,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     15,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     10,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10222"
+    ]
+   ]
+  },
+  {
+   "id": "an-10221",
+   "inst": "AN",
+   "n": 10221,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 6 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 128,
+   "c": 151,
+   "a": 4,
+   "votants": 283,
+   "maj": 140,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 128 voix pour, 151 contre et 4 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     72,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     11,
+     26,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     38,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     38,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     18,
+     1,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     18,
+     0
+    ],
+    [
+     "Les Démocrates",
+     4,
+     5,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     14,
+     0,
+     2
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     10,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10221"
+    ]
+   ]
+  },
+  {
+   "id": "an-10220",
+   "inst": "AN",
+   "n": 10220,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 7 du Gouvernement à l'article 2 de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 122,
+   "c": 152,
+   "a": 3,
+   "votants": 277,
+   "maj": 138,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 122 voix pour, 152 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     69,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     9,
+     28,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     38,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     38,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     19,
+     1,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     19,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     4,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     14,
+     0,
+     2
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     9,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10220"
+    ]
+   ]
+  },
+  {
+   "id": "an-10219",
+   "inst": "AN",
+   "n": 10219,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 184,
+   "c": 4,
+   "a": 81,
+   "votants": 269,
+   "maj": 95,
+   "brief": "Vote sur un article du texte. Adopté par 184 voix pour, 4 contre et 81 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     64
+    ],
+    [
+     "Ensemble pour la République",
+     32,
+     2,
+     4
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     37,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     37,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     17,
+     0,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     18,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     6,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     13,
+     0,
+     2
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     9,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     8
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     11,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10219"
+    ]
+   ]
+  },
+  {
+   "id": "an-10218",
+   "inst": "AN",
+   "n": 10218,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 5 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 45,
+   "c": 148,
+   "a": 74,
+   "votants": 267,
+   "maj": 97,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 45 voix pour, 148 contre et 74 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     1,
+     0,
+     63
+    ],
+    [
+     "Ensemble pour la République",
+     11,
+     27,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     37,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     37,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     15,
+     1,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     18,
+     0
+    ],
+    [
+     "Les Démocrates",
+     4,
+     4,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     14,
+     0,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     9,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     8
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     4,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10218"
+    ]
+   ]
+  },
+  {
+   "id": "an-10217",
+   "inst": "AN",
+   "n": 10217,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 3 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 111,
+   "c": 143,
+   "a": 5,
+   "votants": 259,
+   "maj": 128,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 111 voix pour, 143 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     61,
+     0,
+     1
+    ],
+    [
+     "Ensemble pour la République",
+     8,
+     26,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     37,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     35,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     17,
+     1,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     18,
+     0
+    ],
+    [
+     "Les Démocrates",
+     4,
+     2,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     12,
+     0,
+     2
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     9,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10217"
+    ]
+   ]
+  },
+  {
+   "id": "an-10216",
+   "inst": "AN",
+   "n": 10216,
+   "date": "2026-12-01",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 4 du Gouvernement à l'article premier de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation (deuxième lecture)",
+   "p": 116,
+   "c": 142,
+   "a": 6,
+   "votants": 264,
+   "maj": 130,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 116 voix pour, 142 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     61,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     25,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     37,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     35,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     16,
+     1,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     18,
+     0
+    ],
+    [
+     "Les Démocrates",
+     6,
+     2,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     12,
+     0,
+     3
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     9,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10216"
+    ]
+   ]
+  },
   {
    "id": "an-10215",
    "inst": "AN",
@@ -1837,4795 +7009,6 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10192"
     ]
    ]
-  },
-  {
-   "id": "an-10191",
-   "inst": "AN",
-   "n": 10191,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 35 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 22,
-   "c": 30,
-   "a": 4,
-   "votants": 56,
-   "maj": 27,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 22 voix pour, 30 contre et 4 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     20,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     18,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     3,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     0,
-     4
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     3,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10191"
-    ]
-   ]
-  },
-  {
-   "id": "an-10190",
-   "inst": "AN",
-   "n": 10190,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 19 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 11,
-   "c": 51,
-   "a": 0,
-   "votants": 62,
-   "maj": 32,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 11 voix pour, 51 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     22,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     22,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     3,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     1,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10190"
-    ]
-   ]
-  },
-  {
-   "id": "an-10189",
-   "inst": "AN",
-   "n": 10189,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 8 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 23,
-   "c": 41,
-   "a": 1,
-   "votants": 65,
-   "maj": 33,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 41 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     24,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     3,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     2,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     1,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10189"
-    ]
-   ]
-  },
-  {
-   "id": "an-10188",
-   "inst": "AN",
-   "n": 10188,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 27 de Mme Levavasseur à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 24,
-   "c": 37,
-   "a": 2,
-   "votants": 63,
-   "maj": 31,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 37 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     23,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     6,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     2,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     6,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     0,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10188"
-    ]
-   ]
-  },
-  {
-   "id": "an-10187",
-   "inst": "AN",
-   "n": 10187,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 14 de Mme Stambach-Terrenoir à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 8,
-   "c": 53,
-   "a": 5,
-   "votants": 66,
-   "maj": 31,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 8 voix pour, 53 contre et 5 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     22,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     23,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     3,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     2,
-     0,
-     5
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     6,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10187"
-    ]
-   ]
-  },
-  {
-   "id": "an-10186",
-   "inst": "AN",
-   "n": 10186,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'amendement n° 18 de M. Courbon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 37,
-   "c": 29,
-   "a": 0,
-   "votants": 66,
-   "maj": 34,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 37 voix pour, 29 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     23,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     20,
-     2,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     3,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     3,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10186"
-    ]
-   ]
-  },
-  {
-   "id": "an-10185",
-   "inst": "AN",
-   "n": 10185,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 29 (rect.) de M. Vignon à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 25,
-   "c": 31,
-   "a": 7,
-   "votants": 63,
-   "maj": 29,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 31 contre et 7 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     23,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     21,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     3
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     4,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     1,
-     2
-    ],
-    [
-     "Les Démocrates",
-     3,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10185"
-    ]
-   ]
-  },
-  {
-   "id": "an-10184",
-   "inst": "AN",
-   "n": 10184,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 12 de M. Dufosset à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 24,
-   "c": 33,
-   "a": 3,
-   "votants": 60,
-   "maj": 29,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 33 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     23,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     20,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     3,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     1,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     3,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     6,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10184"
-    ]
-   ]
-  },
-  {
-   "id": "an-10183",
-   "inst": "AN",
-   "n": 10183,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 1 de M. Fait à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 14,
-   "c": 50,
-   "a": 0,
-   "votants": 64,
-   "maj": 33,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 14 voix pour, 50 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     23,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     21,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     3,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10183"
-    ]
-   ]
-  },
-  {
-   "id": "an-10182",
-   "inst": "AN",
-   "n": 10182,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 41 (rect.) de Mme Balage El Mariky à l'article premier de la proposition de loi visant à renforcer les interdictions de détenir un animal par la création d'un fichier national (première lecture)",
-   "p": 10,
-   "c": 20,
-   "a": 18,
-   "votants": 48,
-   "maj": 16,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 10 voix pour, 20 contre et 18 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     0,
-     18
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     16,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     3,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     5,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10182"
-    ]
-   ]
-  },
-  {
-   "id": "an-10181",
-   "inst": "AN",
-   "n": 10181,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": true,
-   "title": "L'ensemble la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture)",
-   "p": 99,
-   "c": 0,
-   "a": 4,
-   "votants": 103,
-   "maj": 50,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 99 voix pour, 0 contre et 4 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     19,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     42,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     10,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     3,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     6,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     9,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     4
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10181"
-    ]
-   ]
-  },
-  {
-   "id": "an-10180",
-   "inst": "AN",
-   "n": 10180,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": false,
-   "title": "L'amendement n° 2 de Mme Legrain après l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture)",
-   "p": 25,
-   "c": 72,
-   "a": 0,
-   "votants": 97,
-   "maj": 49,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 72 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     19,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     41,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     11,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     3,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     6,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     9,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10180"
-    ]
-   ]
-  },
-  {
-   "id": "an-10179",
-   "inst": "AN",
-   "n": 10179,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": true,
-   "title": "L'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture)",
-   "p": 77,
-   "c": 0,
-   "a": 2,
-   "votants": 79,
-   "maj": 39,
-   "brief": "Vote sur un article du texte. Adopté par 77 voix pour, 0 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     14,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     35,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     8,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     5,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     5,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     8,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     2
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10179"
-    ]
-   ]
-  },
-  {
-   "id": "an-10178",
-   "inst": "AN",
-   "n": 10178,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": true,
-   "title": "L'amendement n° 5 de Mme Yadan à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture)",
-   "p": 79,
-   "c": 0,
-   "a": 0,
-   "votants": 79,
-   "maj": 40,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 79 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     14,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     35,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     8,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     5,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     5,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     8,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10178"
-    ]
-   ]
-  },
-  {
-   "id": "an-10177",
-   "inst": "AN",
-   "n": 10177,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": false,
-   "title": "L'amendement n° 1 de Mme Hamdane à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture)",
-   "p": 19,
-   "c": 43,
-   "a": 16,
-   "votants": 78,
-   "maj": 32,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 19 voix pour, 43 contre et 16 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     0,
-     14
-    ],
-    [
-     "Ensemble pour la République",
-     6,
-     29,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     8,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     4,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     8,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     2
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10177"
-    ]
-   ]
-  },
-  {
-   "id": "an-10176",
-   "inst": "AN",
-   "n": 10176,
-   "date": "2026-11-30",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": true,
-   "title": "L'amendement n° 3 de Mme Yadan et l'amendement identique suivant à l'article unique de la proposition de loi visant à assurer une meilleure équité en matière de pension alimentaire pour les familles monoparentales en cas de non-respect du droit de visite et d’hébergement (première lecture)",
-   "p": 69,
-   "c": 0,
-   "a": 0,
-   "votants": 69,
-   "maj": 35,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 69 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     13,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     29,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     7,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     5,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     5,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     7,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10176"
-    ]
-   ]
-  },
-  {
-   "id": "an-10175",
-   "inst": "AN",
-   "n": 10175,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Procédure",
-   "res": true,
-   "title": "La demande de suspension de séance formulée par M. Boyard en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture)",
-   "p": 45,
-   "c": 31,
-   "a": 0,
-   "votants": 76,
-   "maj": 39,
-   "brief": "Vote de procédure : il porte sur une suspension de la séance, pas sur le fond du texte sur le RSA.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     26,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     8,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     24,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     7,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     3,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10175"
-    ]
-   ],
-   "manual": true
-  },
-  {
-   "id": "an-10174",
-   "inst": "AN",
-   "n": 10174,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Procédure",
-   "res": true,
-   "title": "La demande de suspension de séance formulée par M. Léaument en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture)",
-   "p": 46,
-   "c": 33,
-   "a": 0,
-   "votants": 79,
-   "maj": 40,
-   "brief": "Vote de procédure : il porte sur le déroulement de la séance, pas sur le fond du texte. Adopté par 46 voix pour, 33 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     9,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     25,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     23,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     9,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     4,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10174"
-    ]
-   ]
-  },
-  {
-   "id": "an-10173",
-   "inst": "AN",
-   "n": 10173,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Procédure",
-   "res": true,
-   "title": "La demande de suspension de séance formulée par M. Pribetich en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à limiter à deux ans le versement du RSA pour les personnes aptes à travailler) (première lecture)",
-   "p": 40,
-   "c": 37,
-   "a": 0,
-   "votants": 77,
-   "maj": 39,
-   "brief": "Vote de procédure : il porte sur le déroulement de la séance, pas sur le fond du texte. Adopté par 40 voix pour, 37 contre et 0 abstention. Écart serré : 3 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     11,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     20,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     25,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     6,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10173"
-    ]
-   ]
-  },
-  {
-   "id": "an-10172",
-   "inst": "AN",
-   "n": 10172,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": false,
-   "title": "L'amendement n° 48 de Mme K/Bidi à l'article unique de la proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes (première lecture)",
-   "p": 59,
-   "c": 66,
-   "a": 0,
-   "votants": 125,
-   "maj": 63,
-   "brief": "Amendement rejeté sur le texte relatif aux fraudeurs récidivistes. Son contenu exact figure dans le texte de l'amendement.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     22,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     11,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     35,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     9,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     26,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     4,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10172"
-    ],
-    [
-     "Texte de l'amendement",
-     "https://www.assemblee-nationale.fr/dyn/17/amendements/3334/AN/48"
-    ]
-   ],
-   "manual": true
-  },
-  {
-   "id": "an-10171",
-   "inst": "AN",
-   "n": 10171,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": true,
-   "title": "L'amendement n° 1 de M. Ray à l'article unique de la proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes (première lecture)",
-   "p": 65,
-   "c": 58,
-   "a": 0,
-   "votants": 123,
-   "maj": 62,
-   "brief": "Amendement adopté sur le texte relatif aux fraudeurs récidivistes. Son contenu exact figure dans le texte de l'amendement.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     33,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     8,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     26,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     12,
-     0
-    ],
-    [
-     "Les Démocrates",
-     4,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10171"
-    ],
-    [
-     "Texte de l'amendement",
-     "https://www.assemblee-nationale.fr/dyn/17/amendements/3334/AN/1"
-    ]
-   ],
-   "manual": true
-  },
-  {
-   "id": "an-10170",
-   "inst": "AN",
-   "n": 10170,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Social",
-   "res": false,
-   "title": "L'amendement n° 8 de Mme Allemand et les amendements identiques suivants de suppression de l'article unique de la proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes (première lecture)",
-   "p": 62,
-   "c": 65,
-   "a": 0,
-   "votants": 127,
-   "maj": 64,
-   "brief": "Ces amendements proposaient de supprimer l'article unique du texte, ce qui revenait à le vider de son contenu. Ils ont été rejetés de 3 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     22,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     34,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     9,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     27,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     7,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10170"
-    ],
-    [
-     "Texte de l'amendement n° 8",
-     "https://www.assemblee-nationale.fr/dyn/17/amendements/3334/AN/8"
-    ]
-   ],
-   "manual": true
-  },
-  {
-   "id": "an-10169",
-   "inst": "AN",
-   "n": 10169,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Procédure",
-   "res": false,
-   "title": "La demande de suspension de séance formulée par M. Pribetich en application de l'article 58 du Règlement de l'Assemblée nationale (proposition de loi visant à suspendre les prestations sociales pour les fraudeurs multirécidivistes) (première lecture)",
-   "p": 54,
-   "c": 59,
-   "a": 0,
-   "votants": 113,
-   "maj": 57,
-   "brief": "Vote de procédure : il porte sur le déroulement de la séance, pas sur le fond du texte. Rejeté par 54 voix pour, 59 contre et 0 abstention. Écart serré : 5 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     19,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     31,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     8,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     24,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     10,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10169"
-    ]
-   ]
-  },
-  {
-   "id": "an-10168",
-   "inst": "AN",
-   "n": 10168,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 180,
-   "c": 0,
-   "a": 5,
-   "votants": 185,
-   "maj": 91,
-   "brief": "Le texte permet de rouvrir une pharmacie dans une commune qui a perdu sa dernière officine, si elle compte au moins 2 500 habitants ou si elle accueille une maison ou un centre de santé avec au moins un médecin. Une pharmacie ainsi créée ne pourra pas quitter la commune pendant au moins dix ans. Texte déposé par le groupe Droite républicaine.",
-   "groups": [
-    [
-     "Rassemblement National",
-     37,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     21,
-     0,
-     4
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     37,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     11,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     30,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     14,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     7,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     5,
-     0,
-     1
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     8,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10168"
-    ],
-    [
-     "Dossier législatif",
-     "https://www.assemblee-nationale.fr/dyn/17/dossiers/_maintenir_les_pharmacies_existantes_dans_les_communes_rurales_17e"
-    ]
-   ],
-   "manual": true
-  },
-  {
-   "id": "an-10167",
-   "inst": "AN",
-   "n": 10167,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 36 de Mme Voynet au titre de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 61,
-   "c": 105,
-   "a": 2,
-   "votants": 168,
-   "maj": 84,
-   "brief": "Amendement proposé au texte sur les pharmacies rurales. Il n'a pas été adopté. Le détail de ce qu'il proposait figure dans le texte de l'amendement.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     41,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     16,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     31,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     8,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     32,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     6,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10167"
-    ],
-    [
-     "Texte de l'amendement",
-     "https://www.assemblee-nationale.fr/dyn/17/amendements/3478/AN/36"
-    ]
-   ],
-   "manual": true
-  },
-  {
-   "id": "an-10166",
-   "inst": "AN",
-   "n": 10166,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n°45 de M. Maudet à l'amendement n° 36 de Mme Voynet au titre de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 64,
-   "c": 106,
-   "a": 2,
-   "votants": 172,
-   "maj": 86,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 64 voix pour, 106 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     40,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     17,
-     2
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     31,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     9,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     32,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     13,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10166"
-    ]
-   ]
-  },
-  {
-   "id": "an-10165",
-   "inst": "AN",
-   "n": 10165,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 30 de M. Maudet après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 64,
-   "c": 104,
-   "a": 2,
-   "votants": 170,
-   "maj": 85,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 64 voix pour, 104 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     39,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     31,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     11,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     33,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     3,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     6,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     2,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10165"
-    ]
-   ]
-  },
-  {
-   "id": "an-10164",
-   "inst": "AN",
-   "n": 10164,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 29 de M. Maudet après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 62,
-   "c": 105,
-   "a": 2,
-   "votants": 169,
-   "maj": 84,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 62 voix pour, 105 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     40,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     16,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     31,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     11,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     32,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     13,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     5,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10164"
-    ]
-   ]
-  },
-  {
-   "id": "an-10163",
-   "inst": "AN",
-   "n": 10163,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 23 de Mme Erodi après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 56,
-   "c": 102,
-   "a": 0,
-   "votants": 158,
-   "maj": 80,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 56 voix pour, 102 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     40,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     13,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     30,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     9,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     31,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     14,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     6,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10163"
-    ]
-   ]
-  },
-  {
-   "id": "an-10162",
-   "inst": "AN",
-   "n": 10162,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 35 de M. Maudet après l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 50,
-   "c": 92,
-   "a": 3,
-   "votants": 145,
-   "maj": 72,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 50 voix pour, 92 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     36,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     10,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     28,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     2
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     30,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     10,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     3,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10162"
-    ]
-   ]
-  },
-  {
-   "id": "an-10161",
-   "inst": "AN",
-   "n": 10161,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 137,
-   "c": 1,
-   "a": 7,
-   "votants": 145,
-   "maj": 70,
-   "brief": "Vote sur l'article 3 du texte sur les pharmacies rurales, adopté avant le vote sur l'ensemble.",
-   "groups": [
-    [
-     "Rassemblement National",
-     35,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     16,
-     0,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     20,
-     0,
-     4
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     1,
-     1
-    ],
-    [
-     "Droite Républicaine",
-     30,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     10,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     6,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10161"
-    ],
-    [
-     "Dossier législatif",
-     "https://www.assemblee-nationale.fr/dyn/17/dossiers/_maintenir_les_pharmacies_existantes_dans_les_communes_rurales_17e"
-    ]
-   ],
-   "manual": true
-  },
-  {
-   "id": "an-10160",
-   "inst": "AN",
-   "n": 10160,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'amendement n° 13 de Mme Corneloup à l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 107,
-   "c": 6,
-   "a": 22,
-   "votants": 135,
-   "maj": 57,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 107 voix pour, 6 contre et 22 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     35,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     15,
-     0,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     14,
-     0,
-     8
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     4,
-     3
-    ],
-    [
-     "Droite Républicaine",
-     26,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     1,
-     9
-    ],
-    [
-     "Les Démocrates",
-     5,
-     1,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     8,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     1
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10160"
-    ]
-   ]
-  },
-  {
-   "id": "an-10159",
-   "inst": "AN",
-   "n": 10159,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'amendement n° 12 de Mme Corneloup à l'article 3 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 120,
-   "c": 17,
-   "a": 6,
-   "votants": 143,
-   "maj": 69,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 120 voix pour, 17 contre et 6 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     34,
-     1,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     16,
-     0,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     22,
-     1,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     3
-    ],
-    [
-     "Droite Républicaine",
-     30,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     6,
-     2
-    ],
-    [
-     "Les Démocrates",
-     6,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     1,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     3,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10159"
-    ]
-   ]
-  },
-  {
-   "id": "an-10158",
-   "inst": "AN",
-   "n": 10158,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'article 2 de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 145,
-   "c": 2,
-   "a": 2,
-   "votants": 149,
-   "maj": 74,
-   "brief": "Vote sur un article du texte. Adopté par 145 voix pour, 2 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     32,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     18,
-     0,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     24,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     11,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     30,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     6,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     8,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     1
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10158"
-    ]
-   ]
-  },
-  {
-   "id": "an-10157",
-   "inst": "AN",
-   "n": 10157,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 56,
-   "c": 103,
-   "a": 2,
-   "votants": 161,
-   "maj": 80,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 56 voix pour, 103 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     35,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     18,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     30,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10157"
-    ]
-   ]
-  },
-  {
-   "id": "an-10156",
-   "inst": "AN",
-   "n": 10156,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 48 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 53,
-   "c": 103,
-   "a": 2,
-   "votants": 158,
-   "maj": 79,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 53 voix pour, 103 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     34,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     17,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     31,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10156"
-    ]
-   ]
-  },
-  {
-   "id": "an-10155",
-   "inst": "AN",
-   "n": 10155,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 55 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 40,
-   "c": 103,
-   "a": 13,
-   "votants": 156,
-   "maj": 72,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 40 voix pour, 103 contre et 13 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     34,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     26,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     0,
-     11
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     29,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10155"
-    ]
-   ]
-  },
-  {
-   "id": "an-10154",
-   "inst": "AN",
-   "n": 10154,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 54 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 54,
-   "c": 103,
-   "a": 2,
-   "votants": 159,
-   "maj": 79,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 54 voix pour, 103 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     33,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     30,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10154"
-    ]
-   ]
-  },
-  {
-   "id": "an-10153",
-   "inst": "AN",
-   "n": 10153,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 53 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 53,
-   "c": 104,
-   "a": 1,
-   "votants": 158,
-   "maj": 79,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 53 voix pour, 104 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     35,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     29,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10153"
-    ]
-   ]
-  },
-  {
-   "id": "an-10152",
-   "inst": "AN",
-   "n": 10152,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "Le sous-amendement n° 51 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 87,
-   "c": 71,
-   "a": 1,
-   "votants": 159,
-   "maj": 80,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 87 voix pour, 71 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     34,
-     1,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     26,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     31,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10152"
-    ]
-   ]
-  },
-  {
-   "id": "an-10151",
-   "inst": "AN",
-   "n": 10151,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 50 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 53,
-   "c": 104,
-   "a": 1,
-   "votants": 158,
-   "maj": 79,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 53 voix pour, 104 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     35,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     30,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10151"
-    ]
-   ]
-  },
-  {
-   "id": "an-10150",
-   "inst": "AN",
-   "n": 10150,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 49 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 53,
-   "c": 104,
-   "a": 1,
-   "votants": 158,
-   "maj": 79,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 53 voix pour, 104 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     34,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     30,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     12,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10150"
-    ]
-   ]
-  },
-  {
-   "id": "an-10149",
-   "inst": "AN",
-   "n": 10149,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 47 de Mme Erodi à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 38,
-   "c": 96,
-   "a": 12,
-   "votants": 146,
-   "maj": 68,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 38 voix pour, 96 contre et 12 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     34,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     17,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     0,
-     11
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     27,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     10,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     6,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     7,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10149"
-    ]
-   ]
-  },
-  {
-   "id": "an-10148",
-   "inst": "AN",
-   "n": 10148,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 52 de M. Maudet à l'amendement n° 1 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 40,
-   "c": 104,
-   "a": 13,
-   "votants": 157,
-   "maj": 73,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 40 voix pour, 104 contre et 13 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     34,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     17,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     0,
-     12
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     31,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     1,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     9,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10148"
-    ]
-   ]
-  },
-  {
-   "id": "an-10147",
-   "inst": "AN",
-   "n": 10147,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 5 de M. Peytavie après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 50,
-   "c": 79,
-   "a": 11,
-   "votants": 140,
-   "maj": 65,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 50 voix pour, 79 contre et 11 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     34,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     4,
-     9
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     9,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     26,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     6,
-     2
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10147"
-    ]
-   ]
-  },
-  {
-   "id": "an-10146",
-   "inst": "AN",
-   "n": 10146,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 46,
-   "c": 88,
-   "a": 0,
-   "votants": 134,
-   "maj": 68,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 46 voix pour, 88 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     32,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     25,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     9,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     27,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     9,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10146"
-    ]
-   ]
-  },
-  {
-   "id": "an-10145",
-   "inst": "AN",
-   "n": 10145,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 61 de Mme Erodi à l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 47,
-   "c": 88,
-   "a": 0,
-   "votants": 135,
-   "maj": 68,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 47 voix pour, 88 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     32,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     25,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     10,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     27,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     11,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     9,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10145"
-    ]
-   ]
-  },
-  {
-   "id": "an-10144",
-   "inst": "AN",
-   "n": 10144,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 60 de Mme Erodi à l'amendement n° 2 de M. Peytavie et l'amendement identique suivant après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 46,
-   "c": 90,
-   "a": 0,
-   "votants": 136,
-   "maj": 69,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 46 voix pour, 90 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     33,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     25,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     9,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     26,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     10,
-     1,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     10,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     8,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10144"
-    ]
-   ]
-  },
-  {
-   "id": "an-10143",
-   "inst": "AN",
-   "n": 10143,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 21 de Mme Erodi après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 46,
-   "c": 81,
-   "a": 0,
-   "votants": 127,
-   "maj": 64,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 46 voix pour, 81 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     30,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     8,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     24,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     11,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     26,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     10,
-     1,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     7,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10143"
-    ]
-   ]
-  },
-  {
-   "id": "an-10142",
-   "inst": "AN",
-   "n": 10142,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 15 de M. Frappé après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 36,
-   "c": 63,
-   "a": 8,
-   "votants": 107,
-   "maj": 50,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 36 voix pour, 63 contre et 8 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     34,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     1,
-     1
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     25,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     3,
-     5
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     7,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     2
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10142"
-    ]
-   ]
-  },
-  {
-   "id": "an-10141",
-   "inst": "AN",
-   "n": 10141,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 19 (rect.) de M. Maudet après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 42,
-   "c": 77,
-   "a": 0,
-   "votants": 119,
-   "maj": 60,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 42 voix pour, 77 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     30,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     21,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     11,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     25,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     9,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     5,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     3,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10141"
-    ]
-   ]
-  },
-  {
-   "id": "an-10140",
-   "inst": "AN",
-   "n": 10140,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 20 de M. Maudet après l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 39,
-   "c": 72,
-   "a": 0,
-   "votants": 111,
-   "maj": 56,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 39 voix pour, 72 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     30,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     19,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     11,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     24,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     9,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     5,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     3,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10140"
-    ]
-   ]
-  },
-  {
-   "id": "an-10139",
-   "inst": "AN",
-   "n": 10139,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 89,
-   "c": 1,
-   "a": 0,
-   "votants": 90,
-   "maj": 46,
-   "brief": "Vote sur un article du texte. Adopté par 89 voix pour, 1 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     27,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     14,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     8,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     18,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     8,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     5,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10139"
-    ]
-   ]
-  },
-  {
-   "id": "an-10138",
-   "inst": "AN",
-   "n": 10138,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'amendement n° 11 de Mme Corneloup à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 69,
-   "c": 3,
-   "a": 8,
-   "votants": 80,
-   "maj": 37,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 69 voix pour, 3 contre et 8 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     27,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     3,
-     0,
-     4
-    ],
-    [
-     "Socialistes et apparentés",
-     4,
-     0,
-     1
-    ],
-    [
-     "Droite Républicaine",
-     17,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     5,
-     0,
-     3
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     4,
-     1,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10138"
-    ]
-   ]
-  },
-  {
-   "id": "an-10137",
-   "inst": "AN",
-   "n": 10137,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 4 de M. Peytavie et l'amendement identique suivant à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 23,
-   "c": 61,
-   "a": 8,
-   "votants": 92,
-   "maj": 43,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 61 contre et 8 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     27,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     13,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     0,
-     7
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     20,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     9,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     4,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10137"
-    ]
-   ]
-  },
-  {
-   "id": "an-10136",
-   "inst": "AN",
-   "n": 10136,
-   "date": "2026-11-26",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 32 de Mme Erodi à l'article premier de la proposition de loi visant à maintenir les pharmacies existantes dans les communes rurales (première lecture)",
-   "p": 23,
-   "c": 44,
-   "a": 2,
-   "votants": 69,
-   "maj": 34,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 44 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     17,
-     2
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     7,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     12,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     13,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     4,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10136"
-    ]
-   ]
   }
  ],
  "eu": [
@@ -7152,6 +7535,62 @@
  ],
  "news": [
   {
+   "iso": "2026-12-02T23:45:27.000Z",
+   "src": "LCP",
+   "t": "Logement: échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi?",
+   "u": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour",
+   "tag": "Logement"
+  },
+  {
+   "iso": "2026-12-02T16:50:15.000Z",
+   "src": "LCP",
+   "t": "Pour protéger \"l'aléa sportif\" dans le football, le député Alexandre Portier veut interdire la multipropriété",
+   "u": "https://lcp.fr/actualites/pour-proteger-l-alea-sportif-dans-le-football-le-depute-alexandre-portier-veut-interdire",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-02T15:45:51.000Z",
+   "src": "LCP",
+   "t": "\"Stratégique pour le pays\": les acteurs du nucléaire défendent le projet de construction des EPR2",
+   "u": "https://lcp.fr/actualites/strategique-pour-le-pays-les-acteurs-du-nucleaire-defendent-le-projet-de-construction",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-02T14:25:07.000Z",
+   "src": "LCP",
+   "t": "\"Jusqu’à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
+   "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-02T13:29:03.000Z",
+   "src": "LCP",
+   "t": "Facturation électronique: \"La réforme est nécessaire, mais elle peut encore être ajustée\"",
+   "u": "https://lcp.fr/actualites/facturation-electronique-la-reforme-est-necessaire-mais-elle-peut-encore-etre-ajustee",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-02T12:43:12.000Z",
+   "src": "LCP",
+   "t": "Aliments ultra-transformés: des députés dénoncent l'impact environnemental et prônent un durcissement de la réglementation",
+   "u": "https://lcp.fr/actualites/aliments-ultra-transformes-des-deputes-denoncent-l-impact-environnemental-et-pronent-un",
+   "tag": "Environnement"
+  },
+  {
+   "iso": "2026-12-02T09:10:50.000Z",
+   "src": "LCP",
+   "t": "Après les animaleries, les députés interdisent la vente de chiens et de chats dans les foires et salons",
+   "u": "https://lcp.fr/actualites/apres-les-animaleries-les-deputes-interdisent-la-vente-de-chiens-et-de-chats-dans-les",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-02T08:02:19.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: Sébastien Lecornu prêt à recourir au 49.3",
+   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
+   "tag": "Budget"
+  },
+  {
    "iso": "2026-12-01T20:00:52.000Z",
    "src": "LCP",
    "t": "Indemnisation des victimes d'essais nucléaires: au terme d'un bras de fer avec le gouvernement, les députés adoptent définitivement le texte",
@@ -7374,198 +7813,9 @@
    "t": "Si elle est élue, Marine Le Pen veut obliger les journalistes à respecter le secret de l'instruction",
    "u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-veut-obliger-les-journalistes-a-respecter-le-secret-de-l",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-27T11:03:14.000Z",
-   "src": "LCP",
-   "t": "\"Vous humiliez l'Assemblée nationale\": la niche parlementaire des LR s'achève dans la discorde",
-   "u": "https://lcp.fr/actualites/vous-humiliez-l-assemblee-nationale-la-niche-parlementaire-des-lr-s-acheve-dans-la",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-27T07:46:57.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: huit députés LR soutiennent David Lisnard",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-huit-deputes-lr-soutiennent-david-lisnard-446012",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-11-26T21:45:47.000Z",
-   "src": "LCP",
-   "t": "\"Pas créer de doute et de trouble\": Emmanuel Macron recadre Teddy Riner sur l'aide à l'Ukraine",
-   "u": "https://lcp.fr/actualites/pas-creer-de-doute-et-de-trouble-emmanuel-macron-recadre-teddy-riner-sur-l-aide-a-l",
-   "tag": "International"
-  },
-  {
-   "iso": "2026-11-26T19:17:17.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: David Lisnard, candidat de l'automne ou ascension durable?",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-candidat-de-l-automne-ou-ascension-durable-445996",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-11-26T18:37:39.000Z",
-   "src": "LCP",
-   "t": "Pharmacies: les députés adoptent un texte pour assouplir les règles d'installation en milieu rural",
-   "u": "https://lcp.fr/actualites/pharmacies-les-deputes-adoptent-un-texte-pour-assouplir-les-regles-d-installation-en",
-   "tag": "Santé"
-  },
-  {
-   "iso": "2026-11-26T18:13:08.000Z",
-   "src": "LCP",
-   "t": "Vers la fin de la notion de \"devoir conjugal\" dans le mariage: pourquoi le code civil sera bientôt modifié",
-   "u": "https://lcp.fr/actualites/vers-la-fin-de-la-notion-de-devoir-conjugal-dans-le-mariage-pourquoi-le-code-civil-sera",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-26T08:33:28.000Z",
-   "src": "LCP",
-   "t": "INFO LCP - Budget de la Sécu: échec de la réunion de conciliation entre députés et sénateurs, le texte bientôt de retour à l'Assemblée",
-   "u": "https://lcp.fr/actualites/info-lcp-budget-de-la-secu-echec-de-la-reunion-de-conciliation-entre-deputes-et",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-11-26T06:05:02.000Z",
-   "src": "LCP",
-   "t": "\"On ne devrait pas avoir besoin de frapper deux fois pour aller en prison\": les députés LR veulent rétablir et renforcer les peines planchers",
-   "u": "https://lcp.fr/actualites/on-ne-devrait-pas-avoir-besoin-de-frapper-deux-fois-pour-aller-en-prison-les-deputes-lr",
-   "tag": "Sécurité et justice"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31104",
-   "iso": "2026-12-01T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Questions au Gouvernement",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Élection de deux juges suppléants à la Cour de justice de la République",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi de financement de la sécurité sociale pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-     "vote": false,
-     "cat": "Environnement"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31105",
-   "iso": "2026-12-01T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-     "vote": false,
-     "cat": "Environnement"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31106",
-   "iso": "2026-12-02T13:00:00.000Z",
-   "items": [
-    {
-     "t": "Questions au Gouvernement",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Prestation de serment de deux juges suppléants à la Cour de justice de la République",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-     "vote": false,
-     "cat": "Environnement"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31107",
    "iso": "2026-12-02T20:30:00.000Z",
@@ -7893,6 +8143,11 @@
      "cat": "Budget"
     },
     {
+     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
      "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
      "vote": false,
      "cat": "Social"
@@ -7901,6 +8156,11 @@
      "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
      "vote": false,
      "cat": "Budget"
+    },
+    {
+     "t": "Discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
+     "vote": false,
+     "cat": ""
     },
     {
      "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
@@ -7934,7 +8194,17 @@
      "cat": "Budget"
     },
     {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
      "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
      "vote": false,
      "cat": ""
     },
@@ -7971,6 +8241,11 @@
      "cat": ""
     },
     {
+     "t": "Discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
      "t": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
      "vote": false,
      "cat": ""
@@ -8002,6 +8277,16 @@
      "cat": ""
     },
     {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
      "cat": ""
@@ -8015,11 +8300,6 @@
      "t": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
      "vote": false,
      "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
     }
    ]
   },
@@ -8053,6 +8333,16 @@
      "cat": "International"
     },
     {
+     "t": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+     "vote": false,
+     "cat": ""
+    },
+    {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
      "cat": ""
@@ -8068,6 +8358,16 @@
    "id": "RUANR5L17S2027IDS31116",
    "iso": "2026-12-09T20:30:00.000Z",
    "items": [
+    {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
+     "vote": false,
+     "cat": ""
+    },
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
@@ -8420,6 +8720,39 @@
   {
    "id": "RUANR5L17S2027IDS31131",
    "iso": "2026-12-17T08:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31132",
+   "iso": "2026-12-17T14:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31133",
+   "iso": "2026-12-17T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31135",
+   "iso": "2026-12-18T08:00:00.000Z",
    "items": [
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
