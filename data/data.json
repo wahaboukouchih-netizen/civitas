@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:27:53.550Z",
+ "updated": "2026-12-05T13:37:44.459Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,972 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10362",
+   "inst": "AN",
+   "n": 10362,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 16,
+   "c": 7,
+   "a": 2,
+   "votants": 25,
+   "maj": 12,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 16 voix pour, 7 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     7,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     2
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10362"
+    ]
+   ]
+  },
+  {
+   "id": "an-10361",
+   "inst": "AN",
+   "n": 10361,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'article 3 ter de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 18,
+   "c": 7,
+   "a": 0,
+   "votants": 25,
+   "maj": 13,
+   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 7 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     7,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10361"
+    ]
+   ]
+  },
+  {
+   "id": "an-10360",
+   "inst": "AN",
+   "n": 10360,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'article 3 bis A de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 25,
+   "c": 0,
+   "a": 0,
+   "votants": 25,
+   "maj": 13,
+   "brief": "Vote sur un article du texte. Adopté par 25 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     7,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10360"
+    ]
+   ]
+  },
+  {
+   "id": "an-10359",
+   "inst": "AN",
+   "n": 10359,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 17,
+   "c": 6,
+   "a": 0,
+   "votants": 23,
+   "maj": 12,
+   "brief": "Vote sur un article du texte. Adopté par 17 voix pour, 6 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     6,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10359"
+    ]
+   ]
+  },
+  {
+   "id": "an-10358",
+   "inst": "AN",
+   "n": 10358,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": false,
+   "title": "L'amendement n° 2 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 9,
+   "c": 16,
+   "a": 0,
+   "votants": 25,
+   "maj": 13,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 9 voix pour, 16 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     3,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     7,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     7,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     2,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10358"
+    ]
+   ]
+  },
+  {
+   "id": "an-10357",
+   "inst": "AN",
+   "n": 10357,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": false,
+   "title": "L'amendement n° 14 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 10,
+   "c": 13,
+   "a": 0,
+   "votants": 23,
+   "maj": 12,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 10 voix pour, 13 contre et 0 abstention. Écart serré : 3 voix.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     3,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     7,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     7,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10357"
+    ]
+   ]
+  },
+  {
+   "id": "an-10356",
+   "inst": "AN",
+   "n": 10356,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'article 2 bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 18,
+   "c": 0,
+   "a": 6,
+   "votants": 24,
+   "maj": 10,
+   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 0 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     6
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10356"
+    ]
+   ]
+  },
+  {
+   "id": "an-10355",
+   "inst": "AN",
+   "n": 10355,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'article 2 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 16,
+   "c": 1,
+   "a": 6,
+   "votants": 23,
+   "maj": 9,
+   "brief": "Vote sur un article du texte. Adopté par 16 voix pour, 1 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     6
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     1,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10355"
+    ]
+   ]
+  },
+  {
+   "id": "an-10354",
+   "inst": "AN",
+   "n": 10354,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'article premier bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 18,
+   "c": 0,
+   "a": 4,
+   "votants": 22,
+   "maj": 10,
+   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 0 contre et 4 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     4
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10354"
+    ]
+   ]
+  },
+  {
+   "id": "an-10353",
+   "inst": "AN",
+   "n": 10353,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": true,
+   "title": "L'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 18,
+   "c": 4,
+   "a": 0,
+   "votants": 22,
+   "maj": 12,
+   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 4 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     3,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     4,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10353"
+    ]
+   ]
+  },
+  {
+   "id": "an-10352",
+   "inst": "AN",
+   "n": 10352,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": false,
+   "title": "L'amendement n° 7 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 4,
+   "c": 14,
+   "a": 2,
+   "votants": 20,
+   "maj": 10,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 4 voix pour, 14 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     2,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     4,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     7,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     2,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     2
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10352"
+    ]
+   ]
+  },
+  {
+   "id": "an-10351",
+   "inst": "AN",
+   "n": 10351,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": false,
+   "title": "L'amendement n° 9 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 4,
+   "c": 16,
+   "a": 0,
+   "votants": 20,
+   "maj": 11,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 4 voix pour, 16 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     3,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     4,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     7,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     2,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10351"
+    ]
+   ]
+  },
+  {
+   "id": "an-10350",
+   "inst": "AN",
+   "n": 10350,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Environnement",
+   "res": false,
+   "title": "L'amendement n° 5 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
+   "p": 4,
+   "c": 14,
+   "a": 0,
+   "votants": 18,
+   "maj": 10,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 4 voix pour, 14 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     2,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     4,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     7,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     2,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10350"
+    ]
+   ]
+  },
+  {
+   "id": "an-10349",
+   "inst": "AN",
+   "n": 10349,
+   "date": "2026-12-04",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture)",
+   "p": 11,
+   "c": 0,
+   "a": 1,
+   "votants": 12,
+   "maj": 6,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 11 voix pour, 0 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     2,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     4,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     1
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10349"
+    ]
+   ]
+  },
   {
    "id": "an-10348",
    "inst": "AN",
@@ -5218,7 +6184,7 @@
    "type": "scrutin public ordinaire",
    "cat": "Santé",
    "res": true,
-   "title": "L'ensemble de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
+   "title": "L'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
    "p": 121,
    "c": 26,
    "a": 8,
@@ -5314,7 +6280,7 @@
    "type": "scrutin public ordinaire",
    "cat": "Santé",
    "res": true,
-   "title": "L'article 5 de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
+   "title": "L'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
    "p": 99,
    "c": 23,
    "a": 3,
@@ -5410,7 +6376,7 @@
    "type": "scrutin public ordinaire",
    "cat": "Santé",
    "res": true,
-   "title": "L'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
+   "title": "L'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
    "p": 99,
    "c": 27,
    "a": 4,
@@ -5495,1308 +6461,6 @@
     [
      "Analyse complète du scrutin",
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10283"
-    ]
-   ]
-  },
-  {
-   "id": "an-10282",
-   "inst": "AN",
-   "n": 10282,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 2 de Mme Gruet et l'amendement identique suivant à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 43,
-   "c": 48,
-   "a": 3,
-   "votants": 94,
-   "maj": 46,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 43 voix pour, 48 contre et 3 abstentions. Écart serré : 5 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     15,
-     0,
-     3
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     14,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     18,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     16,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     7,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10282"
-    ]
-   ]
-  },
-  {
-   "id": "an-10281",
-   "inst": "AN",
-   "n": 10281,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 95 de M. Hetzel à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 43,
-   "c": 48,
-   "a": 4,
-   "votants": 95,
-   "maj": 46,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 43 voix pour, 48 contre et 4 abstentions. Écart serré : 5 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     15,
-     0,
-     3
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     14,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     18,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     15,
-     1
-    ],
-    [
-     "Droite Républicaine",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     6,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10281"
-    ]
-   ]
-  },
-  {
-   "id": "an-10280",
-   "inst": "AN",
-   "n": 10280,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 4 de Mme Gruet à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 46,
-   "c": 47,
-   "a": 2,
-   "votants": 95,
-   "maj": 47,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 46 voix pour, 47 contre et 2 abstentions. Écart serré : 1 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     17,
-     0,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     14,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     17,
-     0,
-     1
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     16,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     7,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10280"
-    ]
-   ]
-  },
-  {
-   "id": "an-10279",
-   "inst": "AN",
-   "n": 10279,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 81 de Mme Lorho à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 8,
-   "c": 54,
-   "a": 14,
-   "votants": 76,
-   "maj": 32,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 8 voix pour, 54 contre et 14 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     6,
-     0,
-     12
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     16,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     2,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     5,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     5,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10279"
-    ]
-   ]
-  },
-  {
-   "id": "an-10278",
-   "inst": "AN",
-   "n": 10278,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'amendement n° 7 de M. Simion et l'amendement identique suivant à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 26,
-   "c": 24,
-   "a": 24,
-   "votants": 74,
-   "maj": 26,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 26 voix pour, 24 contre et 24 abstentions. Écart serré : 2 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     0,
-     18
-    ],
-    [
-     "Ensemble pour la République",
-     6,
-     0,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     17,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     12,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     3
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     3,
-     1
-    ],
-    [
-     "Les Démocrates",
-     3,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     2,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     0,
-     1
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10278"
-    ]
-   ]
-  },
-  {
-   "id": "an-10277",
-   "inst": "AN",
-   "n": 10277,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 32 de Mme Blin et les amendements identiques suivants à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 43,
-   "c": 66,
-   "a": 6,
-   "votants": 115,
-   "maj": 55,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 43 voix pour, 66 contre et 6 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     32,
-     0,
-     2
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     15,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     16,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     6,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     2
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     2
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10277"
-    ]
-   ]
-  },
-  {
-   "id": "an-10276",
-   "inst": "AN",
-   "n": 10276,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 78 de Mme Lorho à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 26,
-   "c": 84,
-   "a": 12,
-   "votants": 122,
-   "maj": 56,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 26 voix pour, 84 contre et 12 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     18,
-     10,
-     9
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     16,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     18,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     17,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     6,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     6,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     5,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     1,
-     1
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10276"
-    ]
-   ]
-  },
-  {
-   "id": "an-10275",
-   "inst": "AN",
-   "n": 10275,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 129 de M. Bernhardt à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 37,
-   "c": 79,
-   "a": 6,
-   "votants": 122,
-   "maj": 59,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 37 voix pour, 79 contre et 6 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     33,
-     0,
-     2
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     16,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     18,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     18,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     2,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     12,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     2
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10275"
-    ]
-   ]
-  },
-  {
-   "id": "an-10274",
-   "inst": "AN",
-   "n": 10274,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 30 de Mme Blin à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 26,
-   "c": 90,
-   "a": 9,
-   "votants": 125,
-   "maj": 59,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 26 voix pour, 90 contre et 9 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     19,
-     11,
-     6
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     15,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     18,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     18,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     2,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     1,
-     11,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     2
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10274"
-    ]
-   ]
-  },
-  {
-   "id": "an-10273",
-   "inst": "AN",
-   "n": 10273,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 125 de M. Bazin à l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 27,
-   "c": 92,
-   "a": 7,
-   "votants": 126,
-   "maj": 60,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 27 voix pour, 92 contre et 7 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     20,
-     10,
-     6
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     16,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     18,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     19,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     4,
-     1,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     12,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     4,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10273"
-    ]
-   ]
-  },
-  {
-   "id": "an-10272",
-   "inst": "AN",
-   "n": 10272,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 6 de M. Potier et les amendements identiques suivants de suppression de l'article premier de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 24,
-   "c": 110,
-   "a": 9,
-   "votants": 143,
-   "maj": 68,
-   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 24 voix pour, 110 contre et 9 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     17,
-     12,
-     7
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     19,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     26,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     19,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     15,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     5,
-     2
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     3,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10272"
-    ]
-   ]
-  },
-  {
-   "id": "an-10271",
-   "inst": "AN",
-   "n": 10271,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
-   "p": 114,
-   "c": 29,
-   "a": 5,
-   "votants": 148,
-   "maj": 72,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 114 voix pour, 29 contre et 5 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     45,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     16,
-     2,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     10,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     12,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     7,
-     2
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     2
-    ],
-    [
-     "Horizons & Indépendants",
-     15,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     6,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     3,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     3,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10271"
-    ]
-   ]
-  },
-  {
-   "id": "an-10270",
-   "inst": "AN",
-   "n": 10270,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 3 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
-   "p": 89,
-   "c": 19,
-   "a": 2,
-   "votants": 110,
-   "maj": 55,
-   "brief": "Vote sur un article du texte. Adopté par 89 voix pour, 19 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     37,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     11,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     9,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     7,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     2
-    ],
-    [
-     "Horizons & Indépendants",
-     15,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     3,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10270"
-    ]
-   ]
-  },
-  {
-   "id": "an-10269",
-   "inst": "AN",
-   "n": 10269,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'amendement n° 32 de M. Gernigon après l'article 2 de la proposition de loi portant création d'un ordre national des audioprothésistes (première lecture)",
-   "p": 84,
-   "c": 13,
-   "a": 4,
-   "votants": 101,
-   "maj": 49,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 84 voix pour, 13 contre et 4 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     33,
-     1,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     11,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     1,
-     9,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     5,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     7,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     5,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     14,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     1,
-     2
-    ],
-    [
-     "Union des droites pour la République",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     4,
-     0,
-     1
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10269"
     ]
    ]
   }
@@ -7325,6 +6989,69 @@
  ],
  "news": [
   {
+   "iso": "2026-12-05T07:20:28.000Z",
+   "src": "LCP",
+   "t": "En meeting au Havre, Jean-Luc Mélenchon défie Édouard Philippe mais LFI a déjà un autre adversaire en ligne de mire",
+   "u": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-04T20:11:54.000Z",
+   "src": "LCP",
+   "t": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
+   "u": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
+   "tag": "Social"
+  },
+  {
+   "iso": "2026-12-04T17:00:47.000Z",
+   "src": "LCP",
+   "t": "Protection de l'enfance: vers l'adoption définitive du projet de loi, après l'accord entre députés et sénateurs",
+   "u": "https://lcp.fr/actualites/protection-de-l-enfance-vers-l-adoption-definitive-du-projet-de-loi-apres-l-accord-entre",
+   "tag": "International"
+  },
+  {
+   "iso": "2026-12-04T15:43:02.000Z",
+   "src": "LCP",
+   "t": "Ingérences étrangères: à cinq mois de la présidentielle, la France a déjà détecté plus de 150 opérations de déstabilisation",
+   "u": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-04T15:13:24.000Z",
+   "src": "LCP",
+   "t": "Des faux Corot aux arnaques à l’IA, l’Assemblée nationale s'attaque à une loi vieille de 131 ans",
+   "u": "https://lcp.fr/actualites/des-faux-corot-aux-arnaques-a-l-ia-l-assemblee-nationale-s-attaque-a-une-loi-vieille-de",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-04T12:30:41.000Z",
+   "src": "LCP",
+   "t": "\"Ce serait une catastrophe\": ce qui pourrait être bloqué jusqu’à l'automne 2027 en cas d'absence de budget",
+   "u": "https://lcp.fr/actualites/ce-serait-une-catastrophe-ce-qui-pourrait-etre-bloque-jusqu-a-l-automne-2027-en-cas-d",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-04T11:45:23.000Z",
+   "src": "LCP",
+   "t": "Banquet à Vannes samedi: le Canon français au cœur d'une bataille politique",
+   "u": "https://lcp.fr/actualites/banquet-a-vannes-samedi-le-canon-francais-au-coeur-d-une-bataille-politique-446251",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-04T07:42:02.000Z",
+   "src": "LCP",
+   "t": "Panier alimentaire à prix coûtant, cancer du sein, esclavage… Les quatre victoires des écologistes à l’Assemblée nationale",
+   "u": "https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-04T07:28:46.000Z",
+   "src": "LCP",
+   "t": "Attentat raciste de Trappes: pourquoi l’hommage national aux victimes crispe",
+   "u": "https://lcp.fr/actualites/attentat-raciste-de-trappes-pourquoi-l-hommage-national-aux-victimes-crispe-446291",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-03T19:02:23.000Z",
    "src": "LCP",
    "t": "Sécurité des personnels éducatifs: \"Une digue a cédé\", alertent les syndicats de proviseurs",
@@ -7540,236 +7267,9 @@
    "t": "Féminisation du sport: une proposition de loi transpartisane pour obliger les fédérations à avoir une coprésidence femme-homme",
    "u": "https://lcp.fr/actualites/feminisation-du-sport-une-proposition-de-loi-transpartisane-pour-obliger-les-federations",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-30T18:58:25.000Z",
-   "src": "LCP",
-   "t": "François Hollande, recours du PS pour la présidentielle? \"Nous n'avons qu'un candidat, c'est Raphaël Glucksmann\", tranche Boris Vallaud",
-   "u": "https://lcp.fr/actualites/francois-hollande-recours-du-ps-pour-la-presidentielle-nous-n-avons-qu-un-candidat-c-est",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-11-30T18:30:39.000Z",
-   "src": "LCP",
-   "t": "Commission d'enquête sur la pauvreté: dans son rapport, le député Gérard Leseul préconise de porter le Smic à 1.700 euros",
-   "u": "https://lcp.fr/actualites/commission-d-enquete-sur-la-pauvrete-dans-son-rapport-le-depute-gerard-leseul-preconise",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-30T16:21:18.000Z",
-   "src": "LCP",
-   "t": "Économie, droits des femmes, alliances… Ce qui sépare le RN de son allié espagnol Vox",
-   "u": "https://lcp.fr/actualites/economie-droits-des-femmes-alliances-ce-qui-separe-le-rn-de-son-allie-espagnol-vox",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-30T15:21:18.000Z",
-   "src": "LCP",
-   "t": "Pensions alimentaires: un texte instaurant une majoration en cas de non-respect du droit de visite et d'hébergement examiné par les députés",
-   "u": "https://lcp.fr/actualites/pensions-alimentaires-un-texte-instaurant-une-majoration-en-cas-de-non-respect-du-droit",
-   "tag": "Social"
-  },
-  {
-   "iso": "2026-11-30T14:57:20.000Z",
-   "src": "LCP",
-   "t": "Financement libyen de la campagne de 2007: Nicolas Sarkozy condamné en appel à cinq ans de prison ferme",
-   "u": "https://lcp.fr/actualites/financement-libyen-de-la-campagne-de-2007-nicolas-sarkozy-condamne-en-appel-a-cinq-ans",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-11-30T11:44:24.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: de quoi vont parler Attal, Philippe, Retailleau et Lisnard autour de Larcher ce lundi soir?",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-de-quoi-vont-parler-attal-philippe-retailleau-et-lisnard-autour-de",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-11-30T10:39:44.000Z",
-   "src": "LCP",
-   "t": "Procès pour apologie du terrorisme: Rima Hassan condamnée à six mois de prison avec sursis",
-   "u": "https://lcp.fr/actualites/proces-pour-apologie-du-terrorisme-rima-hassan-condamnee-a-six-mois-de-prison-avec",
-   "tag": "Sécurité et justice"
-  },
-  {
-   "iso": "2026-11-30T09:41:06.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: Sébastien Lecornu entame une semaine de consultations politiques pour tenter de trouver un compromis",
-   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-entame-une-semaine-de-consultations-politiques-pour-tenter",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-11-30T08:13:58.000Z",
-   "src": "LCP",
-   "t": "\"Vague patriote\" ou \"mauvaise nouvelle\": les réactions françaises à la victoire de la droite et de l'extrême droite en Espagne",
-   "u": "https://lcp.fr/actualites/vague-patriote-ou-mauvaise-nouvelle-les-reactions-francaises-a-la-victoire-de-la-droite",
-   "tag": "Politique"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31103",
-   "iso": "2026-12-03T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34-1 de la Constitution, visant à faire reconnaître l’origine professionnelle du cancer du sein",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à garantir l’accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à renforcer le droit de retrait en période de canicule et à instaurer un congé climatique",
-     "vote": false,
-     "cat": "Environnement"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à faire contribuer davantage les héritiers les plus fortunés",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l’esclavage",
-     "vote": false,
-     "cat": "International"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à créer un parc social d’un million d’automobiles électriques à loyer modéré",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l’argile",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à consacrer l’exclusivité de la révision constitutionnelle par la procédure prévue à l’article 89 de la Constitution",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à instaurer un plan décennal de rénovation du bâti scolaire",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31138",
-   "iso": "2026-12-04T08:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-     "vote": false,
-     "cat": "Environnement"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31139",
-   "iso": "2026-12-04T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-     "vote": false,
-     "cat": "Environnement"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31140",
-   "iso": "2026-12-04T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître les victimes de l’exposition aux essais nucléaires français et à améliorer leur indemnisation",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à interdire la vente de chiens et de chats dans les foires et salons",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi portant création d’un ordre national des audioprothésistes",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à autoriser le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes engagées dans une démarche d’assistance médicale à la procréation",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Suite de la discussion, en deuxième lecture, de la proposition de loi visant à reconnaître une politique nationale d’adaptation au changement climatique et à adapter les mécanismes d’assurance",
-     "vote": false,
-     "cat": "Environnement"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31110",
    "iso": "2026-12-07T15:00:00.000Z",
