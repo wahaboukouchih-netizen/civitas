@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:37:44.459Z",
+ "updated": "2026-12-06T13:49:49.974Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -6989,6 +6989,13 @@
  ],
  "news": [
   {
+   "iso": "2026-12-05T18:03:33.000Z",
+   "src": "LCP",
+   "t": "\"On a perdu le contrôle\": pourquoi la multiplication des datacenters provoque la colère en Europe",
+   "u": "https://lcp.fr/actualites/on-a-perdu-le-controle-pourquoi-la-multiplication-des-datacenters-provoque-la-colere-en",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-05T07:20:28.000Z",
    "src": "LCP",
    "t": "En meeting au Havre, Jean-Luc Mélenchon défie Édouard Philippe mais LFI a déjà un autre adversaire en ligne de mire",
@@ -7259,13 +7266,6 @@
    "src": "LCP",
    "t": "Indemnisation des victimes d'essais nucléaires: deux députés dénoncent un \"revirement complet du gouvernement\"",
    "u": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-deux-deputes-denoncent-un-revirement",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-30T19:12:47.000Z",
-   "src": "LCP",
-   "t": "Féminisation du sport: une proposition de loi transpartisane pour obliger les fédérations à avoir une coprésidence femme-homme",
-   "u": "https://lcp.fr/actualites/feminisation-du-sport-une-proposition-de-loi-transpartisane-pour-obliger-les-federations",
    "tag": "Politique"
   }
  ],
