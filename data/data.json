@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:49:49.974Z",
+ "updated": "2026-12-07T15:57:52.257Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -6989,6 +6989,48 @@
  ],
  "news": [
   {
+   "iso": "2026-12-07T13:02:18.000Z",
+   "src": "LCP",
+   "t": "Presse présidentielle: ce qu'il faut retenir du grand oral des candidats à l'Elysée",
+   "u": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-07T12:27:18.000Z",
+   "src": "LCP",
+   "t": "Mort de Quentin Deranque: pour Yaël Braun-Pivet, le député Raphaël Arnault (LFI) \"devrait lui-même démissionner de son mandat\"",
+   "u": "https://lcp.fr/actualites/mort-de-quentin-deranque-pour-yael-braun-pivet-le-depute-raphael-arnault-lfi-devrait-lui",
+   "tag": "Environnement"
+  },
+  {
+   "iso": "2026-12-07T10:35:06.000Z",
+   "src": "LCP",
+   "t": "\"Il ne faut pas que Jean-Luc Mélenchon dirige la France\": Raphaël Glucksmann met en cause ses positions sur l’Ukraine",
+   "u": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
+   "tag": "International"
+  },
+  {
+   "iso": "2026-12-07T10:26:06.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l’Assemblée",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-07T08:16:06.000Z",
+   "src": "LCP",
+   "t": "Présidentielle: le député et ancien ministre macroniste Guillaume Kasbarian rejoint les rangs de David Lisnard",
+   "u": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-06T17:56:49.000Z",
+   "src": "LCP",
+   "t": "Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un \"second tour suicidaire\" entre Mélenchon et Le Pen",
+   "u": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-05T18:03:33.000Z",
    "src": "LCP",
    "t": "\"On a perdu le contrôle\": pourquoi la multiplication des datacenters provoque la colère en Europe",
@@ -7225,48 +7267,6 @@
    "t": "Présidentielle: départs en série dans l'équipe de campagne de Teddy Riner",
    "u": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
    "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-01T12:31:52.000Z",
-   "src": "LCP",
-   "t": "\"Je n’ai jamais interféré dans la vie politique américaine\": le message d’Emmanuel Macron à Donald Trump",
-   "u": "https://lcp.fr/actualites/je-n-ai-jamais-interfere-dans-la-vie-politique-americaine-le-message-d-emmanuel-macron-a",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-01T11:41:14.000Z",
-   "src": "LCP",
-   "t": "Présidentielle: pourquoi rien n'a avancé sur le mode de sélection d'un candidat de la droite et du centre, lors du dîner autour de Gérard Larcher",
-   "u": "https://lcp.fr/actualites/presidentielle-pourquoi-rien-n-a-avance-sur-le-mode-de-selection-d-un-candidat-de-la",
-   "tag": "Institutions"
-  },
-  {
-   "iso": "2026-12-01T10:13:52.000Z",
-   "src": "LCP",
-   "t": "Présidentielle, législatives, Ukraine, 6e République: ce que contient l'accord entre les insoumis et les écologistes",
-   "u": "https://lcp.fr/actualites/presidentielle-legislatives-ukraine-6e-republique-ce-que-contient-l-accord-entre-les",
-   "tag": "International"
-  },
-  {
-   "iso": "2026-12-01T07:48:01.000Z",
-   "src": "LCP",
-   "t": "Le député Eric Bothorel proposé à la tête de l'Arcep par Emmanuel Macron",
-   "u": "https://lcp.fr/actualites/le-depute-eric-bothorel-propose-a-la-tete-de-l-arcep-par-emmanuel-macron-446149",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-11-30T19:59:11.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: Marine Tondelier annonce un accord avec LFI pour faire gagner Jean-Luc Mélenchon",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-marine-tondelier-annonce-un-accord-avec-lfi-pour-faire-gagner-jean",
-   "tag": "International"
-  },
-  {
-   "iso": "2026-11-30T19:55:24.000Z",
-   "src": "LCP",
-   "t": "Indemnisation des victimes d'essais nucléaires: deux députés dénoncent un \"revirement complet du gouvernement\"",
-   "u": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-deux-deputes-denoncent-un-revirement",
-   "tag": "Politique"
   }
  ],
  "agenda": [
@@ -7455,26 +7455,6 @@
      "cat": ""
     },
     {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
-     "vote": false,
-     "cat": "International"
-    },
-    {
      "t": "Discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
      "vote": false,
      "cat": ""
@@ -7483,6 +7463,26 @@
      "t": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
      "vote": false,
      "cat": ""
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+     "vote": false,
+     "cat": "Social"
     },
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
@@ -7704,6 +7704,11 @@
      "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
      "vote": false,
      "cat": "Budget"
+    },
+    {
+     "t": "Éventuellement, discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
     }
    ]
   },
@@ -7718,6 +7723,16 @@
     },
     {
      "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
     }
