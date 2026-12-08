@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:57:52.257Z",
+ "updated": "2026-12-08T15:47:44.799Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,1800 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10381",
+   "inst": "AN",
+   "n": 10381,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 75,
+   "c": 9,
+   "a": 1,
+   "votants": 85,
+   "maj": 43,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 75 voix pour, 9 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     25,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     8,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10381"
+    ]
+   ]
+  },
+  {
+   "id": "an-10380",
+   "inst": "AN",
+   "n": 10380,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 12 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 70,
+   "c": 0,
+   "a": 11,
+   "votants": 81,
+   "maj": 36,
+   "brief": "Vote sur un article du texte. Adopté par 70 voix pour, 0 contre et 11 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     24,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     9
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     7,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10380"
+    ]
+   ]
+  },
+  {
+   "id": "an-10379",
+   "inst": "AN",
+   "n": 10379,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 11 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 67,
+   "c": 0,
+   "a": 10,
+   "votants": 77,
+   "maj": 34,
+   "brief": "Vote sur un article du texte. Adopté par 67 voix pour, 0 contre et 10 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     21,
+     0,
+     1
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     7
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     7,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     2,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10379"
+    ]
+   ]
+  },
+  {
+   "id": "an-10378",
+   "inst": "AN",
+   "n": 10378,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 11 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 81,
+   "c": 0,
+   "a": 1,
+   "votants": 82,
+   "maj": 41,
+   "brief": "Vote sur un article du texte. Adopté par 81 voix pour, 0 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     24,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     9,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     7,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10378"
+    ]
+   ]
+  },
+  {
+   "id": "an-10377",
+   "inst": "AN",
+   "n": 10377,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 10 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 81,
+   "c": 0,
+   "a": 1,
+   "votants": 82,
+   "maj": 41,
+   "brief": "Vote sur un article du texte. Adopté par 81 voix pour, 0 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     25,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     9,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     7,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10377"
+    ]
+   ]
+  },
+  {
+   "id": "an-10376",
+   "inst": "AN",
+   "n": 10376,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 9 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 75,
+   "c": 1,
+   "a": 1,
+   "votants": 77,
+   "maj": 39,
+   "brief": "Vote sur un article du texte. Adopté par 75 voix pour, 1 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     20,
+     1,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     9,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     6,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10376"
+    ]
+   ]
+  },
+  {
+   "id": "an-10375",
+   "inst": "AN",
+   "n": 10375,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 8 ter de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 79,
+   "c": 0,
+   "a": 1,
+   "votants": 80,
+   "maj": 40,
+   "brief": "Vote sur un article du texte. Adopté par 79 voix pour, 0 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     24,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     9,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     7,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10375"
+    ]
+   ]
+  },
+  {
+   "id": "an-10374",
+   "inst": "AN",
+   "n": 10374,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 29 du Gouvernement de suppression de l'article 8 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 23,
+   "c": 52,
+   "a": 7,
+   "votants": 82,
+   "maj": 38,
+   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 23 voix pour, 52 contre et 7 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     24,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     11,
+     2,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     1,
+     3,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     3,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     2,
+     3,
+     2
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     2
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10374"
+    ]
+   ]
+  },
+  {
+   "id": "an-10373",
+   "inst": "AN",
+   "n": 10373,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 8 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 67,
+   "c": 11,
+   "a": 5,
+   "votants": 83,
+   "maj": 40,
+   "brief": "Vote sur un article du texte. Adopté par 67 voix pour, 11 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     25,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     10,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     1,
+     3
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     6,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     1
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10373"
+    ]
+   ]
+  },
+  {
+   "id": "an-10372",
+   "inst": "AN",
+   "n": 10372,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 63,
+   "c": 0,
+   "a": 11,
+   "votants": 74,
+   "maj": 32,
+   "brief": "Vote sur un article du texte. Adopté par 63 voix pour, 0 contre et 11 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     21,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     7
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     3
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     6,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10372"
+    ]
+   ]
+  },
+  {
+   "id": "an-10371",
+   "inst": "AN",
+   "n": 10371,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 23 de Mme Blanc à l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 31,
+   "c": 40,
+   "a": 3,
+   "votants": 74,
+   "maj": 36,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 31 voix pour, 40 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     25,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     4,
+     1
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     6,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     4,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     2,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     6,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     2,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10371"
+    ]
+   ]
+  },
+  {
+   "id": "an-10370",
+   "inst": "AN",
+   "n": 10370,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 1 de Mme Blanc et l'amendement identique suivant de rétablissement de l'article 6 (supprimé) de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 34,
+   "c": 46,
+   "a": 1,
+   "votants": 81,
+   "maj": 41,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 34 voix pour, 46 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     24,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     11,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     6,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     2,
+     3,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     4,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     1,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     5,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     2,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10370"
+    ]
+   ]
+  },
+  {
+   "id": "an-10369",
+   "inst": "AN",
+   "n": 10369,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 5 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 58,
+   "c": 0,
+   "a": 15,
+   "votants": 73,
+   "maj": 30,
+   "brief": "Vote sur un article du texte. Adopté par 58 voix pour, 0 contre et 15 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     21,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     9
+    ],
+    [
+     "Socialistes et apparentés",
+     4,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     4
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     5,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     1
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10369"
+    ]
+   ]
+  },
+  {
+   "id": "an-10368",
+   "inst": "AN",
+   "n": 10368,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 59,
+   "c": 0,
+   "a": 16,
+   "votants": 75,
+   "maj": 30,
+   "brief": "Vote sur un article du texte. Adopté par 59 voix pour, 0 contre et 16 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     23,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     9
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     0,
+     2
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     3
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     5,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     1
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10368"
+    ]
+   ]
+  },
+  {
+   "id": "an-10367",
+   "inst": "AN",
+   "n": 10367,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 22 de Mme Blanc à l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 27,
+   "c": 31,
+   "a": 5,
+   "votants": 63,
+   "maj": 30,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 27 voix pour, 31 contre et 5 abstentions. Écart serré : 4 voix.",
+   "groups": [
+    [
+     "Rassemblement National",
+     21,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     2
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     4,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     3,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     3,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     1,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     5,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     3,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10367"
+    ]
+   ]
+  },
+  {
+   "id": "an-10366",
+   "inst": "AN",
+   "n": 10366,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 3 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 35,
+   "c": 24,
+   "a": 20,
+   "votants": 79,
+   "maj": 30,
+   "brief": "Vote sur un article du texte. Adopté par 35 voix pour, 24 contre et 20 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     23,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     12,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     11
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     2
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     1
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     1,
+     5
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10366"
+    ]
+   ]
+  },
+  {
+   "id": "an-10365",
+   "inst": "AN",
+   "n": 10365,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 2 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 57,
+   "c": 10,
+   "a": 7,
+   "votants": 74,
+   "maj": 34,
+   "brief": "Vote sur un article du texte. Adopté par 57 voix pour, 10 contre et 7 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     22,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     9,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     10,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     0,
+     1
+    ],
+    [
+     "Les Démocrates",
+     1,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     1,
+     0,
+     5
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10365"
+    ]
+   ]
+  },
+  {
+   "id": "an-10364",
+   "inst": "AN",
+   "n": 10364,
+   "date": "2026-12-07",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article premier de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
+   "p": 36,
+   "c": 31,
+   "a": 1,
+   "votants": 68,
+   "maj": 34,
+   "brief": "Vote sur un article du texte. Adopté par 36 voix pour, 31 contre et 1 abstention. Écart serré : 5 voix.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     21,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     9,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     3,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     5,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10364"
+    ]
+   ]
+  },
+  {
+   "id": "an-10363",
+   "inst": "AN",
+   "n": 10363,
+   "date": "2026-12-07",
+   "type": "scrutin public solennel",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire)",
+   "p": 124,
+   "c": 22,
+   "a": 29,
+   "votants": 175,
+   "maj": 74,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 124 voix pour, 22 contre et 29 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     34,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     30,
+     0,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     1,
+     21,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     1,
+     0,
+     12
+    ],
+    [
+     "Droite Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     11
+    ],
+    [
+     "Les Démocrates",
+     11,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     8,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     8,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     16,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     4
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363"
+    ]
+   ]
+  },
   {
    "id": "an-10362",
    "inst": "AN",
@@ -4849,1620 +6643,6 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10302"
     ]
    ]
-  },
-  {
-   "id": "an-10301",
-   "inst": "AN",
-   "n": 10301,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 6 de M. Jordan et l'amendement identique suivant à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 28,
-   "c": 78,
-   "a": 2,
-   "votants": 108,
-   "maj": 54,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 28 voix pour, 78 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     27,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     11,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     21,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     24,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10301"
-    ]
-   ]
-  },
-  {
-   "id": "an-10300",
-   "inst": "AN",
-   "n": 10300,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 14 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 30,
-   "c": 79,
-   "a": 1,
-   "votants": 110,
-   "maj": 55,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 79 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     29,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     11,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     21,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     24,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     0,
-     1
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     3,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10300"
-    ]
-   ]
-  },
-  {
-   "id": "an-10299",
-   "inst": "AN",
-   "n": 10299,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 63 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 33,
-   "c": 83,
-   "a": 0,
-   "votants": 116,
-   "maj": 59,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 33 voix pour, 83 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     30,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     12,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     21,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     28,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10299"
-    ]
-   ]
-  },
-  {
-   "id": "an-10298",
-   "inst": "AN",
-   "n": 10298,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 58 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 33,
-   "c": 92,
-   "a": 0,
-   "votants": 125,
-   "maj": 63,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 33 voix pour, 92 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     32,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     12,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     24,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     31,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10298"
-    ]
-   ]
-  },
-  {
-   "id": "an-10297",
-   "inst": "AN",
-   "n": 10297,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 60 de M. Buisson à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 32,
-   "c": 92,
-   "a": 0,
-   "votants": 124,
-   "maj": 63,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 32 voix pour, 92 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     31,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     11,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     22,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     31,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10297"
-    ]
-   ]
-  },
-  {
-   "id": "an-10296",
-   "inst": "AN",
-   "n": 10296,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 19 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 32,
-   "c": 94,
-   "a": 0,
-   "votants": 126,
-   "maj": 64,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 32 voix pour, 94 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     31,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     11,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     23,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     7,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10296"
-    ]
-   ]
-  },
-  {
-   "id": "an-10295",
-   "inst": "AN",
-   "n": 10295,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 40 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 31,
-   "c": 92,
-   "a": 3,
-   "votants": 126,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 31 voix pour, 92 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     30,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     25,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     1
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     9,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10295"
-    ]
-   ]
-  },
-  {
-   "id": "an-10294",
-   "inst": "AN",
-   "n": 10294,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 15 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 31,
-   "c": 92,
-   "a": 3,
-   "votants": 126,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 31 voix pour, 92 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     30,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     23,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     1
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     9,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10294"
-    ]
-   ]
-  },
-  {
-   "id": "an-10293",
-   "inst": "AN",
-   "n": 10293,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "Le sous-amendement n° 75 de M. de Lépinau à l'amendement n° 7 de M. Tavernier à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 30,
-   "c": 92,
-   "a": 1,
-   "votants": 123,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 92 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     29,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     23,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     8,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     1
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10293"
-    ]
-   ]
-  },
-  {
-   "id": "an-10292",
-   "inst": "AN",
-   "n": 10292,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 4 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 28,
-   "c": 90,
-   "a": 0,
-   "votants": 118,
-   "maj": 60,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 28 voix pour, 90 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     27,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     10,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     24,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     26,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     8,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10292"
-    ]
-   ]
-  },
-  {
-   "id": "an-10291",
-   "inst": "AN",
-   "n": 10291,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 3 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 24,
-   "c": 85,
-   "a": 1,
-   "votants": 110,
-   "maj": 55,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 85 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     8,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     2,
-     21,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     27,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     8,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     1
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10291"
-    ]
-   ]
-  },
-  {
-   "id": "an-10290",
-   "inst": "AN",
-   "n": 10290,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 2 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 26,
-   "c": 81,
-   "a": 3,
-   "votants": 110,
-   "maj": 54,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 26 voix pour, 81 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     2,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     22,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     2,
-     12,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     26,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     7,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     0,
-     2
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10290"
-    ]
-   ]
-  },
-  {
-   "id": "an-10289",
-   "inst": "AN",
-   "n": 10289,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'amendement n° 25 de M. Tavernier à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 78,
-   "c": 48,
-   "a": 0,
-   "votants": 126,
-   "maj": 64,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 78 voix pour, 48 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     29,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     6,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     27,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     13,
-     1,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     30,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     7,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10289"
-    ]
-   ]
-  },
-  {
-   "id": "an-10288",
-   "inst": "AN",
-   "n": 10288,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à mieux indemniser les dégâts sur les biens immobiliers causés par le retrait-gonflement de l'argile (deuxième lecture)",
-   "p": 60,
-   "c": 0,
-   "a": 0,
-   "votants": 60,
-   "maj": 31,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 60 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "Ensemble pour la République",
-     3,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     11,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     3,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     28,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     8,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10288"
-    ]
-   ]
-  },
-  {
-   "id": "an-10287",
-   "inst": "AN",
-   "n": 10287,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "International",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à la réparation des préjudices résultant de la traite et de l'esclavage (première lecture)",
-   "p": 134,
-   "c": 0,
-   "a": 49,
-   "votants": 183,
-   "maj": 68,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 134 voix pour, 0 contre et 49 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     0,
-     36
-    ],
-    [
-     "Ensemble pour la République",
-     11,
-     0,
-     2
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     44,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     26,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     3
-    ],
-    [
-     "Écologiste et Social",
-     34,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     5,
-     0,
-     2
-    ],
-    [
-     "Horizons & Indépendants",
-     2,
-     0,
-     4
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     11,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     0,
-     2
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10287"
-    ]
-   ]
-  },
-  {
-   "id": "an-10286",
-   "inst": "AN",
-   "n": 10286,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Institutions",
-   "res": true,
-   "title": "La proposition de résolution visant à faire reconnaître l'origine professionnelle du cancer du sein (article 34-1 de la Constitution)",
-   "p": 168,
-   "c": 0,
-   "a": 0,
-   "votants": 168,
-   "maj": 85,
-   "brief": "Scrutin public de l’Assemblée nationale. Adopté par 168 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     37,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     28,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     24,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     4,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     35,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     8,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     6,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     8,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     3,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10286"
-    ]
-   ]
-  },
-  {
-   "id": "an-10285",
-   "inst": "AN",
-   "n": 10285,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 121,
-   "c": 26,
-   "a": 8,
-   "votants": 155,
-   "maj": 74,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 121 voix pour, 26 contre et 8 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     11,
-     17,
-     4
-    ],
-    [
-     "Ensemble pour la République",
-     18,
-     2,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     23,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     24,
-     1,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     6,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     16,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     9,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10285"
-    ]
-   ]
-  },
-  {
-   "id": "an-10284",
-   "inst": "AN",
-   "n": 10284,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'article 5 de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 99,
-   "c": 23,
-   "a": 3,
-   "votants": 125,
-   "maj": 62,
-   "brief": "Vote sur un article du texte. Adopté par 99 voix pour, 23 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     8,
-     17,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     17,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     18,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     19,
-     1,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     4,
-     5,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     16,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     5,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     4,
-     0,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10284"
-    ]
-   ]
-  },
-  {
-   "id": "an-10283",
-   "inst": "AN",
-   "n": 10283,
-   "date": "2026-12-02",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'article premier de la proposition de loi autorisant le diagnostic préimplantatoire des aneuploïdies au bénéfice des couples, et des femmes non mariées engagées dans une démarche d'assistance médicale à la procréation (première lecture)",
-   "p": 99,
-   "c": 27,
-   "a": 4,
-   "votants": 130,
-   "maj": 64,
-   "brief": "Vote sur un article du texte. Adopté par 99 voix pour, 27 contre et 4 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     8,
-     19,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     16,
-     1,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     21,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     19,
-     1,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     6,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     16,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     5,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     4,
-     0,
-     1
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     4,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10283"
-    ]
-   ]
   }
  ],
  "eu": [
@@ -6989,6 +7169,76 @@
  ],
  "news": [
   {
+   "iso": "2026-12-08T15:42:29.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale",
+   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-08T15:25:23.000Z",
+   "src": "LCP",
+   "t": "\"Je ne suis responsable de rien dans ce drame\": face aux appels à la démission, Raphaël Arnault livre sa version des faits après la mort de Quentin Deranque",
+   "u": "https://lcp.fr/actualites/je-ne-suis-responsable-de-rien-dans-ce-drame-face-aux-appels-a-la-demission-raphael",
+   "tag": "Environnement"
+  },
+  {
+   "iso": "2026-12-08T15:05:43.000Z",
+   "src": "LCP",
+   "t": "\"Violentée en tant qu'élue\": l'Assemblée rend hommage à la conseillère municipale agressée à Clichy",
+   "u": "https://lcp.fr/actualites/violentee-en-tant-qu-elue-l-assemblee-rend-hommage-a-la-conseillere-municipale-agressee",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-08T10:53:34.000Z",
+   "src": "LCP",
+   "t": "Courses alimentaires avec les tickets-resto: députés et sénateurs actent la pérennisation du dispositif",
+   "u": "https://lcp.fr/actualites/courses-alimentaires-avec-les-tickets-resto-deputes-et-senateurs-actent-la-perennisation",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-08T09:10:44.000Z",
+   "src": "LCP",
+   "t": "\"Le compte n'y est pas\": les socialistes toujours pas convaincus par le budget du gouvernement",
+   "u": "https://lcp.fr/actualites/le-compte-n-y-est-pas-les-socialistes-toujours-pas-convaincus-par-le-budget-du",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-08T07:45:14.000Z",
+   "src": "LCP",
+   "t": "\"Nous ne ferons pas le choix du désordre\": Jordan Bardella laisse entendre que le RN ne votera pas la censure du gouvernement",
+   "u": "https://lcp.fr/actualites/nous-ne-ferons-pas-le-choix-du-desordre-jordan-bardella-laisse-entendre-que-le-rn-ne",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-07T19:38:03.000Z",
+   "src": "LCP",
+   "t": "Logements sociaux: le gouvernement veut \"sacrifier\" le droit de veto des maires pour faire adopter la loi logement",
+   "u": "https://lcp.fr/actualites/logements-sociaux-le-gouvernement-veut-sacrifier-le-droit-de-veto-des-maires-pour-faire",
+   "tag": "Logement"
+  },
+  {
+   "iso": "2026-12-07T17:05:37.000Z",
+   "src": "LCP",
+   "t": "TikTok devance largement la télévision pour s’informer sur la politique chez les jeunes",
+   "u": "https://lcp.fr/actualites/tiktok-devance-largement-la-television-pour-s-informer-sur-la-politique-chez-les-jeunes",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-07T16:21:16.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: le premier 49.3 d'une longue série déclenché ce mardi?",
+   "u": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-07T16:16:04.000Z",
+   "src": "LCP",
+   "t": "100.000 boursiers de plus, 60.000 places supplémentaires dans le supérieur: le plan de Sébastien Lecornu pour répondre à la colère des jeunes",
+   "u": "https://lcp.fr/actualites/100000-boursiers-de-plus-60000-places-supplementaires-dans-le-superieur-le-plan-de",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-07T13:02:18.000Z",
    "src": "LCP",
    "t": "Presse présidentielle: ce qu'il faut retenir du grand oral des candidats à l'Elysée",
@@ -7197,166 +7447,9 @@
    "t": "\"Jusqu’à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
    "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-02T13:29:03.000Z",
-   "src": "LCP",
-   "t": "Facturation électronique: \"La réforme est nécessaire, mais elle peut encore être ajustée\"",
-   "u": "https://lcp.fr/actualites/facturation-electronique-la-reforme-est-necessaire-mais-elle-peut-encore-etre-ajustee",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-02T12:43:12.000Z",
-   "src": "LCP",
-   "t": "Aliments ultra-transformés: des députés dénoncent l'impact environnemental et prônent un durcissement de la réglementation",
-   "u": "https://lcp.fr/actualites/aliments-ultra-transformes-des-deputes-denoncent-l-impact-environnemental-et-pronent-un",
-   "tag": "Environnement"
-  },
-  {
-   "iso": "2026-12-02T09:10:50.000Z",
-   "src": "LCP",
-   "t": "Après les animaleries, les députés interdisent la vente de chiens et de chats dans les foires et salons",
-   "u": "https://lcp.fr/actualites/apres-les-animaleries-les-deputes-interdisent-la-vente-de-chiens-et-de-chats-dans-les",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-02T08:02:19.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: Sébastien Lecornu prêt à recourir au 49.3",
-   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-pret-a-recourir-au-493-446182",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-01T20:00:52.000Z",
-   "src": "LCP",
-   "t": "Indemnisation des victimes d'essais nucléaires: au terme d'un bras de fer avec le gouvernement, les députés adoptent définitivement le texte",
-   "u": "https://lcp.fr/actualites/indemnisation-des-victimes-d-essais-nucleaires-au-terme-d-un-bras-de-fer-avec-le",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-01T18:40:56.000Z",
-   "src": "LCP",
-   "t": "Pourquoi le déplacement de Marine Le Pen à Rome signe un rapprochement avec Giorgia Meloni",
-   "u": "https://lcp.fr/actualites/pourquoi-le-deplacement-de-marine-le-pen-a-rome-signe-un-rapprochement-avec-giorgia",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-01T16:46:06.000Z",
-   "src": "LCP",
-   "t": "Droit de vote à 16 ans: \"C'est prendre au sérieux les problèmes que la jeunesse soulève\", lance Mathilde Panot à Sébastien Lecornu",
-   "u": "https://lcp.fr/actualites/droit-de-vote-a-16-ans-c-est-prendre-au-serieux-les-problemes-que-la-jeunesse-souleve",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-01T16:41:34.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: pour Dominique de Villepin, David Lisnard n’a \"aucune chance d'arriver au pouvoir\"",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-pour-dominique-de-villepin-david-lisnard-n-a-aucune-chance-d-arriver",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-01T13:36:41.000Z",
-   "src": "LCP",
-   "t": "Devant les députés du MoDem, François Bayrou esquisse le profil d'un candidat qui pourrait rassembler la droite et le centre",
-   "u": "https://lcp.fr/actualites/devant-les-deputes-du-modem-francois-bayrou-esquisse-le-profil-d-un-candidat-qui",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-01T12:37:47.000Z",
-   "src": "LCP",
-   "t": "Présidentielle: départs en série dans l'équipe de campagne de Teddy Riner",
-   "u": "https://lcp.fr/actualites/presidentielle-departs-en-serie-dans-l-equipe-de-campagne-de-teddy-riner-446152",
-   "tag": "Présidentielle"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31110",
-   "iso": "2026-12-07T15:00:00.000Z",
-   "items": [
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre le Gouvernement de la République Française et le Gouvernement de la République de l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31111",
-   "iso": "2026-12-07T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à faciliter la création et le fonctionnement des communes nouvelles",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31112",
    "iso": "2026-12-08T08:00:00.000Z",
@@ -7470,6 +7563,11 @@
      "cat": "International"
     },
     {
+     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
      "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
      "vote": false,
      "cat": "Budget"
@@ -7478,11 +7576,6 @@
      "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
      "vote": false,
      "cat": "Budget"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
-     "vote": false,
-     "cat": "Social"
     },
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
@@ -7511,6 +7604,26 @@
      "cat": ""
     },
     {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
      "cat": ""
@@ -7527,12 +7640,12 @@
    "iso": "2026-12-10T08:00:00.000Z",
    "items": [
     {
-     "t": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+     "t": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
      "vote": false,
-     "cat": "Institutions"
+     "cat": ""
     },
     {
-     "t": "Discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+     "t": "Discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
      "vote": false,
      "cat": ""
     },
@@ -7547,7 +7660,12 @@
      "cat": "Environnement"
     },
     {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
+     "t": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
      "vote": false,
      "cat": ""
     },
@@ -7562,12 +7680,7 @@
      "cat": ""
     },
     {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
+     "t": "Discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
      "vote": false,
      "cat": ""
     }
@@ -7578,12 +7691,12 @@
    "iso": "2026-12-10T14:00:00.000Z",
    "items": [
     {
-     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
      "vote": false,
-     "cat": "Institutions"
+     "cat": ""
     },
     {
-     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
      "vote": false,
      "cat": ""
     },
@@ -7598,7 +7711,12 @@
      "cat": "Environnement"
     },
     {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
+     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
      "vote": false,
      "cat": ""
     },
@@ -7613,12 +7731,7 @@
      "cat": ""
     },
     {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
      "vote": false,
      "cat": ""
     }
@@ -7629,12 +7742,12 @@
    "iso": "2026-12-10T20:30:00.000Z",
    "items": [
     {
-     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
      "vote": false,
-     "cat": "Institutions"
+     "cat": ""
     },
     {
-     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
      "vote": false,
      "cat": ""
     },
@@ -7649,7 +7762,12 @@
      "cat": "Environnement"
     },
     {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
+     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
      "vote": false,
      "cat": ""
     },
@@ -7664,12 +7782,7 @@
      "cat": ""
     },
     {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
      "vote": false,
      "cat": ""
     }
