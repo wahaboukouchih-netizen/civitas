@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:47:44.799Z",
+ "updated": "2026-12-09T18:15:28.354Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7169,6 +7169,90 @@
  ],
  "news": [
   {
+   "iso": "2026-12-09T17:59:35.000Z",
+   "src": "LCP",
+   "t": "Protection de l'enfance: ce que prévoit le projet de loi en passe d'être définitivement adopté après le vote des députés",
+   "u": "https://lcp.fr/actualites/protection-de-l-enfance-ce-que-prevoit-le-projet-de-loi-en-passe-d-etre-definitivement",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-09T17:46:05.000Z",
+   "src": "LCP",
+   "t": "Affaire libyenne: le policier qui révèle les coulisses de l'enquête sur Nicolas Sarkozy visé par une enquête administrative",
+   "u": "https://lcp.fr/actualites/affaire-libyenne-le-policier-qui-revele-les-coulisses-de-l-enquete-sur-nicolas-sarkozy",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-09T15:57:05.000Z",
+   "src": "LCP",
+   "t": "Motions de censure sur le budget de la Sécu: date d'examen, conditions pour renverser le gouvernement, scénarios possibles... LCP vous dit tout",
+   "u": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-09T15:03:32.000Z",
+   "src": "LCP",
+   "t": "Aides publiques aux entreprises: deux députés pointent un manque de transparence et une efficacité mitigée malgré un coût important",
+   "u": "https://lcp.fr/actualites/aides-publiques-aux-entreprises-deux-deputes-pointent-un-manque-de-transparence-et-une",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-09T11:56:47.000Z",
+   "src": "LCP",
+   "t": "En quoi consiste la motion de censure \"constructive\" que vont défendre Les Démocrates ce jeudi?",
+   "u": "https://lcp.fr/actualites/en-quoi-consiste-la-motion-de-censure-constructive-que-vont-defendre-les-democrates-ce",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-09T10:40:18.000Z",
+   "src": "LCP",
+   "t": "Emmanuel Macron demande de \"nouvelles consultations\" sur les dates de l'élection présidentielle",
+   "u": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-09T08:58:02.000Z",
+   "src": "LCP",
+   "t": "Lycéens, retraités, agriculteurs… qui bénéficie des derniers ajustements du budget du gouvernement?",
+   "u": "https://lcp.fr/actualites/lyceens-retraites-agriculteurs-qui-beneficie-des-derniers-ajustements-du-budget-du",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-08T21:55:05.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement au sujet de l'abattement fiscal des retraités",
+   "u": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-08T21:15:59.000Z",
+   "src": "LCP",
+   "t": "Après le 49.3, Yaël Braun-Pivet appelle à la \"responsabilité\" pour ne pas censurer le gouvernement afin de doter la France d'un budget",
+   "u": "https://lcp.fr/actualites/apres-le-493-yael-braun-pivet-appelle-a-la-responsabilite-pour-ne-pas-censurer-le",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-08T18:49:05.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: comment le gouvernement a fait de la \"réversibilité\" un argument de la non-censure",
+   "u": "https://lcp.fr/actualites/budget-2027-comment-le-gouvernement-a-fait-de-la-reversibilite-un-argument-de-la-non",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-08T17:55:16.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: \"passage en force\", \"solution la moins pire\"... Les réactions au 49.3 déclenché par Sébastien Lecornu",
+   "u": "https://lcp.fr/actualites/budget-2027-passage-en-force-solution-la-moins-pire-les-reactions-au-493-declenche-par",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-08T17:18:14.000Z",
+   "src": "LCP",
+   "t": "Après le 49.3 sur le budget de la Sécu, le gouvernement devra affronter deux motions de censure de gauche",
+   "u": "https://lcp.fr/actualites/apres-le-493-sur-le-budget-de-la-secu-le-gouvernement-devra-affronter-deux-motions-de",
+   "tag": "Budget"
+  },
+  {
    "iso": "2026-12-08T15:42:29.000Z",
    "src": "LCP",
    "t": "Budget 2027: Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale",
@@ -7363,181 +7447,9 @@
    "t": "Depuis l’élection d’Emmanuel Macron, deux Français sur trois estiment que la liberté des médias s’est dégradée",
    "u": "https://lcp.fr/actualites/depuis-l-election-d-emmanuel-macron-deux-francais-sur-trois-estiment-que-la-liberte-des",
    "tag": "Institutions"
-  },
-  {
-   "iso": "2026-12-03T15:53:27.000Z",
-   "src": "LCP",
-   "t": "Esclavage: l'Assemblée nationale vote à l'unanimité un texte visant à \"examiner les conditions\" d'une \"réparation\"",
-   "u": "https://lcp.fr/actualites/esclavage-l-assemblee-nationale-vote-a-l-unanimite-un-texte-visant-a-examiner-les",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-03T12:07:14.000Z",
-   "src": "LCP",
-   "t": "Malgré la polémique, Mathilde Panot \"appelle vraiment les enfants à convaincre leurs parents et leurs grands-parents\" de voter Mélenchon",
-   "u": "https://lcp.fr/actualites/malgre-la-polemique-mathilde-panot-appelle-vraiment-les-enfants-a-convaincre-leurs",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-03T11:45:15.000Z",
-   "src": "LCP",
-   "t": "\"Le plus raté de la Ve République\": le jugement sévère d’Edouard Philippe sur le second quinquennat d’Emmanuel Macron",
-   "u": "https://lcp.fr/actualites/le-plus-rate-de-la-ve-republique-le-jugement-severe-d-edouard-philippe-sur-le-second",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-03T11:03:27.000Z",
-   "src": "LCP",
-   "t": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
-   "u": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-03T10:25:32.000Z",
-   "src": "LCP",
-   "t": "Cancer du sein: les députés demandent au gouvernement de l'inscrire parmi les maladies professionnelles",
-   "u": "https://lcp.fr/actualites/cancer-du-sein-les-deputes-demandent-au-gouvernement-de-l-inscrire-parmi-les-maladies",
-   "tag": "Santé"
-  },
-  {
-   "iso": "2026-12-03T08:34:13.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-03T07:59:58.000Z",
-   "src": "LCP",
-   "t": "PMA: les députés votent en faveur des tests sur les embryons pour éviter les fausses couches",
-   "u": "https://lcp.fr/actualites/pma-les-deputes-votent-en-faveur-des-tests-sur-les-embryons-pour-eviter-les-fausses",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-03T06:05:02.000Z",
-   "src": "LCP",
-   "t": "Congé climatique: face à l'aggravation des canicules, les députés écologistes veulent adapter le droit du travail",
-   "u": "https://lcp.fr/actualites/conge-climatique-face-a-l-aggravation-des-canicules-les-deputes-ecologistes-veulent",
-   "tag": "Social"
-  },
-  {
-   "iso": "2026-12-02T23:45:27.000Z",
-   "src": "LCP",
-   "t": "Logement: échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi?",
-   "u": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour",
-   "tag": "Logement"
-  },
-  {
-   "iso": "2026-12-02T16:50:15.000Z",
-   "src": "LCP",
-   "t": "Pour protéger \"l'aléa sportif\" dans le football, le député Alexandre Portier veut interdire la multipropriété",
-   "u": "https://lcp.fr/actualites/pour-proteger-l-alea-sportif-dans-le-football-le-depute-alexandre-portier-veut-interdire",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-02T15:45:51.000Z",
-   "src": "LCP",
-   "t": "\"Stratégique pour le pays\": les acteurs du nucléaire défendent le projet de construction des EPR2",
-   "u": "https://lcp.fr/actualites/strategique-pour-le-pays-les-acteurs-du-nucleaire-defendent-le-projet-de-construction",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-02T14:25:07.000Z",
-   "src": "LCP",
-   "t": "\"Jusqu’à Noël pour décider\": Gabriel Attal fixe une échéance pour la primaire et donne rendez-vous en janvier",
-   "u": "https://lcp.fr/actualites/jusqu-a-noel-pour-decider-gabriel-attal-fixe-une-echeance-pour-la-primaire-et-donne",
-   "tag": "Politique"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31112",
-   "iso": "2026-12-08T08:00:00.000Z",
-   "items": [
-    {
-     "t": "Questions orales sans débat (salle Lamartine)",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31113",
-   "iso": "2026-12-08T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Questions au Gouvernement",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31114",
-   "iso": "2026-12-08T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à faciliter la création et le fonctionnement des communes nouvelles",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Éventuellement, suite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Éventuellement, suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à améliorer les moyens d’action de l’Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l’exercice des missions d’expert judiciaire",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31115",
    "iso": "2026-12-09T13:00:00.000Z",
@@ -7809,6 +7721,11 @@
    "iso": "2026-12-11T14:00:00.000Z",
    "items": [
     {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
      "cat": ""
@@ -7830,6 +7747,11 @@
    "iso": "2026-12-11T20:30:00.000Z",
    "items": [
     {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
      "cat": ""
@@ -7840,12 +7762,12 @@
      "cat": "Budget"
     },
     {
-     "t": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
+     "t": "Suite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
     },
     {
-     "t": "Suite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
+     "t": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
     }
@@ -7868,6 +7790,52 @@
    ]
   },
   {
+   "id": "RUANR5L17S2027IDS31150",
+   "iso": "2026-12-14T15:00:00.000Z",
+   "items": [
+    {
+     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Éventuellement, discussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
+     "t": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Éventuellement, suite de la nouvelle lecture du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    }
+   ]
+  },
+  {
    "id": "RUANR5L17S2027IDS31126",
    "iso": "2026-12-14T20:30:00.000Z",
    "items": [
@@ -7884,6 +7852,52 @@
    ]
   },
   {
+   "id": "RUANR5L17S2027IDS31151",
+   "iso": "2026-12-14T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    }
+   ]
+  },
+  {
    "id": "RUANR5L17S2027IDS31127",
    "iso": "2026-12-15T14:00:00.000Z",
    "items": [
@@ -7893,12 +7907,22 @@
      "cat": ""
     },
     {
+     "t": "Discussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
      "t": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
      "vote": false,
      "cat": "Sécurité et justice"
     },
     {
      "t": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
+    },
+    {
+     "t": "Nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
      "vote": false,
      "cat": "Logement"
     },
@@ -7919,6 +7943,11 @@
    "iso": "2026-12-15T20:30:00.000Z",
    "items": [
     {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
@@ -7932,6 +7961,11 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     },
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
@@ -7950,9 +7984,19 @@
      "cat": ""
     },
     {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
      "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
      "vote": false,
      "cat": "International"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     },
     {
      "t": "Discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
@@ -7981,9 +8025,19 @@
    "iso": "2026-12-16T20:30:00.000Z",
    "items": [
     {
+     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
+     "vote": false,
+     "cat": "Social"
+    },
+    {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     }
    ]
   },
@@ -7995,6 +8049,11 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     }
    ]
   },
@@ -8006,6 +8065,11 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     }
    ]
   },
@@ -8017,6 +8081,11 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     }
    ]
   },
@@ -8028,6 +8097,11 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     }
    ]
   },
@@ -8039,6 +8113,11 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     }
    ]
   },
@@ -8050,6 +8129,11 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     }
    ]
   }
