@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:15:28.354Z",
+ "updated": "2026-12-10T20:00:15.957Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,1338 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10395",
+   "inst": "AN",
+   "n": 10395,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 121,
+   "c": 0,
+   "a": 15,
+   "votants": 136,
+   "maj": 61,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 121 voix pour, 0 contre et 15 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     36,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     15
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     13,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     28,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10395"
+    ]
+   ]
+  },
+  {
+   "id": "an-10394",
+   "inst": "AN",
+   "n": 10394,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 8 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 107,
+   "c": 14,
+   "a": 14,
+   "votants": 135,
+   "maj": 61,
+   "brief": "Vote sur un article du texte. Adopté par 107 voix pour, 14 contre et 14 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     36,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     14,
+     1
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     12
+    ],
+    [
+     "Les Démocrates",
+     28,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10394"
+    ]
+   ]
+  },
+  {
+   "id": "an-10393",
+   "inst": "AN",
+   "n": 10393,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 7 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 121,
+   "c": 0,
+   "a": 15,
+   "votants": 136,
+   "maj": 61,
+   "brief": "Vote sur un article du texte. Adopté par 121 voix pour, 0 contre et 15 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     36,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     15
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     13,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     28,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10393"
+    ]
+   ]
+  },
+  {
+   "id": "an-10392",
+   "inst": "AN",
+   "n": 10392,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 6 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 136,
+   "c": 0,
+   "a": 0,
+   "votants": 136,
+   "maj": 69,
+   "brief": "Vote sur un article du texte. Adopté par 136 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     36,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     15,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     13,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     28,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10392"
+    ]
+   ]
+  },
+  {
+   "id": "an-10391",
+   "inst": "AN",
+   "n": 10391,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 5 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 120,
+   "c": 0,
+   "a": 14,
+   "votants": 134,
+   "maj": 61,
+   "brief": "Vote sur un article du texte. Adopté par 120 voix pour, 0 contre et 14 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     36,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     14
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     12,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     28,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10391"
+    ]
+   ]
+  },
+  {
+   "id": "an-10390",
+   "inst": "AN",
+   "n": 10390,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 4 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 101,
+   "c": 1,
+   "a": 27,
+   "votants": 129,
+   "maj": 52,
+   "brief": "Vote sur un article du texte. Adopté par 101 voix pour, 1 contre et 27 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     35,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     11,
+     1,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     14
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     12
+    ],
+    [
+     "Les Démocrates",
+     27,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10390"
+    ]
+   ]
+  },
+  {
+   "id": "an-10389",
+   "inst": "AN",
+   "n": 10389,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 3 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 131,
+   "c": 0,
+   "a": 0,
+   "votants": 131,
+   "maj": 66,
+   "brief": "Vote sur un article du texte. Adopté par 131 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     35,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     14,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     12,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     27,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     8,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10389"
+    ]
+   ]
+  },
+  {
+   "id": "an-10388",
+   "inst": "AN",
+   "n": 10388,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article 2 de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 115,
+   "c": 0,
+   "a": 13,
+   "votants": 128,
+   "maj": 58,
+   "brief": "Vote sur un article du texte. Adopté par 115 voix pour, 0 contre et 13 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     35,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     13
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     11,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     27,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10388"
+    ]
+   ]
+  },
+  {
+   "id": "an-10387",
+   "inst": "AN",
+   "n": 10387,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'article premier de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 117,
+   "c": 14,
+   "a": 0,
+   "votants": 131,
+   "maj": 66,
+   "brief": "Vote sur un article du texte. Adopté par 117 voix pour, 14 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     35,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     13,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     14,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     11,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     27,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     9,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10387"
+    ]
+   ]
+  },
+  {
+   "id": "an-10386",
+   "inst": "AN",
+   "n": 10386,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 1 de Mme Legrain et l'amendement identique suivant à l'article premier de la proposition de loi visant à conforter la filière cinématographique en France (première lecture)",
+   "p": 30,
+   "c": 89,
+   "a": 12,
+   "votants": 131,
+   "maj": 60,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 89 contre et 12 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     35,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     14,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     1,
+     1,
+     6
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     3,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     11,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     27,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     8,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     0,
+     3
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10386"
+    ]
+   ]
+  },
+  {
+   "id": "an-10385",
+   "inst": "AN",
+   "n": 10385,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l'Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d'administration de l'ONF (première lecture)",
+   "p": 89,
+   "c": 1,
+   "a": 0,
+   "votants": 90,
+   "maj": 46,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 89 voix pour, 1 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     19,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     8,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     4,
+     1,
+     0
+    ],
+    [
+     "Les Démocrates",
+     26,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     5,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     2,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10385"
+    ]
+   ]
+  },
+  {
+   "id": "an-10384",
+   "inst": "AN",
+   "n": 10384,
+   "date": "2026-12-09",
+   "type": "scrutin public ordinaire",
+   "cat": "International",
+   "res": true,
+   "title": "L'article unique du projet de loi autorisant la ratification de l’accord de passation conjointe de marché en vue de l’acquisition d’une plateforme centrale commune pour le mécanisme d’ajustement carbone aux frontières (première lecture)",
+   "p": 74,
+   "c": 18,
+   "a": 21,
+   "votants": 113,
+   "maj": 47,
+   "brief": "Vote sur un article du texte. Adopté par 74 voix pour, 18 contre et 21 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     21
+    ],
+    [
+     "Ensemble pour la République",
+     20,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     18,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     9,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     10,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     13,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     2,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10384"
+    ]
+   ]
+  },
+  {
+   "id": "an-10383",
+   "inst": "AN",
+   "n": 10383,
+   "date": "2026-12-09",
+   "type": "scrutin public solennel",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire)",
+   "p": 420,
+   "c": 0,
+   "a": 1,
+   "votants": 421,
+   "maj": 211,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 420 voix pour, 0 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     95,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     76,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     51,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     40,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     35,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     26,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     28,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     26,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     12,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     14,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     13,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383"
+    ]
+   ]
+  },
+  {
+   "id": "an-10382",
+   "inst": "AN",
+   "n": 10382,
+   "date": "2026-12-09",
+   "type": "scrutin public solennel",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire)",
+   "p": 321,
+   "c": 5,
+   "a": 138,
+   "votants": 464,
+   "maj": 164,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 321 voix pour, 5 contre et 138 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     102,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     74,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     56
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     0,
+     51
+    ],
+    [
+     "Droite Républicaine",
+     41,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     1,
+     0,
+     27
+    ],
+    [
+     "Les Démocrates",
+     30,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     27,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     18,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     16,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     5,
+     4
+    ],
+    [
+     "Non inscrit",
+     6,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382"
+    ]
+   ]
+  },
   {
    "id": "an-10381",
    "inst": "AN",
@@ -5473,1176 +6805,6 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10316"
     ]
    ]
-  },
-  {
-   "id": "an-10315",
-   "inst": "AN",
-   "n": 10315,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 84,
-   "c": 21,
-   "a": 26,
-   "votants": 131,
-   "maj": 53,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 84 voix pour, 21 contre et 26 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     0,
-     25
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     12,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     31,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     16,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     32,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10315"
-    ]
-   ]
-  },
-  {
-   "id": "an-10314",
-   "inst": "AN",
-   "n": 10314,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 37 de M. Michoux au titre de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 22,
-   "c": 99,
-   "a": 2,
-   "votants": 123,
-   "maj": 61,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 22 voix pour, 99 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     14,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     26,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     16,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     31,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10314"
-    ]
-   ]
-  },
-  {
-   "id": "an-10313",
-   "inst": "AN",
-   "n": 10313,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 24 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 31,
-   "c": 90,
-   "a": 2,
-   "votants": 123,
-   "maj": 61,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 31 voix pour, 90 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     2,
-     9,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     26,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10313"
-    ]
-   ]
-  },
-  {
-   "id": "an-10312",
-   "inst": "AN",
-   "n": 10312,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 23 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 29,
-   "c": 89,
-   "a": 2,
-   "votants": 120,
-   "maj": 60,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 29 voix pour, 89 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     11,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     25,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10312"
-    ]
-   ]
-  },
-  {
-   "id": "an-10311",
-   "inst": "AN",
-   "n": 10311,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 22 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 29,
-   "c": 91,
-   "a": 2,
-   "votants": 122,
-   "maj": 61,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 29 voix pour, 91 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     11,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     26,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10311"
-    ]
-   ]
-  },
-  {
-   "id": "an-10310",
-   "inst": "AN",
-   "n": 10310,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 21 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 29,
-   "c": 92,
-   "a": 2,
-   "votants": 123,
-   "maj": 61,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 29 voix pour, 92 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     14,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     26,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     28,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10310"
-    ]
-   ]
-  },
-  {
-   "id": "an-10309",
-   "inst": "AN",
-   "n": 10309,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 20 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 29,
-   "c": 93,
-   "a": 3,
-   "votants": 125,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 29 voix pour, 93 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     14,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     25,
-     1
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10309"
-    ]
-   ]
-  },
-  {
-   "id": "an-10308",
-   "inst": "AN",
-   "n": 10308,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 13 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 28,
-   "c": 94,
-   "a": 2,
-   "votants": 124,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 28 voix pour, 94 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     27,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     14,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     26,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     13,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10308"
-    ]
-   ]
-  },
-  {
-   "id": "an-10307",
-   "inst": "AN",
-   "n": 10307,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 44 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 32,
-   "c": 93,
-   "a": 2,
-   "votants": 127,
-   "maj": 63,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 32 voix pour, 93 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     29,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     2,
-     13,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     24,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     15,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10307"
-    ]
-   ]
-  },
-  {
-   "id": "an-10306",
-   "inst": "AN",
-   "n": 10306,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 45 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 30,
-   "c": 90,
-   "a": 3,
-   "votants": 123,
-   "maj": 61,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 90 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     2,
-     13,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     22,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     15,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     1
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10306"
-    ]
-   ]
-  },
-  {
-   "id": "an-10305",
-   "inst": "AN",
-   "n": 10305,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 41 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 32,
-   "c": 90,
-   "a": 3,
-   "votants": 125,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 32 voix pour, 90 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     29,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     2,
-     13,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     22,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     15,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     1
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10305"
-    ]
-   ]
-  },
-  {
-   "id": "an-10304",
-   "inst": "AN",
-   "n": 10304,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 42 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 32,
-   "c": 90,
-   "a": 3,
-   "votants": 125,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 32 voix pour, 90 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     29,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     2,
-     13,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     22,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     15,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     1
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10304"
-    ]
-   ]
-  },
-  {
-   "id": "an-10303",
-   "inst": "AN",
-   "n": 10303,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 43 de M. Weber à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 30,
-   "c": 89,
-   "a": 3,
-   "votants": 122,
-   "maj": 60,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 89 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     29,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     15,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     22,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     15,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     28,
-     1
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10303"
-    ]
-   ]
-  },
-  {
-   "id": "an-10302",
-   "inst": "AN",
-   "n": 10302,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Santé",
-   "res": false,
-   "title": "L'amendement n° 12 de M. Jordan à l'article premier de la proposition de loi visant à garantir l'accès à un panier diversifié de denrées alimentaires favorables à la santé et vendues à prix coûtant (première lecture)",
-   "p": 30,
-   "c": 92,
-   "a": 2,
-   "votants": 124,
-   "maj": 62,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 92 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     29,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     15,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     22,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     15,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     5,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10302"
-    ]
-   ]
   }
  ],
  "eu": [
@@ -7169,6 +7331,76 @@
  ],
  "news": [
   {
+   "iso": "2026-12-10T18:02:59.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: abattement fiscal de 10% en faveur des retraités, de quoi parle-t-on?",
+   "u": "https://lcp.fr/actualites/budget-2027-abattement-fiscal-de-10-en-faveur-des-retraites-de-quoi-parle-t-on-446631",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-10T17:17:50.000Z",
+   "src": "LCP",
+   "t": "Rénovation énergétique des logements: les députés approuvent un texte visant à faciliter le financement des travaux",
+   "u": "https://lcp.fr/actualites/renovation-energetique-des-logements-les-deputes-approuvent-un-texte-visant-a-faciliter",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-10T15:42:53.000Z",
+   "src": "LCP",
+   "t": "Cybersécurité: vers l'adoption définitive du projet de loi \"cyber résilience\"",
+   "u": "https://lcp.fr/actualites/cybersecurite-vers-l-adoption-definitive-du-projet-de-loi-cyber-resilience-446624",
+   "tag": "Sécurité et justice"
+  },
+  {
+   "iso": "2026-12-10T13:20:04.000Z",
+   "src": "LCP",
+   "t": "Cinéma: l'aide du CNC pourra être retirée automatiquement si des violences sexuelles ont eu lieu sur le tournage",
+   "u": "https://lcp.fr/actualites/cinema-l-aide-du-cnc-pourra-etre-retiree-automatiquement-si-des-violences-sexuelles-ont",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-10T10:38:11.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: jusqu'à quand les dates de l'élection peuvent-elles être modifiées?",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-jusqu-a-quand-les-dates-de-l-election-peuvent-elles-etre-modifiees",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-10T09:00:20.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: Les Écologistes votent jusqu'à dimanche pour valider l'accord avec La France insoumise",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-votent-jusqu-a-dimanche-pour-valider-l-accord-avec",
+   "tag": "International"
+  },
+  {
+   "iso": "2026-12-10T08:20:10.000Z",
+   "src": "LCP",
+   "t": "Mediapart accuse les comptes Facebook de Jean-Luc Mélenchon d'avoir partagé des publications antisémites",
+   "u": "https://lcp.fr/actualites/mediapart-accuse-les-comptes-facebook-de-jean-luc-melenchon-d-avoir-partage-des",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-10T05:35:02.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
+   "tag": "Social"
+  },
+  {
+   "iso": "2026-12-09T22:35:20.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: vers un nouveau 49.3 après l'échec des négociations entre députés et sénateurs sur le budget de l'État",
+   "u": "https://lcp.fr/actualites/budget-2027-vers-un-nouveau-493-apres-l-echec-des-negociations-entre-deputes-et",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-09T19:30:03.000Z",
+   "src": "LCP",
+   "t": "Violences sexistes et sexuelles: vers l'adoption définitive d'une loi pour avertir les victimes avant la sortie de prison de leur agresseur",
+   "u": "https://lcp.fr/actualites/violences-sexistes-et-sexuelles-vers-l-adoption-definitive-d-une-loi-pour-avertir-les",
+   "tag": "Sécurité et justice"
+  },
+  {
    "iso": "2026-12-09T17:59:35.000Z",
    "src": "LCP",
    "t": "Protection de l'enfance: ce que prévoit le projet de loi en passe d'être définitivement adopté après le vote des députés",
@@ -7377,199 +7609,22 @@
    "t": "En meeting au Havre, Jean-Luc Mélenchon défie Édouard Philippe mais LFI a déjà un autre adversaire en ligne de mire",
    "u": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-04T20:11:54.000Z",
-   "src": "LCP",
-   "t": "Intelligence artificielle: fonction publique, modèle social, Europe... Ce qu'il faut retenir du débat présidentiel sur l'IA",
-   "u": "https://lcp.fr/actualites/intelligence-artificielle-fonction-publique-modele-social-europe-ce-qu-il-faut-retenir",
-   "tag": "Social"
-  },
-  {
-   "iso": "2026-12-04T17:00:47.000Z",
-   "src": "LCP",
-   "t": "Protection de l'enfance: vers l'adoption définitive du projet de loi, après l'accord entre députés et sénateurs",
-   "u": "https://lcp.fr/actualites/protection-de-l-enfance-vers-l-adoption-definitive-du-projet-de-loi-apres-l-accord-entre",
-   "tag": "International"
-  },
-  {
-   "iso": "2026-12-04T15:43:02.000Z",
-   "src": "LCP",
-   "t": "Ingérences étrangères: à cinq mois de la présidentielle, la France a déjà détecté plus de 150 opérations de déstabilisation",
-   "u": "https://lcp.fr/actualites/ingerences-etrangeres-a-cinq-mois-de-la-presidentielle-la-france-a-deja-detecte-plus-de",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-04T15:13:24.000Z",
-   "src": "LCP",
-   "t": "Des faux Corot aux arnaques à l’IA, l’Assemblée nationale s'attaque à une loi vieille de 131 ans",
-   "u": "https://lcp.fr/actualites/des-faux-corot-aux-arnaques-a-l-ia-l-assemblee-nationale-s-attaque-a-une-loi-vieille-de",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-04T12:30:41.000Z",
-   "src": "LCP",
-   "t": "\"Ce serait une catastrophe\": ce qui pourrait être bloqué jusqu’à l'automne 2027 en cas d'absence de budget",
-   "u": "https://lcp.fr/actualites/ce-serait-une-catastrophe-ce-qui-pourrait-etre-bloque-jusqu-a-l-automne-2027-en-cas-d",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-04T11:45:23.000Z",
-   "src": "LCP",
-   "t": "Banquet à Vannes samedi: le Canon français au cœur d'une bataille politique",
-   "u": "https://lcp.fr/actualites/banquet-a-vannes-samedi-le-canon-francais-au-coeur-d-une-bataille-politique-446251",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-04T07:42:02.000Z",
-   "src": "LCP",
-   "t": "Panier alimentaire à prix coûtant, cancer du sein, esclavage… Les quatre victoires des écologistes à l’Assemblée nationale",
-   "u": "https://lcp.fr/actualites/panier-alimentaire-a-prix-coutant-cancer-du-sein-esclavage-les-quatre-victoires-des",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-04T07:28:46.000Z",
-   "src": "LCP",
-   "t": "Attentat raciste de Trappes: pourquoi l’hommage national aux victimes crispe",
-   "u": "https://lcp.fr/actualites/attentat-raciste-de-trappes-pourquoi-l-hommage-national-aux-victimes-crispe-446291",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-03T19:02:23.000Z",
-   "src": "LCP",
-   "t": "Sécurité des personnels éducatifs: \"Une digue a cédé\", alertent les syndicats de proviseurs",
-   "u": "https://lcp.fr/actualites/securite-des-personnels-educatifs-une-digue-a-cede-alertent-les-syndicats-de-proviseurs",
-   "tag": "Sécurité et justice"
-  },
-  {
-   "iso": "2026-12-03T18:05:17.000Z",
-   "src": "LCP",
-   "t": "Depuis l’élection d’Emmanuel Macron, deux Français sur trois estiment que la liberté des médias s’est dégradée",
-   "u": "https://lcp.fr/actualites/depuis-l-election-d-emmanuel-macron-deux-francais-sur-trois-estiment-que-la-liberte-des",
-   "tag": "Institutions"
   }
  ],
  "agenda": [
   {
-   "id": "RUANR5L17S2027IDS31115",
-   "iso": "2026-12-09T13:00:00.000Z",
+   "id": "RUANR5L17S2027IDS31118",
+   "iso": "2026-12-10T14:00:00.000Z",
    "items": [
-    {
-     "t": "Questions au Gouvernement",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
-     "vote": false,
-     "cat": "International"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31116",
-   "iso": "2026-12-09T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la protection des enfants",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixe paritaire, de la proposition de loi visant à mettre fin au devoir conjugal",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de passation conjointe de marché en vue de l'acquisition d'une plateforme centrale commune pour le mécanisme d'ajustement carbone aux frontières",
-     "vote": false,
-     "cat": "International"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant la ratification de l'accord de protection des investissements entre l'Union européenne et ses États membres, d'une part, et la République socialiste du Vietnam, d'autre part",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs au cadre de déclaration applicable aux crypto-actifs, et l’approbation de l’addendum à l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements relatifs aux comptes financiers",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’avenant à la convention entre la France et l’Inde du 29 septembre 1992 en vue d’éviter les doubles impositions et de prévenir l’évasion fiscale en matière d’impôts sur le revenu et sur la fortune",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31117",
-   "iso": "2026-12-10T08:00:00.000Z",
-   "items": [
-    {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
-     "vote": false,
-     "cat": "Budget"
-    },
     {
      "t": "Discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
      "vote": false,
      "cat": "Environnement"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
+     "vote": false,
+     "cat": ""
     },
     {
      "t": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
@@ -7577,9 +7632,19 @@
      "cat": "Institutions"
     },
     {
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
+     "vote": false,
+     "cat": ""
+    },
+    {
      "t": "Discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
      "vote": false,
      "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
+     "vote": false,
+     "cat": "Budget"
     },
     {
      "t": "Discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
@@ -7599,81 +7664,10 @@
    ]
   },
   {
-   "id": "RUANR5L17S2027IDS31118",
-   "iso": "2026-12-10T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
-     "vote": false,
-     "cat": "Environnement"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
-  {
    "id": "RUANR5L17S2027IDS31119",
    "iso": "2026-12-10T20:30:00.000Z",
    "items": [
     {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
-     "vote": false,
-     "cat": "Environnement"
-    },
-    {
      "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
      "vote": false,
      "cat": "Institutions"
@@ -7684,9 +7678,29 @@
      "cat": ""
     },
     {
+     "t": "Suite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
+     "vote": false,
+     "cat": "Environnement"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
+     "vote": false,
+     "cat": ""
+    },
+    {
      "t": "Suite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
      "vote": false,
      "cat": "Santé"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
+     "vote": false,
+     "cat": "Budget"
     },
     {
      "t": "Suite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés",
@@ -7704,6 +7718,21 @@
    "id": "RUANR5L17S2027IDS31120",
    "iso": "2026-12-11T08:00:00.000Z",
    "items": [
+    {
+     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 115 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par M. Vallaud et 59 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
@@ -7736,7 +7765,7 @@
      "cat": "Budget"
     },
     {
-     "t": "Éventuellement, discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
+     "t": "Nouvelle lecture du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
     }
@@ -7762,12 +7791,60 @@
      "cat": "Budget"
     },
     {
-     "t": "Suite de la discussion, soit sur le rapport de la commission mixte paritaire, soit en nouvelle lecture, du projet de loi de finances pour 2027",
+     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
     },
     {
      "t": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31164",
+   "iso": "2026-12-13T15:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31166",
+   "iso": "2026-12-13T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31165",
+   "iso": "2026-12-14T08:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
     }
@@ -7809,7 +7886,7 @@
      "cat": "Social"
     },
     {
-     "t": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
+     "t": "Discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
      "vote": false,
      "cat": "Sécurité et justice"
     },
@@ -7829,7 +7906,7 @@
      "cat": "Budget"
     },
     {
-     "t": "Éventuellement, suite de la nouvelle lecture du projet de loi de finances pour 2027",
+     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
     }
