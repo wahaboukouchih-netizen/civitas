@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:00:15.957Z",
+ "updated": "2026-12-11T21:13:56.433Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,1920 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10420",
+   "inst": "AN",
+   "n": 10420,
+   "date": "2026-12-11",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 59 députés",
+   "p": 172,
+   "c": 0,
+   "a": 0,
+   "votants": 172,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 172 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     66,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     53,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     38,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10420"
+    ]
+   ]
+  },
+  {
+   "id": "an-10419",
+   "inst": "AN",
+   "n": 10419,
+   "date": "2026-12-11",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 115 députés",
+   "p": 125,
+   "c": 0,
+   "a": 0,
+   "votants": 125,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 125 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     68,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     38,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10419"
+    ]
+   ]
+  },
+  {
+   "id": "an-10418",
+   "inst": "AN",
+   "n": 10418,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 9 de Mme Hamdane après l'article premier de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés (première lecture)",
+   "p": 14,
+   "c": 42,
+   "a": 2,
+   "votants": 58,
+   "maj": 29,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 14 voix pour, 42 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     12,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     8,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     0,
+     2
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     24,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10418"
+    ]
+   ]
+  },
+  {
+   "id": "an-10417",
+   "inst": "AN",
+   "n": 10417,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 62,
+   "c": 0,
+   "a": 20,
+   "votants": 82,
+   "maj": 32,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 62 voix pour, 0 contre et 20 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     19,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     4,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     11
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     6
+    ],
+    [
+     "Les Démocrates",
+     28,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     3
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10417"
+    ]
+   ]
+  },
+  {
+   "id": "an-10416",
+   "inst": "AN",
+   "n": 10416,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 19 de Mme Erodi après l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 25,
+   "c": 58,
+   "a": 0,
+   "votants": 83,
+   "maj": 42,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 58 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     19,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     27,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10416"
+    ]
+   ]
+  },
+  {
+   "id": "an-10415",
+   "inst": "AN",
+   "n": 10415,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 17 de M. Tivoli à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 20,
+   "c": 49,
+   "a": 10,
+   "votants": 79,
+   "maj": 35,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 20 voix pour, 49 contre et 10 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     18,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     4,
+     6
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     4,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     2,
+     4
+    ],
+    [
+     "Les Démocrates",
+     1,
+     25,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10415"
+    ]
+   ]
+  },
+  {
+   "id": "an-10414",
+   "inst": "AN",
+   "n": 10414,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 18 de Mme Erodi à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 24,
+   "c": 35,
+   "a": 19,
+   "votants": 78,
+   "maj": 30,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 35 contre et 19 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     18
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     4,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     24,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10414"
+    ]
+   ]
+  },
+  {
+   "id": "an-10413",
+   "inst": "AN",
+   "n": 10413,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 13 de M. Tivoli à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 19,
+   "c": 49,
+   "a": 10,
+   "votants": 78,
+   "maj": 35,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 19 voix pour, 49 contre et 10 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     18,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     10
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     4,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     6,
+     0
+    ],
+    [
+     "Les Démocrates",
+     1,
+     25,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10413"
+    ]
+   ]
+  },
+  {
+   "id": "an-10412",
+   "inst": "AN",
+   "n": 10412,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 20 de M. Tivoli à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 19,
+   "c": 56,
+   "a": 0,
+   "votants": 75,
+   "maj": 38,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 19 voix pour, 56 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     18,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     1,
+     10,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     3,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     6,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     25,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10412"
+    ]
+   ]
+  },
+  {
+   "id": "an-10411",
+   "inst": "AN",
+   "n": 10411,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 16 de Mme Erodi à l'article 3 de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 23,
+   "c": 52,
+   "a": 0,
+   "votants": 75,
+   "maj": 38,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 52 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     18,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     3,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     23,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10411"
+    ]
+   ]
+  },
+  {
+   "id": "an-10410",
+   "inst": "AN",
+   "n": 10410,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 15 de Mme Erodi après l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 26,
+   "c": 32,
+   "a": 19,
+   "votants": 77,
+   "maj": 30,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 26 voix pour, 32 contre et 19 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     19
+    ],
+    [
+     "Ensemble pour la République",
+     2,
+     4,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     4,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     23,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10410"
+    ]
+   ]
+  },
+  {
+   "id": "an-10409",
+   "inst": "AN",
+   "n": 10409,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 7 de M. Tivoli à l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 19,
+   "c": 56,
+   "a": 0,
+   "votants": 75,
+   "maj": 38,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 19 voix pour, 56 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     19,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     11,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     5,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     6,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     22,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10409"
+    ]
+   ]
+  },
+  {
+   "id": "an-10408",
+   "inst": "AN",
+   "n": 10408,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 9 de M. Tivoli à l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 24,
+   "c": 39,
+   "a": 8,
+   "votants": 71,
+   "maj": 32,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 39 contre et 8 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     19,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     6
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     5,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     2,
+     2,
+     2
+    ],
+    [
+     "Les Démocrates",
+     0,
+     23,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10408"
+    ]
+   ]
+  },
+  {
+   "id": "an-10407",
+   "inst": "AN",
+   "n": 10407,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 12 de Mme Erodi à l'article 2 bis de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 25,
+   "c": 54,
+   "a": 0,
+   "votants": 79,
+   "maj": 40,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 54 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     19,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     26,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10407"
+    ]
+   ]
+  },
+  {
+   "id": "an-10406",
+   "inst": "AN",
+   "n": 10406,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": true,
+   "title": "L'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 60,
+   "c": 0,
+   "a": 18,
+   "votants": 78,
+   "maj": 31,
+   "brief": "Vote sur un article du texte. Adopté par 60 voix pour, 0 contre et 18 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     19,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     11
+    ],
+    [
+     "Socialistes et apparentés",
+     4,
+     0,
+     1
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     6
+    ],
+    [
+     "Les Démocrates",
+     27,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     3,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10406"
+    ]
+   ]
+  },
+  {
+   "id": "an-10405",
+   "inst": "AN",
+   "n": 10405,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 10 de Mme Erodi à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 25,
+   "c": 53,
+   "a": 0,
+   "votants": 78,
+   "maj": 40,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 53 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     18,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     6,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     26,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10405"
+    ]
+   ]
+  },
+  {
+   "id": "an-10404",
+   "inst": "AN",
+   "n": 10404,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 14 de Mme Erodi à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 23,
+   "c": 50,
+   "a": 0,
+   "votants": 73,
+   "maj": 37,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 50 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     18,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     4,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     23,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10404"
+    ]
+   ]
+  },
+  {
+   "id": "an-10403",
+   "inst": "AN",
+   "n": 10403,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 8 de Mme Erodi à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 23,
+   "c": 48,
+   "a": 0,
+   "votants": 71,
+   "maj": 36,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 48 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     17,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     6,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     4,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     22,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10403"
+    ]
+   ]
+  },
+  {
+   "id": "an-10402",
+   "inst": "AN",
+   "n": 10402,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Santé",
+   "res": false,
+   "title": "L'amendement n° 4 de M. Tivoli à l'article premier de la proposition de loi visant à renforcer la protection et l'accompagnement des dirigeants d'entreprise confrontés à la maladie (première lecture)",
+   "p": 17,
+   "c": 49,
+   "a": 0,
+   "votants": 66,
+   "maj": 34,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 17 voix pour, 49 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     17,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     5,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     3,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     24,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10402"
+    ]
+   ]
+  },
+  {
+   "id": "an-10401",
+   "inst": "AN",
+   "n": 10401,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Autres",
+   "res": false,
+   "title": "L'amendement n° 8 de M. Aurélien Taché et l'amendement identique suivant de suppression de l'article premier de la proposition de loi visant à améliorer l'efficacité de l'État au niveau local (première lecture)",
+   "p": 34,
+   "c": 65,
+   "a": 0,
+   "votants": 99,
+   "maj": 50,
+   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 34 voix pour, 65 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     21,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     13,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     28,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     5,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10401"
+    ]
+   ]
+  },
+  {
+   "id": "an-10400",
+   "inst": "AN",
+   "n": 10400,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Budget",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture)",
+   "p": 64,
+   "c": 0,
+   "a": 54,
+   "votants": 118,
+   "maj": 33,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 64 voix pour, 0 contre et 54 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     31
+    ],
+    [
+     "Ensemble pour la République",
+     11,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     9
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     0,
+     6
+    ],
+    [
+     "Écologiste et Social",
+     12,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     27,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     0,
+     7
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10400"
+    ]
+   ]
+  },
+  {
+   "id": "an-10399",
+   "inst": "AN",
+   "n": 10399,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Budget",
+   "res": true,
+   "title": "L'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture)",
+   "p": 83,
+   "c": 1,
+   "a": 16,
+   "votants": 100,
+   "maj": 43,
+   "brief": "Vote sur un article du texte. Adopté par 83 voix pour, 1 contre et 16 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     22,
+     1,
+     7
+    ],
+    [
+     "Ensemble pour la République",
+     9,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     3
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     1,
+     0,
+     5
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     25,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     0,
+     1
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10399"
+    ]
+   ]
+  },
+  {
+   "id": "an-10398",
+   "inst": "AN",
+   "n": 10398,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Budget",
+   "res": true,
+   "title": "L'amendement n° 16 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture)",
+   "p": 77,
+   "c": 1,
+   "a": 35,
+   "votants": 113,
+   "maj": 40,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 77 voix pour, 1 contre et 35 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     31
+    ],
+    [
+     "Ensemble pour la République",
+     9,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     8,
+     1,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     12,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     26,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     5,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     2
+    ],
+    [
+     "Non inscrit",
+     0,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10398"
+    ]
+   ]
+  },
+  {
+   "id": "an-10397",
+   "inst": "AN",
+   "n": 10397,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Budget",
+   "res": true,
+   "title": "L'amendement n° 11 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture)",
+   "p": 51,
+   "c": 41,
+   "a": 10,
+   "votants": 102,
+   "maj": 47,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 51 voix pour, 41 contre et 10 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     31,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     7,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     5,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     0,
+     5
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     24,
+     0,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     0,
+     4
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10397"
+    ]
+   ]
+  },
+  {
+   "id": "an-10396",
+   "inst": "AN",
+   "n": 10396,
+   "date": "2026-12-10",
+   "type": "scrutin public ordinaire",
+   "cat": "Budget",
+   "res": true,
+   "title": "L'amendement n° 10 de M. Martineau à l'article premier de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d'énergie (première lecture)",
+   "p": 56,
+   "c": 40,
+   "a": 0,
+   "votants": 96,
+   "maj": 49,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 56 voix pour, 40 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     27,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     5,
+     2,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     9,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     23,
+     1,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     5,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10396"
+    ]
+   ]
+  },
   {
    "id": "an-10395",
    "inst": "AN",
@@ -4747,2064 +6661,6 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10341"
     ]
    ]
-  },
-  {
-   "id": "an-10340",
-   "inst": "AN",
-   "n": 10340,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 3 de M. Humbert à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 23,
-   "c": 57,
-   "a": 1,
-   "votants": 81,
-   "maj": 41,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 57 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     3,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     13,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10340"
-    ]
-   ]
-  },
-  {
-   "id": "an-10339",
-   "inst": "AN",
-   "n": 10339,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 64 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 23,
-   "c": 63,
-   "a": 1,
-   "votants": 87,
-   "maj": 44,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 63 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     14,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10339"
-    ]
-   ]
-  },
-  {
-   "id": "an-10338",
-   "inst": "AN",
-   "n": 10338,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 65 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 24,
-   "c": 57,
-   "a": 1,
-   "votants": 82,
-   "maj": 41,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 57 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     23,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     14,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     27,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10338"
-    ]
-   ]
-  },
-  {
-   "id": "an-10337",
-   "inst": "AN",
-   "n": 10337,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'amendement n° 14 de Mme Panonacle et l'amendement identique suivant à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 65,
-   "c": 14,
-   "a": 4,
-   "votants": 83,
-   "maj": 40,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 65 voix pour, 14 contre et 4 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     4,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     1,
-     14,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     3,
-     0,
-     2
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     27,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     3,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     2
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10337"
-    ]
-   ]
-  },
-  {
-   "id": "an-10336",
-   "inst": "AN",
-   "n": 10336,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 61 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 23,
-   "c": 56,
-   "a": 1,
-   "votants": 80,
-   "maj": 40,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 56 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     25,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10336"
-    ]
-   ]
-  },
-  {
-   "id": "an-10335",
-   "inst": "AN",
-   "n": 10335,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 60 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 21,
-   "c": 60,
-   "a": 0,
-   "votants": 81,
-   "maj": 41,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 21 voix pour, 60 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     19,
-     2,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     14,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     27,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     1,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10335"
-    ]
-   ]
-  },
-  {
-   "id": "an-10334",
-   "inst": "AN",
-   "n": 10334,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 30,
-   "c": 61,
-   "a": 0,
-   "votants": 91,
-   "maj": 46,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 61 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10334"
-    ]
-   ]
-  },
-  {
-   "id": "an-10333",
-   "inst": "AN",
-   "n": 10333,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "Le sous-amendement n° 200 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 30,
-   "c": 61,
-   "a": 0,
-   "votants": 91,
-   "maj": 46,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 61 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     29,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10333"
-    ]
-   ]
-  },
-  {
-   "id": "an-10332",
-   "inst": "AN",
-   "n": 10332,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "Le sous-amendement n° 196 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 30,
-   "c": 60,
-   "a": 0,
-   "votants": 90,
-   "maj": 46,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 60 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     27,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     1,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10332"
-    ]
-   ]
-  },
-  {
-   "id": "an-10331",
-   "inst": "AN",
-   "n": 10331,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "Le sous-amendement n° 198 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 30,
-   "c": 57,
-   "a": 0,
-   "votants": 87,
-   "maj": 44,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 57 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     13,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     26,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     1,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10331"
-    ]
-   ]
-  },
-  {
-   "id": "an-10330",
-   "inst": "AN",
-   "n": 10330,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "Le sous-amendement n° 197 de Mme Florence Goulet à l'amendement n° 11 (rect.) de M. Dragon à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 30,
-   "c": 59,
-   "a": 0,
-   "votants": 89,
-   "maj": 45,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 59 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     26,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     1,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10330"
-    ]
-   ]
-  },
-  {
-   "id": "an-10329",
-   "inst": "AN",
-   "n": 10329,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'amendement n° 2 (rect.) de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 68,
-   "c": 21,
-   "a": 2,
-   "votants": 91,
-   "maj": 45,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 68 voix pour, 21 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     28,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     3,
-     1,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     16,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     23,
-     2,
-     0
-    ],
-    [
-     "Les Démocrates",
-     3,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     2,
-     2
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10329"
-    ]
-   ]
-  },
-  {
-   "id": "an-10328",
-   "inst": "AN",
-   "n": 10328,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 101 de Mme Mette à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 36,
-   "c": 53,
-   "a": 0,
-   "votants": 89,
-   "maj": 45,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 36 voix pour, 53 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     26,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     2,
-     2,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     14,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     25,
-     0
-    ],
-    [
-     "Les Démocrates",
-     5,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10328"
-    ]
-   ]
-  },
-  {
-   "id": "an-10327",
-   "inst": "AN",
-   "n": 10327,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 1 de M. Brosse et les amendements identiques suivants à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 27,
-   "c": 42,
-   "a": 2,
-   "votants": 71,
-   "maj": 35,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 27 voix pour, 42 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     1,
-     2
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     14,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     3,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     18,
-     0
-    ],
-    [
-     "Les Démocrates",
-     3,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10327"
-    ]
-   ]
-  },
-  {
-   "id": "an-10326",
-   "inst": "AN",
-   "n": 10326,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'amendement n° 13 de Mme Panonacle à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 43,
-   "c": 15,
-   "a": 28,
-   "votants": 86,
-   "maj": 30,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 43 voix pour, 15 contre et 28 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     0,
-     27
-    ],
-    [
-     "Ensemble pour la République",
-     4,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     4,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     26,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     3,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     4,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     0,
-     1
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10326"
-    ]
-   ]
-  },
-  {
-   "id": "an-10325",
-   "inst": "AN",
-   "n": 10325,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 52 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 28,
-   "c": 64,
-   "a": 0,
-   "votants": 92,
-   "maj": 47,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 28 voix pour, 64 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     27,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     4,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     31,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10325"
-    ]
-   ]
-  },
-  {
-   "id": "an-10324",
-   "inst": "AN",
-   "n": 10324,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 50 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 25,
-   "c": 64,
-   "a": 0,
-   "votants": 89,
-   "maj": 45,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 64 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     24,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     32,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10324"
-    ]
-   ]
-  },
-  {
-   "id": "an-10323",
-   "inst": "AN",
-   "n": 10323,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 51 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 27,
-   "c": 65,
-   "a": 0,
-   "votants": 92,
-   "maj": 47,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 27 voix pour, 65 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     26,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     16,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     32,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10323"
-    ]
-   ]
-  },
-  {
-   "id": "an-10322",
-   "inst": "AN",
-   "n": 10322,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 33 de M. Tonussi à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 25,
-   "c": 55,
-   "a": 1,
-   "votants": 81,
-   "maj": 41,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 55 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     24,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     3,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     27,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10322"
-    ]
-   ]
-  },
-  {
-   "id": "an-10321",
-   "inst": "AN",
-   "n": 10321,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 49 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 25,
-   "c": 63,
-   "a": 1,
-   "votants": 89,
-   "maj": 45,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 63 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     24,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     32,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     4,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10321"
-    ]
-   ]
-  },
-  {
-   "id": "an-10320",
-   "inst": "AN",
-   "n": 10320,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 48 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 25,
-   "c": 53,
-   "a": 1,
-   "votants": 79,
-   "maj": 40,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 25 voix pour, 53 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     23,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     15,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     28,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10320"
-    ]
-   ]
-  },
-  {
-   "id": "an-10319",
-   "inst": "AN",
-   "n": 10319,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 46 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 24,
-   "c": 53,
-   "a": 1,
-   "votants": 78,
-   "maj": 39,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 53 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     23,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     3,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     16,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     26,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10319"
-    ]
-   ]
-  },
-  {
-   "id": "an-10318",
-   "inst": "AN",
-   "n": 10318,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 45 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 24,
-   "c": 47,
-   "a": 1,
-   "votants": 72,
-   "maj": 36,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 47 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     23,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     2,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     14,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     23,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10318"
-    ]
-   ]
-  },
-  {
-   "id": "an-10317",
-   "inst": "AN",
-   "n": 10317,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 43 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 27,
-   "c": 38,
-   "a": 0,
-   "votants": 65,
-   "maj": 33,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 27 voix pour, 38 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     3,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     11,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     19,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10317"
-    ]
-   ]
-  },
-  {
-   "id": "an-10316",
-   "inst": "AN",
-   "n": 10316,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 7 de Mme Corneloup et les amendements identiques suivants de suppression de l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 28,
-   "c": 64,
-   "a": 0,
-   "votants": 92,
-   "maj": 47,
-   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 28 voix pour, 64 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     20,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     3,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     18,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     3,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     33,
-     0
-    ],
-    [
-     "Les Démocrates",
-     3,
-     1,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10316"
-    ]
-   ]
   }
  ],
  "eu": [
@@ -7331,6 +7187,97 @@
  ],
  "news": [
   {
+   "iso": "2026-12-11T17:24:27.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: \"la perspective d'une crise financière est à cette heure écartée\", se félicite Sébastien Lecornu, après la non-censure annoncée du RN",
+   "u": "https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-11T16:20:42.000Z",
+   "src": "LCP",
+   "t": "Budget de l'État: \"pas de raison de censurer\", annonce le député Jean-Philippe Tanguy (RN)",
+   "u": "https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-11T14:03:42.000Z",
+   "src": "LCP",
+   "t": "Amendement déposé puis retiré du RN sur les retraités: qu'est-ce qu'un \"amendement de repli\"?",
+   "u": "https://lcp.fr/actualites/amendement-depose-puis-retire-du-rn-sur-les-retraites-qu-est-ce-qu-un-amendement-de",
+   "tag": "International"
+  },
+  {
+   "iso": "2026-12-11T13:54:21.000Z",
+   "src": "LCP",
+   "t": "Budget de la Sécu: la gauche dépose deux nouvelles motions de censure, en réponse au déclenchement d'un nouveau 49.3",
+   "u": "https://lcp.fr/actualites/budget-de-la-secu-la-gauche-depose-deux-nouvelles-motions-de-censure-en-reponse-au",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-11T13:51:54.000Z",
+   "src": "LCP",
+   "t": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
+   "u": "https://lcp.fr/actualites/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-446687",
+   "tag": "Sécurité et justice"
+  },
+  {
+   "iso": "2026-12-11T11:59:40.000Z",
+   "src": "LCP",
+   "t": "Budget de la Sécu: qui a voté, ou pas, les motions de censure de la gauche, rejetées par l'Assemblée nationale?",
+   "u": "https://lcp.fr/actualites/budget-de-la-secu-qui-a-vote-ou-pas-les-motions-de-censure-de-la-gauche-rejetees-par-l",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-11T10:36:21.000Z",
+   "src": "LCP",
+   "t": "Budget de la Sécu: les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3",
+   "u": "https://lcp.fr/actualites/budget-de-la-secu-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee-sebastien",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-11T10:01:29.000Z",
+   "src": "LCP",
+   "t": "Pourquoi la gauche a-t-elle déposé deux motions de censure plutôt qu'une seule?",
+   "u": "https://lcp.fr/actualites/pourquoi-la-gauche-a-t-elle-depose-deux-motions-de-censure-plutot-qu-une-seule-446656",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-11T08:33:22.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: Sébastien Lecornu prévoit un effort supplémentaire de quatre milliards d'euros d'économies",
+   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-11T07:52:43.000Z",
+   "src": "LCP",
+   "t": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+   "u": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-11T07:36:29.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: horaires, motions de censure, 49.3… Le programme d'une journée décisive à l'Assemblée nationale",
+   "u": "https://lcp.fr/actualites/budget-2027-horaires-motions-de-censure-493-le-programme-d-une-journee-decisive-a-l",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-11T06:05:12.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-11T05:45:32.000Z",
+   "src": "LCP",
+   "t": "Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?",
+   "u": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-10T18:02:59.000Z",
    "src": "LCP",
    "t": "Budget 2027: abattement fiscal de 10% en faveur des retraités, de quoi parle-t-on?",
@@ -7518,233 +7465,9 @@
    "t": "\"Le compte n'y est pas\": les socialistes toujours pas convaincus par le budget du gouvernement",
    "u": "https://lcp.fr/actualites/le-compte-n-y-est-pas-les-socialistes-toujours-pas-convaincus-par-le-budget-du",
    "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T07:45:14.000Z",
-   "src": "LCP",
-   "t": "\"Nous ne ferons pas le choix du désordre\": Jordan Bardella laisse entendre que le RN ne votera pas la censure du gouvernement",
-   "u": "https://lcp.fr/actualites/nous-ne-ferons-pas-le-choix-du-desordre-jordan-bardella-laisse-entendre-que-le-rn-ne",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-07T19:38:03.000Z",
-   "src": "LCP",
-   "t": "Logements sociaux: le gouvernement veut \"sacrifier\" le droit de veto des maires pour faire adopter la loi logement",
-   "u": "https://lcp.fr/actualites/logements-sociaux-le-gouvernement-veut-sacrifier-le-droit-de-veto-des-maires-pour-faire",
-   "tag": "Logement"
-  },
-  {
-   "iso": "2026-12-07T17:05:37.000Z",
-   "src": "LCP",
-   "t": "TikTok devance largement la télévision pour s’informer sur la politique chez les jeunes",
-   "u": "https://lcp.fr/actualites/tiktok-devance-largement-la-television-pour-s-informer-sur-la-politique-chez-les-jeunes",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-07T16:21:16.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: le premier 49.3 d'une longue série déclenché ce mardi?",
-   "u": "https://lcp.fr/actualites/budget-2027-le-premier-493-d-une-longue-serie-declenche-ce-mardi-446472",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-07T16:16:04.000Z",
-   "src": "LCP",
-   "t": "100.000 boursiers de plus, 60.000 places supplémentaires dans le supérieur: le plan de Sébastien Lecornu pour répondre à la colère des jeunes",
-   "u": "https://lcp.fr/actualites/100000-boursiers-de-plus-60000-places-supplementaires-dans-le-superieur-le-plan-de",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-07T13:02:18.000Z",
-   "src": "LCP",
-   "t": "Presse présidentielle: ce qu'il faut retenir du grand oral des candidats à l'Elysée",
-   "u": "https://lcp.fr/actualites/presse-presidentielle-ce-qu-il-faut-retenir-du-grand-oral-des-candidats-a-l-elysee",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-07T12:27:18.000Z",
-   "src": "LCP",
-   "t": "Mort de Quentin Deranque: pour Yaël Braun-Pivet, le député Raphaël Arnault (LFI) \"devrait lui-même démissionner de son mandat\"",
-   "u": "https://lcp.fr/actualites/mort-de-quentin-deranque-pour-yael-braun-pivet-le-depute-raphael-arnault-lfi-devrait-lui",
-   "tag": "Environnement"
-  },
-  {
-   "iso": "2026-12-07T10:35:06.000Z",
-   "src": "LCP",
-   "t": "\"Il ne faut pas que Jean-Luc Mélenchon dirige la France\": Raphaël Glucksmann met en cause ses positions sur l’Ukraine",
-   "u": "https://lcp.fr/actualites/il-ne-faut-pas-que-jean-luc-melenchon-dirige-la-france-raphael-glucksmann-met-en-cause",
-   "tag": "International"
-  },
-  {
-   "iso": "2026-12-07T10:26:06.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: Raphaël Glucksmann promet la proportionnelle avant de dissoudre l’Assemblée",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-raphael-glucksmann-promet-la-proportionnelle-avant-de-dissoudre-l",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-07T08:16:06.000Z",
-   "src": "LCP",
-   "t": "Présidentielle: le député et ancien ministre macroniste Guillaume Kasbarian rejoint les rangs de David Lisnard",
-   "u": "https://lcp.fr/actualites/presidentielle-le-depute-et-ancien-ministre-macroniste-guillaume-kasbarian-rejoint-les",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-06T17:56:49.000Z",
-   "src": "LCP",
-   "t": "Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un \"second tour suicidaire\" entre Mélenchon et Le Pen",
-   "u": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-05T18:03:33.000Z",
-   "src": "LCP",
-   "t": "\"On a perdu le contrôle\": pourquoi la multiplication des datacenters provoque la colère en Europe",
-   "u": "https://lcp.fr/actualites/on-a-perdu-le-controle-pourquoi-la-multiplication-des-datacenters-provoque-la-colere-en",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-05T07:20:28.000Z",
-   "src": "LCP",
-   "t": "En meeting au Havre, Jean-Luc Mélenchon défie Édouard Philippe mais LFI a déjà un autre adversaire en ligne de mire",
-   "u": "https://lcp.fr/actualites/en-meeting-au-havre-jean-luc-melenchon-defie-edouard-philippe-mais-lfi-a-deja-un-autre",
-   "tag": "Politique"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31118",
-   "iso": "2026-12-10T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
-     "vote": false,
-     "cat": "Environnement"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31119",
-   "iso": "2026-12-10T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant à instaurer une motion de censure constructive",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’efficacité de l’État au niveau local",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à mieux protéger, mieux gérer et mieux valoriser la forêt et ses produits pour répondre aux enjeux de lutte contre le changement climatique, d’adaptation à ses effets et de stockage du carbone dans les matériaux en bois",
-     "vote": false,
-     "cat": "Environnement"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative aux modalités de recouvrement de la contribution aux frais de garderie et de la contribution additionnelle versées à l’Office national des forêts (ONF) par les collectivités territoriales et personnes morales propriétaires de bois et forêts relevant du régime forestier et à la composition du conseil d’administration de l’ONF",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à renforcer la protection et l’accompagnement des dirigeants d’entreprise confrontés à la maladie",
-     "vote": false,
-     "cat": "Santé"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, visant à conforter la filière cinématographique en France",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à faciliter le financement de la rénovation énergétique par les économies d’énergie",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, relative à la sécurisation des marchés publics numériques",
-     "vote": false,
-     "cat": ""
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31120",
-   "iso": "2026-12-11T08:00:00.000Z",
-   "items": [
-    {
-     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de l'article liminaire et de la première partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 115 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par M. Vallaud et 59 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31121",
    "iso": "2026-12-11T14:00:00.000Z",
