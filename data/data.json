@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T21:13:56.433Z",
+ "updated": "2026-12-12T19:57:17.291Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7187,6 +7187,13 @@
  ],
  "news": [
   {
+   "iso": "2026-12-12T07:05:03.000Z",
+   "src": "LCP",
+   "t": "Budget européen: pourquoi les 27 pays de l'Union européenne peinent à s'accorder",
+   "u": "https://lcp.fr/actualites/budget-europeen-pourquoi-les-27-pays-de-l-union-europeenne-peinent-a-s-accorder-446705",
+   "tag": "Budget"
+  },
+  {
    "iso": "2026-12-11T17:24:27.000Z",
    "src": "LCP",
    "t": "Budget 2027: \"la perspective d'une crise financière est à cette heure écartée\", se félicite Sébastien Lecornu, après la non-censure annoncée du RN",
@@ -7458,73 +7465,9 @@
    "t": "Courses alimentaires avec les tickets-resto: députés et sénateurs actent la pérennisation du dispositif",
    "u": "https://lcp.fr/actualites/courses-alimentaires-avec-les-tickets-resto-deputes-et-senateurs-actent-la-perennisation",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-08T09:10:44.000Z",
-   "src": "LCP",
-   "t": "\"Le compte n'y est pas\": les socialistes toujours pas convaincus par le budget du gouvernement",
-   "u": "https://lcp.fr/actualites/le-compte-n-y-est-pas-les-socialistes-toujours-pas-convaincus-par-le-budget-du",
-   "tag": "Budget"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31121",
-   "iso": "2026-12-11T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Nouvelle lecture du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31122",
-   "iso": "2026-12-11T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion Éventuellement, CMP ou nouvelle lecture du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31164",
    "iso": "2026-12-13T15:00:00.000Z",
@@ -7562,9 +7505,39 @@
    "iso": "2026-12-14T08:00:00.000Z",
    "items": [
     {
+     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la deuxième partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote solennel Vote sur la motion de censure déposée par Mme Chatelain, Mme Panot, M. Peu et 115 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote solennel Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
+    {
      "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
      "vote": false,
      "cat": "Budget"
+    },
+    {
+     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la première partie du PLF pour 2027) (discussion commune)",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 113 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
+     "vote": true,
+     "cat": "Institutions"
     },
     {
      "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
@@ -7619,12 +7592,12 @@
      "cat": "International"
     },
     {
-     "t": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
      "vote": false,
      "cat": "Budget"
     },
     {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "t": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
      "vote": false,
      "cat": "Budget"
     },
@@ -7771,6 +7744,22 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31169",
+   "iso": "2026-12-16T08:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
     }
    ]
   },
