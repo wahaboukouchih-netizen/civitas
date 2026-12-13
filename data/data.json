@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:57:17.291Z",
+ "updated": "2026-12-13T19:23:03.426Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7187,6 +7187,13 @@
  ],
  "news": [
   {
+   "iso": "2026-12-13T09:09:42.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+   "tag": "International"
+  },
+  {
    "iso": "2026-12-12T07:05:03.000Z",
    "src": "LCP",
    "t": "Budget européen: pourquoi les 27 pays de l'Union européenne peinent à s'accorder",
@@ -7457,13 +7464,6 @@
    "src": "LCP",
    "t": "\"Violentée en tant qu'élue\": l'Assemblée rend hommage à la conseillère municipale agressée à Clichy",
    "u": "https://lcp.fr/actualites/violentee-en-tant-qu-elue-l-assemblee-rend-hommage-a-la-conseillere-municipale-agressee",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-08T10:53:34.000Z",
-   "src": "LCP",
-   "t": "Courses alimentaires avec les tickets-resto: députés et sénateurs actent la pérennisation du dispositif",
-   "u": "https://lcp.fr/actualites/courses-alimentaires-avec-les-tickets-resto-deputes-et-senateurs-actent-la-perennisation",
    "tag": "Politique"
   }
  ],
