@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:23:03.426Z",
+ "updated": "2026-12-14T21:24:16.698Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,126 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10422",
+   "inst": "AN",
+   "n": 10422,
+   "date": "2026-12-14",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés",
+   "p": 172,
+   "c": 0,
+   "a": 0,
+   "votants": 172,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 172 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     69,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     50,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     37,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10422"
+    ]
+   ]
+  },
+  {
+   "id": "an-10421",
+   "inst": "AN",
+   "n": 10421,
+   "date": "2026-12-14",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Cyrielle Chatelain, Mme Mathilde Panot, M. Stéphane Peu et 115 députés",
+   "p": 130,
+   "c": 0,
+   "a": 0,
+   "votants": 130,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 130 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     70,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     6,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     38,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10421"
+    ]
+   ]
+  },
   {
    "id": "an-10420",
    "inst": "AN",
@@ -6493,174 +6613,6 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10343"
     ]
    ]
-  },
-  {
-   "id": "an-10342",
-   "inst": "AN",
-   "n": 10342,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 66 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 23,
-   "c": 57,
-   "a": 1,
-   "votants": 81,
-   "maj": 41,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 57 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     3,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     12,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     4,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10342"
-    ]
-   ]
-  },
-  {
-   "id": "an-10341",
-   "inst": "AN",
-   "n": 10341,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 4 de M. Humbert à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 23,
-   "c": 59,
-   "a": 1,
-   "votants": 83,
-   "maj": 42,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 23 voix pour, 59 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     3,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     12,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     30,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10341"
-    ]
-   ]
   }
  ],
  "eu": [
@@ -7187,6 +7139,62 @@
  ],
  "news": [
   {
+   "iso": "2026-12-14T17:51:26.000Z",
+   "src": "LCP",
+   "t": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
+   "u": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-14T15:18:09.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-14T13:59:03.000Z",
+   "src": "LCP",
+   "t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
+   "u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-14T13:53:25.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+   "tag": "Santé"
+  },
+  {
+   "iso": "2026-12-14T10:54:12.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 déclenchés par le gouvernement",
+   "u": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-14T09:39:53.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: entre 49.3 et motions de censure, quel calendrier pour la fin de la séquence budgétaire?",
+   "u": "https://lcp.fr/actualites/budget-2027-entre-493-et-motions-de-censure-quel-calendrier-pour-la-fin-de-la-sequence",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-14T07:50:50.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-13T20:41:52.000Z",
+   "src": "LCP",
+   "t": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
+   "u": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-13T09:09:42.000Z",
    "src": "LCP",
    "t": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%",
@@ -7409,143 +7417,9 @@
    "t": "Lycéens, retraités, agriculteurs… qui bénéficie des derniers ajustements du budget du gouvernement?",
    "u": "https://lcp.fr/actualites/lyceens-retraites-agriculteurs-qui-beneficie-des-derniers-ajustements-du-budget-du",
    "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T21:55:05.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: après le recours au 49.3, Marine Le Pen met la pression sur le gouvernement au sujet de l'abattement fiscal des retraités",
-   "u": "https://lcp.fr/actualites/budget-2027-apres-le-recours-au-493-marine-le-pen-met-la-pression-sur-le-gouvernement-au",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T21:15:59.000Z",
-   "src": "LCP",
-   "t": "Après le 49.3, Yaël Braun-Pivet appelle à la \"responsabilité\" pour ne pas censurer le gouvernement afin de doter la France d'un budget",
-   "u": "https://lcp.fr/actualites/apres-le-493-yael-braun-pivet-appelle-a-la-responsabilite-pour-ne-pas-censurer-le",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T18:49:05.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: comment le gouvernement a fait de la \"réversibilité\" un argument de la non-censure",
-   "u": "https://lcp.fr/actualites/budget-2027-comment-le-gouvernement-a-fait-de-la-reversibilite-un-argument-de-la-non",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T17:55:16.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: \"passage en force\", \"solution la moins pire\"... Les réactions au 49.3 déclenché par Sébastien Lecornu",
-   "u": "https://lcp.fr/actualites/budget-2027-passage-en-force-solution-la-moins-pire-les-reactions-au-493-declenche-par",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T17:18:14.000Z",
-   "src": "LCP",
-   "t": "Après le 49.3 sur le budget de la Sécu, le gouvernement devra affronter deux motions de censure de gauche",
-   "u": "https://lcp.fr/actualites/apres-le-493-sur-le-budget-de-la-secu-le-gouvernement-devra-affronter-deux-motions-de",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T15:42:29.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: Sébastien Lecornu déclenche un premier 49.3 sur le budget de la Sécurité sociale",
-   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-un-premier-493-sur-le-budget-de-la-securite",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-08T15:25:23.000Z",
-   "src": "LCP",
-   "t": "\"Je ne suis responsable de rien dans ce drame\": face aux appels à la démission, Raphaël Arnault livre sa version des faits après la mort de Quentin Deranque",
-   "u": "https://lcp.fr/actualites/je-ne-suis-responsable-de-rien-dans-ce-drame-face-aux-appels-a-la-demission-raphael",
-   "tag": "Environnement"
-  },
-  {
-   "iso": "2026-12-08T15:05:43.000Z",
-   "src": "LCP",
-   "t": "\"Violentée en tant qu'élue\": l'Assemblée rend hommage à la conseillère municipale agressée à Clichy",
-   "u": "https://lcp.fr/actualites/violentee-en-tant-qu-elue-l-assemblee-rend-hommage-a-la-conseillere-municipale-agressee",
-   "tag": "Politique"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31164",
-   "iso": "2026-12-13T15:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31166",
-   "iso": "2026-12-13T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Éventuellement, suite de la discussion, en nouvelle lecture, du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31165",
-   "iso": "2026-12-14T08:00:00.000Z",
-   "items": [
-    {
-     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la deuxième partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote solennel Vote sur la motion de censure déposée par Mme Chatelain, Mme Panot, M. Peu et 115 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote solennel Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la première partie du PLF pour 2027) (discussion commune)",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 113 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31125",
    "iso": "2026-12-14T15:00:00.000Z",
@@ -7716,6 +7590,11 @@
    "iso": "2026-12-15T20:30:00.000Z",
    "items": [
     {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
+    },
+    {
      "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
      "vote": false,
      "cat": "Social"
@@ -7734,11 +7613,6 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
     },
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
