@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:24:16.698Z",
+ "updated": "2026-12-16T00:37:52.568Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,600 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10429",
+   "inst": "AN",
+   "n": 10429,
+   "date": "2026-12-15",
+   "type": "scrutin public solennel",
+   "cat": "Social",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire)",
+   "p": 325,
+   "c": 159,
+   "a": 5,
+   "votants": 489,
+   "maj": 243,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 325 voix pour, 159 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     98,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     79,
+     0,
+     2
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     63,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     53,
+     2
+    ],
+    [
+     "Droite Républicaine",
+     42,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     30,
+     0
+    ],
+    [
+     "Les Démocrates",
+     30,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     31,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     24,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     17,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     13,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10429"
+    ]
+   ]
+  },
+  {
+   "id": "an-10428",
+   "inst": "AN",
+   "n": 10428,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Procédure",
+   "res": false,
+   "title": "La motion de rejet préalable, déposée par Mme Mathilde Panot, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire)",
+   "p": 63,
+   "c": 174,
+   "a": 3,
+   "votants": 240,
+   "maj": 119,
+   "brief": "Motion de rejet préalable : si elle est adoptée, le texte est rejeté sans être examiné. Rejeté par 63 voix pour, 174 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     54,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     41,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     35,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     9,
+     0,
+     3
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     25,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     15,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     21,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     16,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     8,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     4,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     4,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10428"
+    ]
+   ]
+  },
+  {
+   "id": "an-10427",
+   "inst": "AN",
+   "n": 10427,
+   "date": "2026-12-14",
+   "type": "scrutin public solennel",
+   "cat": "Sécurité et justice",
+   "res": true,
+   "title": "L'ensemble du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité (texte de la commission mixte paritaire)",
+   "p": 230,
+   "c": 58,
+   "a": 4,
+   "votants": 292,
+   "maj": 145,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 230 voix pour, 58 contre et 4 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     60,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     39,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     58,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     38,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     16,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     20,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     22,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     17,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     8,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     4
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10427"
+    ]
+   ]
+  },
+  {
+   "id": "an-10426",
+   "inst": "AN",
+   "n": 10426,
+   "date": "2026-12-14",
+   "type": "scrutin public solennel",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire)",
+   "p": 220,
+   "c": 0,
+   "a": 76,
+   "votants": 296,
+   "maj": 111,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 220 voix pour, 0 contre et 76 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     58,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     39,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     2,
+     0,
+     52
+    ],
+    [
+     "Socialistes et apparentés",
+     28,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     24,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     0,
+     24
+    ],
+    [
+     "Les Démocrates",
+     24,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     16,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     14,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     6,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10426"
+    ]
+   ]
+  },
+  {
+   "id": "an-10425",
+   "inst": "AN",
+   "n": 10425,
+   "date": "2026-12-14",
+   "type": "scrutin public solennel",
+   "cat": "Autres",
+   "res": true,
+   "title": "L'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire)",
+   "p": 312,
+   "c": 0,
+   "a": 0,
+   "votants": 312,
+   "maj": 157,
+   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 312 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     64,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     49,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     54,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     37,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     20,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     24,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     22,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     10,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     14,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     6,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     8,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     4,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10425"
+    ]
+   ]
+  },
+  {
+   "id": "an-10424",
+   "inst": "AN",
+   "n": 10424,
+   "date": "2026-12-14",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés",
+   "p": 166,
+   "c": 0,
+   "a": 0,
+   "votants": 166,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 166 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     70,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     48,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     34,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     12,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10424"
+    ]
+   ]
+  },
+  {
+   "id": "an-10423",
+   "inst": "AN",
+   "n": 10423,
+   "date": "2026-12-14",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés",
+   "p": 125,
+   "c": 0,
+   "a": 0,
+   "votants": 125,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 125 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     70,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     7,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     36,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     11,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10423"
+    ]
+   ]
+  },
   {
    "id": "an-10422",
    "inst": "AN",
@@ -238,7 +832,7 @@
    "type": "scrutin public ordinaire",
    "cat": "Autres",
    "res": false,
-   "title": "L'amendement n° 9 de Mme Hamdane après l'article premier de la proposition de loi visant à instaurer une négociation obligatoire sur la situation des parents isolés (première lecture)",
+   "title": "L'amendement n° 9 de Mme Hamdane après l'article premier de la proposition de loi instaurant une négociation obligatoire sur la situation des parents isolés (première lecture)",
    "p": 14,
    "c": 42,
    "a": 2,
@@ -6073,549 +6667,425 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10350"
     ]
    ]
-  },
-  {
-   "id": "an-10349",
-   "inst": "AN",
-   "n": 10349,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi portant réforme de la loi du 9 février 1895 sur les fraudes en matière artistique (première lecture)",
-   "p": 11,
-   "c": 0,
-   "a": 1,
-   "votants": 12,
-   "maj": 6,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 11 voix pour, 0 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     2,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     4,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     1
-    ],
-    [
-     "Socialistes et apparentés",
-     2,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     1,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10349"
-    ]
-   ]
-  },
-  {
-   "id": "an-10348",
-   "inst": "AN",
-   "n": 10348,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 72 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 19,
-   "c": 56,
-   "a": 2,
-   "votants": 77,
-   "maj": 38,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 19 voix pour, 56 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     19,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     10,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     27,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     3,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10348"
-    ]
-   ]
-  },
-  {
-   "id": "an-10347",
-   "inst": "AN",
-   "n": 10347,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 70 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 21,
-   "c": 56,
-   "a": 2,
-   "votants": 79,
-   "maj": 39,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 21 voix pour, 56 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     10,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     25,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10347"
-    ]
-   ]
-  },
-  {
-   "id": "an-10346",
-   "inst": "AN",
-   "n": 10346,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 71 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 21,
-   "c": 56,
-   "a": 2,
-   "votants": 79,
-   "maj": 39,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 21 voix pour, 56 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     10,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     25,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     5,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10346"
-    ]
-   ]
-  },
-  {
-   "id": "an-10345",
-   "inst": "AN",
-   "n": 10345,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'amendement n° 15 de Mme Panonacle à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 66,
-   "c": 8,
-   "a": 2,
-   "votants": 76,
-   "maj": 38,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Adopté par 66 voix pour, 8 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     20,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     3,
-     1,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     7,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     5,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     27,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     5,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     4,
-     0,
-     2
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10345"
-    ]
-   ]
-  },
-  {
-   "id": "an-10344",
-   "inst": "AN",
-   "n": 10344,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 68 de Mme Florence Goulet à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 22,
-   "c": 50,
-   "a": 0,
-   "votants": 72,
-   "maj": 37,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 22 voix pour, 50 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     20,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     6,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     1,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     25,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10344"
-    ]
-   ]
-  },
-  {
-   "id": "an-10343",
-   "inst": "AN",
-   "n": 10343,
-   "date": "2026-12-03",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 67 de Mme Florence Goulet et l'amendement identique suivant à l'article premier de la proposition de loi visant à protéger nos forêts en encadrant les coupes rases (première lecture)",
-   "p": 19,
-   "c": 40,
-   "a": 0,
-   "votants": 59,
-   "maj": 30,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 19 voix pour, 40 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     15,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     4,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     8,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     5,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     15,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     6,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10343"
-    ]
-   ]
   }
  ],
  "eu": [
+  {
+   "id": "eu-201623",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Environnement",
+   "res": false,
+   "status": "",
+   "title": "EU Emissions Trading System: heat and fuel benchmark values for 2026–2030",
+   "lang": "en",
+   "p": 531,
+   "c": 94,
+   "a": 27,
+   "fr": [
+    60,
+    12,
+    0
+   ],
+   "brief": "Accord provisoire - Am 20",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201623"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201647",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden",
+   "lang": "en",
+   "p": 445,
+   "c": 98,
+   "a": 105,
+   "fr": [
+    36,
+    10,
+    26
+   ],
+   "brief": "Proposition de la Commission",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201647"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201688",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Environnement",
+   "res": false,
+   "status": "",
+   "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
+   "lang": "en",
+   "p": 406,
+   "c": 223,
+   "a": 14,
+   "fr": [
+    47,
+    21,
+    2
+   ],
+   "brief": "Proposition de la Commission",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201688"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201691",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "International",
+   "res": false,
+   "status": "",
+   "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+   "lang": "en",
+   "p": 637,
+   "c": 2,
+   "a": 9,
+   "fr": [
+    72,
+    0,
+    0
+   ],
+   "brief": "Accord provisoire - Am 190",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201691"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201716",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "EU rare disease action plan",
+   "lang": "en",
+   "p": 541,
+   "c": 44,
+   "a": 61,
+   "fr": [
+    66,
+    0,
+    5
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201716"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201778",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Exemption of certain N2 electric vehicles from the requirement to install and use a speed limitation device (Omnibus IX on automotive)",
+   "lang": "en",
+   "p": 591,
+   "c": 38,
+   "a": 15,
+   "fr": [
+    71,
+    0,
+    0
+   ],
+   "brief": "Proposition de la Commission",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201778"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201788",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "International",
+   "res": false,
+   "status": "",
+   "title": "Suspending the application of the rules on extended producer responsibility for batteries and waste batteries and packaging and packaging waste (Omnibus VIII on environmental legislation)",
+   "lang": "en",
+   "p": 570,
+   "c": 8,
+   "a": 68,
+   "fr": [
+    47,
+    0,
+    25
+   ],
+   "brief": "Accord provisoire - Am 23",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201788"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201984",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Environnement",
+   "res": false,
+   "status": "",
+   "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
+   "lang": "en",
+   "p": 363,
+   "c": 189,
+   "a": 102,
+   "fr": [
+    31,
+    37,
+    5
+   ],
+   "brief": "Proposition de la Commission",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201984"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202056",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Clean corporate vehicles",
+   "lang": "en",
+   "p": 420,
+   "c": 209,
+   "a": 27,
+   "fr": [
+    36,
+    37,
+    0
+   ],
+   "brief": "Proposition de la Commission",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202056"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202335",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Environnement",
+   "res": false,
+   "status": "",
+   "title": "EU Emissions Trading System: heat and fuel benchmark values for 2026–2030",
+   "lang": "en",
+   "p": 82,
+   "c": 559,
+   "a": 9,
+   "fr": [
+    11,
+    62,
+    0
+   ],
+   "brief": "Proposition de rejet - Am 19",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202335"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202336",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Environnement",
+   "res": false,
+   "status": "",
+   "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
+   "lang": "en",
+   "p": 92,
+   "c": 542,
+   "a": 13,
+   "fr": [
+    11,
+    62,
+    0
+   ],
+   "brief": "Proposition de rejet - Am 64= 178=",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202336"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202454",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden",
+   "lang": "en",
+   "p": 100,
+   "c": 545,
+   "a": 5,
+   "fr": [
+    10,
+    62,
+    0
+   ],
+   "brief": "Proposition de rejet - Am 29= 34=",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202454"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202477",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Environnement",
+   "res": false,
+   "status": "",
+   "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
+   "lang": "en",
+   "p": 102,
+   "c": 540,
+   "a": 3,
+   "fr": [
+    10,
+    62,
+    0
+   ],
+   "brief": "Proposition de rejet - Am 86= 112=",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202477"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202544",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Clean corporate vehicles",
+   "lang": "en",
+   "p": 195,
+   "c": 449,
+   "a": 2,
+   "fr": [
+    30,
+    42,
+    0
+   ],
+   "brief": "Proposition de rejet - Am 83= 97= 98=",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202544"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202878",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council",
+   "lang": "en",
+   "p": 363,
+   "c": 196,
+   "a": 92,
+   "fr": [
+    30,
+    35,
+    6
+   ],
+   "brief": "Proposition de la Commission",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202878"
+    ]
+   ]
+  },
+  {
+   "id": "eu-202903",
+   "inst": "EU",
+   "date": "2026-12-15",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Objection pursuant to Rule 115(2) and (3), and 4(c): maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac",
+   "lang": "en",
+   "p": 231,
+   "c": 397,
+   "a": 18,
+   "fr": [
+    35,
+    35,
+    1
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/202903"
+    ]
+   ]
+  },
   {
    "id": "eu-201321",
    "inst": "EU",
@@ -6719,425 +7189,51 @@
      "https://howtheyvote.eu/votes/201496"
     ]
    ]
-  },
-  {
-   "id": "eu-201499",
-   "inst": "EU",
-   "date": "2026-11-26",
-   "cat": "Environnement",
-   "res": false,
-   "status": "REJECTED",
-   "title": "Émissions de méthane dans le secteur de l'énergie : motion de rejet (am. 33) du report de certaines obligations",
-   "lang": "fr",
-   "p": 136,
-   "c": 398,
-   "a": 61,
-   "fr": [
-    21,
-    47,
-    0
-   ],
-   "brief": "La motion proposait de rejeter le texte qui reporte certaines obligations de réduction du méthane. Elle a été rejetée.",
-   "manual": true,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201499"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200537",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Institutions",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Règlement intérieur : vote par procuration pendant la grossesse et après l'accouchement",
-   "lang": "fr",
-   "p": 627,
-   "c": 25,
-   "a": 5,
-   "fr": [
-    68,
-    2,
-    0
-   ],
-   "brief": "Modification du règlement du Parlement pour permettre aux eurodéputées de voter par procuration pendant leur grossesse et juste après l'accouchement.",
-   "manual": true,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200537"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200558",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "International",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "EU-Switzerland broad package of agreements to consolidate, deepen and expand their bilateral relations – interim report",
-   "lang": "en",
-   "p": 554,
-   "c": 22,
-   "a": 79,
-   "fr": [
-    64,
-    0,
-    6
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200558"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200559",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "International",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Accords UE-Suisse : paquet global pour consolider et étendre les relations bilatérales",
-   "lang": "fr",
-   "p": 584,
-   "c": 13,
-   "a": 60,
-   "fr": [
-    65,
-    0,
-    6
-   ],
-   "brief": "Les eurodéputés ont approuvé l'ensemble d'accords entre l'Union européenne et la Suisse.",
-   "manual": true,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200559"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200563",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Santé",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Approvisionnement en médicaments critiques : cadre pour renforcer leur disponibilité",
-   "lang": "fr",
-   "p": 592,
-   "c": 35,
-   "a": 30,
-   "fr": [
-    68,
-    0,
-    0
-   ],
-   "brief": "Texte visant à sécuriser l'approvisionnement en médicaments critiques et l'accès aux médicaments d'intérêt commun dans l'Union.",
-   "manual": true,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200563"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200572",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Budget",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "VAT reverse-charge mechanism",
-   "lang": "en",
-   "p": 409,
-   "c": 185,
-   "a": 30,
-   "fr": [
-    20,
-    33,
-    0
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200572"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200586",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Budget",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "VAT fraud: extension of the application period of the optional reverse charge mechanism and Quick Reaction Mechanism",
-   "lang": "en",
-   "p": 629,
-   "c": 2,
-   "a": 26,
-   "fr": [
-    67,
-    0,
-    3
-   ],
-   "brief": "Proposition de la Commission au Conseil",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200586"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200604",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Autres",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "EU-Syria political relations",
-   "lang": "en",
-   "p": 416,
-   "c": 126,
-   "a": 101,
-   "fr": [
-    36,
-    33,
-    1
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200604"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200606",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Budget",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "2027 budgetary procedure: joint text",
-   "lang": "en",
-   "p": 406,
-   "c": 184,
-   "a": 69,
-   "fr": [
-    29,
-    38,
-    3
-   ],
-   "brief": "Projet commun",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200606"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200608",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Sécurité et justice",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Towards an EU strategy to protect and strengthen the international justice system and its institutions, mechanisms and partners",
-   "lang": "en",
-   "p": 438,
-   "c": 168,
-   "a": 38,
-   "fr": [
-    36,
-    28,
-    7
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200608"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200609",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Autres",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Establishing Global Europe",
-   "lang": "en",
-   "p": 416,
-   "c": 233,
-   "a": 9,
-   "fr": [
-    29,
-    37,
-    3
-   ],
-   "brief": "Décision d'engager des négociations interinstitutionnelles",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200609"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200637",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Autres",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Placing on the market of genetically modified micro-organisms and the processing of organs",
-   "lang": "en",
-   "p": 351,
-   "c": 176,
-   "a": 132,
-   "fr": [
-    19,
-    38,
-    11
-   ],
-   "brief": "Proposition de la Commission",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200637"
-    ]
-   ]
-  },
-  {
-   "id": "eu-200977",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Autres",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Euratom research and training programme 2028-2032",
-   "lang": "en",
-   "p": 512,
-   "c": 96,
-   "a": 48,
-   "fr": [
-    59,
-    7,
-    3
-   ],
-   "brief": "Proposition de la Commission au Conseil",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/200977"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201119",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Autres",
-   "res": false,
-   "status": "REJECTED",
-   "title": "Placing on the market of genetically modified micro-organisms and the processing of organs",
-   "lang": "en",
-   "p": 118,
-   "c": 436,
-   "a": 107,
-   "fr": [
-    12,
-    51,
-    8
-   ],
-   "brief": "Proposition de rejet - Am 118",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201119"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201175",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Santé",
-   "res": false,
-   "status": "REJECTED",
-   "title": "Framework for strengthening the availability and security of supply of critical medicinal products as well as the availability of, and accessibility of, medicinal products of common interest",
-   "lang": "en",
-   "p": 46,
-   "c": 595,
-   "a": 14,
-   "fr": [
-    3,
-    67,
-    0
-   ],
-   "brief": "Proposition de rejet - Am 262",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201175"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201176",
-   "inst": "EU",
-   "date": "2026-11-25",
-   "cat": "Autres",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Objection pursuant to Rule 115(2) and (3): European List of ship recycling facilities",
-   "lang": "en",
-   "p": 377,
-   "c": 214,
-   "a": 24,
-   "fr": [
-    37,
-    23,
-    0
-   ],
-   "brief": "Proposition de résolution",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201176"
-    ]
-   ]
   }
  ],
  "news": [
+  {
+   "iso": "2026-12-15T18:31:21.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: déficit, retraités, donations... Ce que contient la copie que le gouvernement veut faire adopter via le 49.3",
+   "u": "https://lcp.fr/actualites/budget-2027-deficit-retraites-donations-ce-que-contient-la-copie-que-le-gouvernement",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-15T12:23:29.000Z",
+   "src": "LCP",
+   "t": "Logement: le projet de loi destiné à relancer la construction et le marché locatif de retour ce mardi à l'Assemblée",
+   "u": "https://lcp.fr/actualites/logement-le-projet-de-loi-destine-a-relancer-la-construction-et-le-marche-locatif-de",
+   "tag": "Logement"
+  },
+  {
+   "iso": "2026-12-15T11:44:46.000Z",
+   "src": "LCP",
+   "t": "\"Vous devez arrêter la guerre\": au sommet du G20, les Européens font bloc face à Poutine",
+   "u": "https://lcp.fr/actualites/vous-devez-arreter-la-guerre-au-sommet-du-g20-les-europeens-font-bloc-face-a-poutine",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-15T11:27:26.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: les indemnités de rupture de contrat de travail versées en 2026 rattrapées par l'impôt au-delà de ​48.060 euros",
+   "u": "https://lcp.fr/actualites/budget-2027-les-indemnites-de-rupture-de-contrat-de-travail-versees-en-2026-rattrapees",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-15T09:27:09.000Z",
+   "src": "LCP",
+   "t": "Hommage national à Ginette Kolinka: malgré l’opposition de la famille, le RN annonce qu’il sera présent",
+   "u": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-15T07:43:56.000Z",
+   "src": "LCP",
+   "t": "Interdiction des réseaux sociaux aux moins de 15 ans: feu vert de Bruxelles, Macron veut le faire \"le plus vite possible\"",
+   "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-feu-vert-de-bruxelles-macron-veut",
+   "tag": "Politique"
+  },
   {
    "iso": "2026-12-14T17:51:26.000Z",
    "src": "LCP",
@@ -7375,175 +7471,9 @@
    "t": "Protection de l'enfance: ce que prévoit le projet de loi en passe d'être définitivement adopté après le vote des députés",
    "u": "https://lcp.fr/actualites/protection-de-l-enfance-ce-que-prevoit-le-projet-de-loi-en-passe-d-etre-definitivement",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-09T17:46:05.000Z",
-   "src": "LCP",
-   "t": "Affaire libyenne: le policier qui révèle les coulisses de l'enquête sur Nicolas Sarkozy visé par une enquête administrative",
-   "u": "https://lcp.fr/actualites/affaire-libyenne-le-policier-qui-revele-les-coulisses-de-l-enquete-sur-nicolas-sarkozy",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-09T15:57:05.000Z",
-   "src": "LCP",
-   "t": "Motions de censure sur le budget de la Sécu: date d'examen, conditions pour renverser le gouvernement, scénarios possibles... LCP vous dit tout",
-   "u": "https://lcp.fr/actualites/motions-de-censure-sur-le-budget-de-la-secu-date-d-examen-conditions-pour-renverser-le",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-09T15:03:32.000Z",
-   "src": "LCP",
-   "t": "Aides publiques aux entreprises: deux députés pointent un manque de transparence et une efficacité mitigée malgré un coût important",
-   "u": "https://lcp.fr/actualites/aides-publiques-aux-entreprises-deux-deputes-pointent-un-manque-de-transparence-et-une",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-09T11:56:47.000Z",
-   "src": "LCP",
-   "t": "En quoi consiste la motion de censure \"constructive\" que vont défendre Les Démocrates ce jeudi?",
-   "u": "https://lcp.fr/actualites/en-quoi-consiste-la-motion-de-censure-constructive-que-vont-defendre-les-democrates-ce",
-   "tag": "Institutions"
-  },
-  {
-   "iso": "2026-12-09T10:40:18.000Z",
-   "src": "LCP",
-   "t": "Emmanuel Macron demande de \"nouvelles consultations\" sur les dates de l'élection présidentielle",
-   "u": "https://lcp.fr/actualites/emmanuel-macron-demande-de-nouvelles-consultations-sur-les-dates-de-l-election",
-   "tag": "Institutions"
-  },
-  {
-   "iso": "2026-12-09T08:58:02.000Z",
-   "src": "LCP",
-   "t": "Lycéens, retraités, agriculteurs… qui bénéficie des derniers ajustements du budget du gouvernement?",
-   "u": "https://lcp.fr/actualites/lyceens-retraites-agriculteurs-qui-beneficie-des-derniers-ajustements-du-budget-du",
-   "tag": "Budget"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31125",
-   "iso": "2026-12-14T15:00:00.000Z",
-   "items": [
-    {
-     "t": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31150",
-   "iso": "2026-12-14T15:00:00.000Z",
-   "items": [
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Éventuellement, discussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-     "vote": false,
-     "cat": "Sécurité et justice"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
-     "vote": false,
-     "cat": "International"
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31126",
-   "iso": "2026-12-14T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31151",
-   "iso": "2026-12-14T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à moderniser et rééquilibrer le fonctionnement du titre-restaurant",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, du projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-     "vote": false,
-     "cat": "Sécurité et justice"
-    },
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
-     "vote": false,
-     "cat": "International"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la discussion, en nouvelle lecture, du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
-     "vote": false,
-     "cat": "Budget"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31127",
    "iso": "2026-12-15T14:00:00.000Z",
@@ -7631,9 +7561,39 @@
      "cat": "Budget"
     },
     {
+     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la deuxième partie du projet de loi de financement de la sécurité sociale (PLFSS) pour 2027) (discussion commune)",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
      "t": "Suite de la nouvelle lecture du projet de loi de finances pour 2027",
      "vote": false,
      "cat": "Budget"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par M. Peu, Mme Panot, Mme Chatelain et 115 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (nouvelle lecture de la seconde partie et ensemble du projet de loi de finances pour 2027) (discussion commune)",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par Mme Chatelain, Mme Panot, M. Peu et 115 députés",
+     "vote": true,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
+     "vote": true,
+     "cat": "Institutions"
     }
    ]
   },
@@ -7642,9 +7602,24 @@
    "iso": "2026-12-16T13:00:00.000Z",
    "items": [
     {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
+    },
+    {
      "t": "Questions au Gouvernement",
      "vote": false,
      "cat": ""
+    },
+    {
+     "t": "Éventuellement, lecture définitive du projet de loi de financement de la sécurité sociale pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
     },
     {
      "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
@@ -7652,14 +7627,14 @@
      "cat": "Social"
     },
     {
+     "t": "Lecture définitive du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
      "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
      "vote": false,
      "cat": "International"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
     },
     {
      "t": "Discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
@@ -7688,6 +7663,21 @@
    "iso": "2026-12-16T20:30:00.000Z",
    "items": [
     {
+     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
+     "vote": false,
+     "cat": "Logement"
+    },
+    {
+     "t": "Suite de la discussion de la lecture définitive du projet de loi de financement de la sécurité sociale pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion de la lecture définitive du projet de loi de finances pour 2027",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
      "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
      "vote": false,
      "cat": "Social"
@@ -7696,11 +7686,6 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
     }
    ]
   },
@@ -7797,6 +7782,43 @@
      "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
      "vote": false,
      "cat": "Logement"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31142",
+   "iso": "2027-01-05T14:00:00.000Z",
+   "items": [
+    {
+     "t": "Questions au Gouvernement",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Débat sur le thème : « Le coût de l’immigration en France » (salle Lamartine)",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Débat sur le thème : « Pour un emprunt citoyen national afin de desserrer l’étau de la dette » (salle Lamartine)",
+     "vote": false,
+     "cat": "Budget"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31143",
+   "iso": "2027-01-05T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite du débat sur le thème : « Pour un emprunt citoyen national afin de desserrer l’étau de la dette » (salle Lamartine)",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)",
+     "vote": false,
+     "cat": ""
     }
    ]
   }
