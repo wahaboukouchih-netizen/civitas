@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:37:52.568Z",
+ "updated": "2026-12-16T15:33:28.941Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,2886 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10460",
+   "inst": "AN",
+   "n": 10460,
+   "date": "2026-12-16",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Stéphane Peu, Mme Mathilde Panot, Mme Cyrielle Chatelain et 115 députés",
+   "p": 145,
+   "c": 0,
+   "a": 0,
+   "votants": 145,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 145 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     70,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     22,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     37,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10460"
+    ]
+   ]
+  },
+  {
+   "id": "an-10459",
+   "inst": "AN",
+   "n": 10459,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 226 de M. Piquemal à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 30,
+   "c": 75,
+   "a": 1,
+   "votants": 106,
+   "maj": 53,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 30 voix pour, 75 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     20,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     21,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     7,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     15,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     1,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10459"
+    ]
+   ]
+  },
+  {
+   "id": "an-10458",
+   "inst": "AN",
+   "n": 10458,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 224 de Mme Nosbé à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 33,
+   "c": 79,
+   "a": 0,
+   "votants": 112,
+   "maj": 57,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 33 voix pour, 79 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     20,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     21,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     11,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     9,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     15,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     5,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10458"
+    ]
+   ]
+  },
+  {
+   "id": "an-10457",
+   "inst": "AN",
+   "n": 10457,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 225 de Mme Nosbé à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 34,
+   "c": 79,
+   "a": 2,
+   "votants": 115,
+   "maj": 57,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 34 voix pour, 79 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     20,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     21,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     12,
+     0,
+     2
+    ],
+    [
+     "Socialistes et apparentés",
+     11,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     9,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     15,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10457"
+    ]
+   ]
+  },
+  {
+   "id": "an-10456",
+   "inst": "AN",
+   "n": 10456,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 127 de Mme Bentorki à l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 24,
+   "c": 93,
+   "a": 3,
+   "votants": 120,
+   "maj": 59,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 24 voix pour, 93 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     19,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     21,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     10,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     10,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     7,
+     0,
+     2
+    ],
+    [
+     "Les Démocrates",
+     0,
+     17,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10456"
+    ]
+   ]
+  },
+  {
+   "id": "an-10455",
+   "inst": "AN",
+   "n": 10455,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 122 de M. Piquemal et les amendements identiques suivants de suppression de l'article 4 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 29,
+   "c": 99,
+   "a": 0,
+   "votants": 128,
+   "maj": 65,
+   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 29 voix pour, 99 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     19,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     22,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     18,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     11,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     12,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     17,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     6,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10455"
+    ]
+   ]
+  },
+  {
+   "id": "an-10454",
+   "inst": "AN",
+   "n": 10454,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 121 de Mme Bentorki de suppression de l'article 2 bis du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 23,
+   "c": 103,
+   "a": 4,
+   "votants": 130,
+   "maj": 64,
+   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 23 voix pour, 103 contre et 4 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     25,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     23,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     18,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     12,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     12,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     5,
+     0,
+     3
+    ],
+    [
+     "Les Démocrates",
+     0,
+     17,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     5,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     3,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10454"
+    ]
+   ]
+  },
+  {
+   "id": "an-10453",
+   "inst": "AN",
+   "n": 10453,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 120 de M. Piquemal et l'amendement identique suivant de suppression de l'article 2 bis C du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 30,
+   "c": 91,
+   "a": 12,
+   "votants": 133,
+   "maj": 61,
+   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 30 voix pour, 91 contre et 12 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     26,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     23,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     18,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     1,
+     0,
+     12
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     12,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     15,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     5,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10453"
+    ]
+   ]
+  },
+  {
+   "id": "an-10452",
+   "inst": "AN",
+   "n": 10452,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": true,
+   "title": "L'article 2 bis A du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 122,
+   "c": 0,
+   "a": 18,
+   "votants": 140,
+   "maj": 62,
+   "brief": "Vote sur un article du texte. Adopté par 122 voix pour, 0 contre et 18 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     26,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     27,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     0,
+     18
+    ],
+    [
+     "Socialistes et apparentés",
+     14,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     11,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     17,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     5,
+     0,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     6,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10452"
+    ]
+   ]
+  },
+  {
+   "id": "an-10451",
+   "inst": "AN",
+   "n": 10451,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": true,
+   "title": "L'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 89,
+   "c": 27,
+   "a": 35,
+   "votants": 151,
+   "maj": 59,
+   "brief": "Vote sur un article du texte. Adopté par 89 voix pour, 27 contre et 35 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     28
+    ],
+    [
+     "Ensemble pour la République",
+     31,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     22,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     13,
+     0,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     10,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     4,
+     4,
+     3
+    ],
+    [
+     "Les Démocrates",
+     17,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     5,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     6,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     3
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10451"
+    ]
+   ]
+  },
+  {
+   "id": "an-10450",
+   "inst": "AN",
+   "n": 10450,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "Le sous-amendement n° 307 de M. Duparay à l'amendement n° 113 de M. Jean-René Cazeneuve à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 28,
+   "c": 71,
+   "a": 66,
+   "votants": 165,
+   "maj": 50,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 28 voix pour, 71 contre et 66 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     34
+    ],
+    [
+     "Ensemble pour la République",
+     3,
+     30,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     1,
+     20
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     17,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     2,
+     7
+    ],
+    [
+     "Les Démocrates",
+     3,
+     12,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     6,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     4,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     5
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10450"
+    ]
+   ]
+  },
+  {
+   "id": "an-10449",
+   "inst": "AN",
+   "n": 10449,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "Le sous-amendement n° 309 de M. Duparay à l'amendement n° 113 de M. Jean-René Cazeneuve à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 22,
+   "c": 78,
+   "a": 69,
+   "votants": 169,
+   "maj": 51,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 22 voix pour, 78 contre et 69 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     0,
+     34
+    ],
+    [
+     "Ensemble pour la République",
+     1,
+     32,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     1,
+     21
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     17,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     15,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     3,
+     7
+    ],
+    [
+     "Les Démocrates",
+     1,
+     14,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     2,
+     1
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     5,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     0,
+     5
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10449"
+    ]
+   ]
+  },
+  {
+   "id": "an-10448",
+   "inst": "AN",
+   "n": 10448,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 170 de M. Tavernier et les amendements identiques suivants à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 40,
+   "c": 129,
+   "a": 2,
+   "votants": 171,
+   "maj": 85,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 40 voix pour, 129 contre et 2 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     31,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     32,
+     1
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     24,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     15,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     15,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     11,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     15,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     7,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     6,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10448"
+    ]
+   ]
+  },
+  {
+   "id": "an-10447",
+   "inst": "AN",
+   "n": 10447,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 185 de M. Peu et l'amendement identique suivant à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 34,
+   "c": 124,
+   "a": 1,
+   "votants": 159,
+   "maj": 80,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 34 voix pour, 124 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     32,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     31,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     23,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     15,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     17,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     15,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     5,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     2,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10447"
+    ]
+   ]
+  },
+  {
+   "id": "an-10446",
+   "inst": "AN",
+   "n": 10446,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 167 de M. Tavernier et l'amendement identique suivant à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 56,
+   "c": 108,
+   "a": 3,
+   "votants": 167,
+   "maj": 83,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 56 voix pour, 108 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     34,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     32,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     26,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     16,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     15,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     0,
+     2
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     1
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10446"
+    ]
+   ]
+  },
+  {
+   "id": "an-10445",
+   "inst": "AN",
+   "n": 10445,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 221 de Mme Bentorki à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 37,
+   "c": 115,
+   "a": 15,
+   "votants": 167,
+   "maj": 77,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 37 voix pour, 115 contre et 15 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     35,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     32,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     25,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     1,
+     0,
+     15
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     16,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     16,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     4,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10445"
+    ]
+   ]
+  },
+  {
+   "id": "an-10444",
+   "inst": "AN",
+   "n": 10444,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 220 de Mme Trouvé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 52,
+   "c": 117,
+   "a": 0,
+   "votants": 169,
+   "maj": 85,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 52 voix pour, 117 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     35,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     32,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     26,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     14,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     15,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     16,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     7,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10444"
+    ]
+   ]
+  },
+  {
+   "id": "an-10443",
+   "inst": "AN",
+   "n": 10443,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 219 de Mme Trouvé à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 37,
+   "c": 127,
+   "a": 1,
+   "votants": 165,
+   "maj": 83,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 37 voix pour, 127 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     31,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     30,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     24,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     15,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     16,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     10,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     16,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     4,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     7,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10443"
+    ]
+   ]
+  },
+  {
+   "id": "an-10442",
+   "inst": "AN",
+   "n": 10442,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 118 (rect.) de M. Rolland à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 70,
+   "c": 91,
+   "a": 6,
+   "votants": 167,
+   "maj": 81,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 70 voix pour, 91 contre et 6 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     32,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     4,
+     26,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     24,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     16,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     16,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     10,
+     0
+    ],
+    [
+     "Les Démocrates",
+     3,
+     10,
+     3
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     4,
+     2,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     5,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     1,
+     2
+    ],
+    [
+     "Non inscrit",
+     2,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10442"
+    ]
+   ]
+  },
+  {
+   "id": "an-10441",
+   "inst": "AN",
+   "n": 10441,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 117 de M. Rolland à l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 75,
+   "c": 77,
+   "a": 13,
+   "votants": 165,
+   "maj": 77,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 75 voix pour, 77 contre et 13 abstentions. Écart serré : 2 voix.",
+   "groups": [
+    [
+     "Rassemblement National",
+     32,
+     0,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     3,
+     25,
+     2
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     23,
+     1
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     10,
+     5
+    ],
+    [
+     "Droite Républicaine",
+     16,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     0,
+     9,
+     1
+    ],
+    [
+     "Les Démocrates",
+     6,
+     8,
+     1
+    ],
+    [
+     "Horizons & Indépendants",
+     4,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     6,
+     0,
+     1
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     1,
+     2
+    ],
+    [
+     "Union des droites pour la République",
+     5,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10441"
+    ]
+   ]
+  },
+  {
+   "id": "an-10440",
+   "inst": "AN",
+   "n": 10440,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 119 de M. Piquemal et l'amendement identique suivant de suppression de l'article 2 du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 37,
+   "c": 124,
+   "a": 1,
+   "votants": 162,
+   "maj": 81,
+   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 37 voix pour, 124 contre et 1 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     35,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     27,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     25,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     0,
+     16,
+     1
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     18,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     9,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     14,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     3,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     4,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10440"
+    ]
+   ]
+  },
+  {
+   "id": "an-10439",
+   "inst": "AN",
+   "n": 10439,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": true,
+   "title": "L'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 98,
+   "c": 42,
+   "a": 25,
+   "votants": 165,
+   "maj": 71,
+   "brief": "Vote sur un article du texte. Adopté par 98 voix pour, 42 contre et 25 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     35,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     27,
+     0,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     0,
+     1,
+     25
+    ],
+    [
+     "Socialistes et apparentés",
+     16,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     19,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     11,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     13,
+     0,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     6,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     3,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Non inscrit",
+     3,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10439"
+    ]
+   ]
+  },
+  {
+   "id": "an-10438",
+   "inst": "AN",
+   "n": 10438,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 216 de Mme Trouvé à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 56,
+   "c": 102,
+   "a": 3,
+   "votants": 161,
+   "maj": 80,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 56 voix pour, 102 contre et 3 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     36,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     26,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     27,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     16,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     19,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     12,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     2,
+     1
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     2,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     3,
+     2
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10438"
+    ]
+   ]
+  },
+  {
+   "id": "an-10437",
+   "inst": "AN",
+   "n": 10437,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 218 de Mme Bentorki à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 39,
+   "c": 104,
+   "a": 17,
+   "votants": 160,
+   "maj": 72,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 39 voix pour, 104 contre et 17 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     38,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     25,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     28,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     1,
+     0,
+     14
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     18,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     12,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     2,
+     3
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10437"
+    ]
+   ]
+  },
+  {
+   "id": "an-10436",
+   "inst": "AN",
+   "n": 10436,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 217 de Mme Bentorki à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 40,
+   "c": 105,
+   "a": 15,
+   "votants": 160,
+   "maj": 73,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 40 voix pour, 105 contre et 15 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     38,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     25,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     28,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     3,
+     0,
+     12
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     18,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     12,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     1,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     3,
+     3
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10436"
+    ]
+   ]
+  },
+  {
+   "id": "an-10435",
+   "inst": "AN",
+   "n": 10435,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 215 de M. Ratenon à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 43,
+   "c": 96,
+   "a": 0,
+   "votants": 139,
+   "maj": 70,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 43 voix pour, 96 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     34,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     24,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     16,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     15,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     13,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     12,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     2,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     3,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     5,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10435"
+    ]
+   ]
+  },
+  {
+   "id": "an-10434",
+   "inst": "AN",
+   "n": 10434,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 296 de M. Piquemal à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 22,
+   "c": 92,
+   "a": 5,
+   "votants": 119,
+   "maj": 58,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 22 voix pour, 92 contre et 5 abstentions.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     30,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     23,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     13,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     2,
+     5,
+     3
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     11,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     7,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     12,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     4,
+     1
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     0,
+     0,
+     1
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10434"
+    ]
+   ]
+  },
+  {
+   "id": "an-10433",
+   "inst": "AN",
+   "n": 10433,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 294 de Mme Nosbé à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 36,
+   "c": 81,
+   "a": 0,
+   "votants": 117,
+   "maj": 59,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 36 voix pour, 81 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     31,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     21,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     11,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     13,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     9,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     12,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     3,
+     1,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     3,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10433"
+    ]
+   ]
+  },
+  {
+   "id": "an-10432",
+   "inst": "AN",
+   "n": 10432,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 151 de M. Tavernier et l'amendement identique suivant à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 33,
+   "c": 72,
+   "a": 0,
+   "votants": 105,
+   "maj": 53,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 33 voix pour, 72 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     29,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     19,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     10,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     13,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     7,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     8,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     12,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     1,
+     0,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     4,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     1,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10432"
+    ]
+   ]
+  },
+  {
+   "id": "an-10431",
+   "inst": "AN",
+   "n": 10431,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 149 de M. Tavernier à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 26,
+   "c": 44,
+   "a": 0,
+   "votants": 70,
+   "maj": 36,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 26 voix pour, 44 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     19,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     12,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     8,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     11,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     2,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     7,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     6,
+     0
+    ],
+    [
+     "Libertés, Indépendants, Outre-mer et Territoires",
+     0,
+     1,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     2,
+     0
+    ],
+    [
+     "Non inscrit",
+     0,
+     2,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10431"
+    ]
+   ]
+  },
+  {
+   "id": "an-10430",
+   "inst": "AN",
+   "n": 10430,
+   "date": "2026-12-15",
+   "type": "scrutin public ordinaire",
+   "cat": "Logement",
+   "res": false,
+   "title": "L'amendement n° 213 de Mme Bentorki à l'article premier du projet de loi visant la relance et la décentralisation du logement (nouvelle lecture)",
+   "p": 14,
+   "c": 42,
+   "a": 0,
+   "votants": 56,
+   "maj": 29,
+   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 14 voix pour, 42 contre et 0 abstention.",
+   "groups": [
+    [
+     "Rassemblement National",
+     0,
+     6,
+     0
+    ],
+    [
+     "Ensemble pour la République",
+     0,
+     8,
+     0
+    ],
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     5,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     3,
+     0,
+     0
+    ],
+    [
+     "Droite Républicaine",
+     0,
+     12,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     4,
+     0,
+     0
+    ],
+    [
+     "Les Démocrates",
+     0,
+     9,
+     0
+    ],
+    [
+     "Horizons & Indépendants",
+     0,
+     5,
+     0
+    ],
+    [
+     "Union des droites pour la République",
+     0,
+     2,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     1,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10430"
+    ]
+   ]
+  },
   {
    "id": "an-10429",
    "inst": "AN",
@@ -4063,2613 +6943,243 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10381"
     ]
    ]
-  },
-  {
-   "id": "an-10380",
-   "inst": "AN",
-   "n": 10380,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 12 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 70,
-   "c": 0,
-   "a": 11,
-   "votants": 81,
-   "maj": 36,
-   "brief": "Vote sur un article du texte. Adopté par 70 voix pour, 0 contre et 11 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     24,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     9
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10380"
-    ]
-   ]
-  },
-  {
-   "id": "an-10379",
-   "inst": "AN",
-   "n": 10379,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 11 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 67,
-   "c": 0,
-   "a": 10,
-   "votants": 77,
-   "maj": 34,
-   "brief": "Vote sur un article du texte. Adopté par 67 voix pour, 0 contre et 10 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     1
-    ],
-    [
-     "Ensemble pour la République",
-     13,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     7
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     2,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10379"
-    ]
-   ]
-  },
-  {
-   "id": "an-10378",
-   "inst": "AN",
-   "n": 10378,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 11 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 81,
-   "c": 0,
-   "a": 1,
-   "votants": 82,
-   "maj": 41,
-   "brief": "Vote sur un article du texte. Adopté par 81 voix pour, 0 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     24,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     13,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     9,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10378"
-    ]
-   ]
-  },
-  {
-   "id": "an-10377",
-   "inst": "AN",
-   "n": 10377,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 10 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 81,
-   "c": 0,
-   "a": 1,
-   "votants": 82,
-   "maj": 41,
-   "brief": "Vote sur un article du texte. Adopté par 81 voix pour, 0 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     25,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     13,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     9,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10377"
-    ]
-   ]
-  },
-  {
-   "id": "an-10376",
-   "inst": "AN",
-   "n": 10376,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 9 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 75,
-   "c": 1,
-   "a": 1,
-   "votants": 77,
-   "maj": 39,
-   "brief": "Vote sur un article du texte. Adopté par 75 voix pour, 1 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     20,
-     1,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     13,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     9,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     6,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10376"
-    ]
-   ]
-  },
-  {
-   "id": "an-10375",
-   "inst": "AN",
-   "n": 10375,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 8 ter de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 79,
-   "c": 0,
-   "a": 1,
-   "votants": 80,
-   "maj": 40,
-   "brief": "Vote sur un article du texte. Adopté par 79 voix pour, 0 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     24,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     13,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     9,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     7,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10375"
-    ]
-   ]
-  },
-  {
-   "id": "an-10374",
-   "inst": "AN",
-   "n": 10374,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 29 du Gouvernement de suppression de l'article 8 bis de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 23,
-   "c": 52,
-   "a": 7,
-   "votants": 82,
-   "maj": 38,
-   "brief": "Amendement de suppression : il proposait de retirer cette partie du texte. Rejeté par 23 voix pour, 52 contre et 7 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     24,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     11,
-     2,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     9,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     1,
-     3,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     3,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     2,
-     3,
-     2
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     2
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     6,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10374"
-    ]
-   ]
-  },
-  {
-   "id": "an-10373",
-   "inst": "AN",
-   "n": 10373,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 8 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 67,
-   "c": 11,
-   "a": 5,
-   "votants": 83,
-   "maj": 40,
-   "brief": "Vote sur un article du texte. Adopté par 67 voix pour, 11 contre et 5 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     25,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     10,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     1,
-     3
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     6,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     3,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10373"
-    ]
-   ]
-  },
-  {
-   "id": "an-10372",
-   "inst": "AN",
-   "n": 10372,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 63,
-   "c": 0,
-   "a": 11,
-   "votants": 74,
-   "maj": 32,
-   "brief": "Vote sur un article du texte. Adopté par 63 voix pour, 0 contre et 11 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     7
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     1,
-     0,
-     3
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     6,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10372"
-    ]
-   ]
-  },
-  {
-   "id": "an-10371",
-   "inst": "AN",
-   "n": 10371,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 23 de Mme Blanc à l'article 7 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 31,
-   "c": 40,
-   "a": 3,
-   "votants": 74,
-   "maj": 36,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 31 voix pour, 40 contre et 3 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     25,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     12,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     4,
-     1
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     2,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     4,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     6,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10371"
-    ]
-   ]
-  },
-  {
-   "id": "an-10370",
-   "inst": "AN",
-   "n": 10370,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 1 de Mme Blanc et l'amendement identique suivant de rétablissement de l'article 6 (supprimé) de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 34,
-   "c": 46,
-   "a": 1,
-   "votants": 81,
-   "maj": 41,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 34 voix pour, 46 contre et 1 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     24,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     12,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     11,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     6,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     2,
-     3,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     4,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     1,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     5,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     2,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     1,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10370"
-    ]
-   ]
-  },
-  {
-   "id": "an-10369",
-   "inst": "AN",
-   "n": 10369,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 5 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 58,
-   "c": 0,
-   "a": 15,
-   "votants": 73,
-   "maj": 30,
-   "brief": "Vote sur un article du texte. Adopté par 58 voix pour, 0 contre et 15 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     9
-    ],
-    [
-     "Socialistes et apparentés",
-     4,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     0,
-     4
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     5,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     2,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10369"
-    ]
-   ]
-  },
-  {
-   "id": "an-10368",
-   "inst": "AN",
-   "n": 10368,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 59,
-   "c": 0,
-   "a": 16,
-   "votants": 75,
-   "maj": 30,
-   "brief": "Vote sur un article du texte. Adopté par 59 voix pour, 0 contre et 16 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     23,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     9
-    ],
-    [
-     "Socialistes et apparentés",
-     2,
-     0,
-     2
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     0,
-     3
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     5,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     1
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10368"
-    ]
-   ]
-  },
-  {
-   "id": "an-10367",
-   "inst": "AN",
-   "n": 10367,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": false,
-   "title": "L'amendement n° 22 de Mme Blanc à l'article 4 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 27,
-   "c": 31,
-   "a": 5,
-   "votants": 63,
-   "maj": 30,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 27 voix pour, 31 contre et 5 abstentions. Écart serré : 4 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     21,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     12,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     2
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     4,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     0,
-     3,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     3,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     1,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     5,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     0,
-     3,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10367"
-    ]
-   ]
-  },
-  {
-   "id": "an-10366",
-   "inst": "AN",
-   "n": 10366,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 3 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 35,
-   "c": 24,
-   "a": 20,
-   "votants": 79,
-   "maj": 30,
-   "brief": "Vote sur un article du texte. Adopté par 35 voix pour, 24 contre et 20 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     23,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     12,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     11
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     3,
-     0,
-     2
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     1
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     4,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     0,
-     1,
-     5
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10366"
-    ]
-   ]
-  },
-  {
-   "id": "an-10365",
-   "inst": "AN",
-   "n": 10365,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article 2 de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 57,
-   "c": 10,
-   "a": 7,
-   "votants": 74,
-   "maj": 34,
-   "brief": "Vote sur un article du texte. Adopté par 57 voix pour, 10 contre et 7 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     22,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     9,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     10,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     5,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     0,
-     1
-    ],
-    [
-     "Les Démocrates",
-     1,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     4,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     1,
-     0,
-     5
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10365"
-    ]
-   ]
-  },
-  {
-   "id": "an-10364",
-   "inst": "AN",
-   "n": 10364,
-   "date": "2026-12-07",
-   "type": "scrutin public ordinaire",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'article premier de la proposition de loi visant à faciliter la création et le fonctionnement des communes nouvelles (première lecture)",
-   "p": 36,
-   "c": 31,
-   "a": 1,
-   "votants": 68,
-   "maj": 34,
-   "brief": "Vote sur un article du texte. Adopté par 36 voix pour, 31 contre et 1 abstention. Écart serré : 5 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     21,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     9,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     9,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     3,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     3,
-     1,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     0,
-     1
-    ],
-    [
-     "Horizons & Indépendants",
-     4,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     3,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     5,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     1,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10364"
-    ]
-   ]
-  },
-  {
-   "id": "an-10363",
-   "inst": "AN",
-   "n": 10363,
-   "date": "2026-12-07",
-   "type": "scrutin public solennel",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à améliorer les moyens d'action de l'Agence de gestion et de recouvrement des avoirs saisis et confisqués et à faciliter l'exercice des missions d'expert judiciaire (texte de la commission mixte paritaire)",
-   "p": 124,
-   "c": 22,
-   "a": 29,
-   "votants": 175,
-   "maj": 74,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 124 voix pour, 22 contre et 29 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     34,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     30,
-     0,
-     1
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     1,
-     21,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     1,
-     0,
-     12
-    ],
-    [
-     "Droite Républicaine",
-     14,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     0,
-     11
-    ],
-    [
-     "Les Démocrates",
-     11,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     8,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     8,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     16,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     4
-    ],
-    [
-     "Non inscrit",
-     1,
-     1,
-     1
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10363"
-    ]
-   ]
-  },
-  {
-   "id": "an-10362",
-   "inst": "AN",
-   "n": 10362,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 16,
-   "c": 7,
-   "a": 2,
-   "votants": 25,
-   "maj": 12,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 16 voix pour, 7 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     7,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     0,
-     2
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10362"
-    ]
-   ]
-  },
-  {
-   "id": "an-10361",
-   "inst": "AN",
-   "n": 10361,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'article 3 ter de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 18,
-   "c": 7,
-   "a": 0,
-   "votants": 25,
-   "maj": 13,
-   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 7 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     7,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10361"
-    ]
-   ]
-  },
-  {
-   "id": "an-10360",
-   "inst": "AN",
-   "n": 10360,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'article 3 bis A de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 25,
-   "c": 0,
-   "a": 0,
-   "votants": 25,
-   "maj": 13,
-   "brief": "Vote sur un article du texte. Adopté par 25 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     7,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10360"
-    ]
-   ]
-  },
-  {
-   "id": "an-10359",
-   "inst": "AN",
-   "n": 10359,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 17,
-   "c": 6,
-   "a": 0,
-   "votants": 23,
-   "maj": 12,
-   "brief": "Vote sur un article du texte. Adopté par 17 voix pour, 6 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     6,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10359"
-    ]
-   ]
-  },
-  {
-   "id": "an-10358",
-   "inst": "AN",
-   "n": 10358,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": false,
-   "title": "L'amendement n° 2 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 9,
-   "c": 16,
-   "a": 0,
-   "votants": 25,
-   "maj": 13,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 9 voix pour, 16 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     3,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     7,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     7,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     2,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10358"
-    ]
-   ]
-  },
-  {
-   "id": "an-10357",
-   "inst": "AN",
-   "n": 10357,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": false,
-   "title": "L'amendement n° 14 de M. Fernandes à l'article 3 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 10,
-   "c": 13,
-   "a": 0,
-   "votants": 23,
-   "maj": 12,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 10 voix pour, 13 contre et 0 abstention. Écart serré : 3 voix.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     3,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     7,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     7,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10357"
-    ]
-   ]
-  },
-  {
-   "id": "an-10356",
-   "inst": "AN",
-   "n": 10356,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'article 2 bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 18,
-   "c": 0,
-   "a": 6,
-   "votants": 24,
-   "maj": 10,
-   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 0 contre et 6 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     6
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10356"
-    ]
-   ]
-  },
-  {
-   "id": "an-10355",
-   "inst": "AN",
-   "n": 10355,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'article 2 de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 16,
-   "c": 1,
-   "a": 6,
-   "votants": 23,
-   "maj": 9,
-   "brief": "Vote sur un article du texte. Adopté par 16 voix pour, 1 contre et 6 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     6
-    ],
-    [
-     "Socialistes et apparentés",
-     6,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     1,
-     1,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10355"
-    ]
-   ]
-  },
-  {
-   "id": "an-10354",
-   "inst": "AN",
-   "n": 10354,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'article premier bis de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 18,
-   "c": 0,
-   "a": 4,
-   "votants": 22,
-   "maj": 10,
-   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 0 contre et 4 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     0,
-     4
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10354"
-    ]
-   ]
-  },
-  {
-   "id": "an-10353",
-   "inst": "AN",
-   "n": 10353,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": true,
-   "title": "L'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 18,
-   "c": 4,
-   "a": 0,
-   "votants": 22,
-   "maj": 12,
-   "brief": "Vote sur un article du texte. Adopté par 18 voix pour, 4 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     3,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     1,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     0,
-     4,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     2,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     2,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     2,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10353"
-    ]
-   ]
-  },
-  {
-   "id": "an-10352",
-   "inst": "AN",
-   "n": 10352,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": false,
-   "title": "L'amendement n° 7 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 4,
-   "c": 14,
-   "a": 2,
-   "votants": 20,
-   "maj": 10,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 4 voix pour, 14 contre et 2 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     2,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     4,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     7,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     2,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     0,
-     0,
-     2
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10352"
-    ]
-   ]
-  },
-  {
-   "id": "an-10351",
-   "inst": "AN",
-   "n": 10351,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": false,
-   "title": "L'amendement n° 9 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 4,
-   "c": 16,
-   "a": 0,
-   "votants": 20,
-   "maj": 11,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 4 voix pour, 16 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     3,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     4,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     7,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     2,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     0,
-     1,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10351"
-    ]
-   ]
-  },
-  {
-   "id": "an-10350",
-   "inst": "AN",
-   "n": 10350,
-   "date": "2026-12-04",
-   "type": "scrutin public ordinaire",
-   "cat": "Environnement",
-   "res": false,
-   "title": "L'amendement n° 5 de Mme Ferrer à l'article premier de la proposition de loi visant à reconnaître une politique nationale d'adaptation au changement climatique et à adapter les mécanismes d'assurance (deuxième lecture)",
-   "p": 4,
-   "c": 14,
-   "a": 0,
-   "votants": 18,
-   "maj": 10,
-   "brief": "Vote sur un amendement, c’est-à-dire une proposition de modification du texte. Rejeté par 4 voix pour, 14 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     0,
-     2,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     0,
-     1,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     4,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     0,
-     7,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     2,
-     0
-    ],
-    [
-     "Les Démocrates",
-     0,
-     2,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10350"
-    ]
-   ]
   }
  ],
  "eu": [
+  {
+   "id": "eu-201618",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Dock dues scheme in the French outermost regions",
+   "lang": "en",
+   "p": 524,
+   "c": 112,
+   "a": 6,
+   "fr": [
+    43,
+    29,
+    0
+   ],
+   "brief": "Proposition de la Commission au Conseil",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201618"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201619",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Introducing a book-and-claim mechanism for aviation",
+   "lang": "en",
+   "p": 542,
+   "c": 49,
+   "a": 53,
+   "fr": [
+    66,
+    0,
+    6
+   ],
+   "brief": "Proposition de résolution",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201619"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201633",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Budget",
+   "res": false,
+   "status": "",
+   "title": "Evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget",
+   "lang": "en",
+   "p": 436,
+   "c": 123,
+   "a": 85,
+   "fr": [
+    40,
+    28,
+    4
+   ],
+   "brief": "Proposition de résolution",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201633"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201760",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report)",
+   "lang": "en",
+   "p": 448,
+   "c": 87,
+   "a": 103,
+   "fr": [
+    21,
+    22,
+    28
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201760"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201773",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Santé",
+   "res": false,
+   "status": "",
+   "title": "Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and support of the European Medicines Agency for the expert panels on medical devices and the list of Union harmonisation legislation",
+   "lang": "en",
+   "p": 492,
+   "c": 42,
+   "a": 104,
+   "fr": [
+    62,
+    6,
+    4
+   ],
+   "brief": "Proposition de la Commission",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201773"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201783",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "International",
+   "res": false,
+   "status": "",
+   "title": "2000 Hague Convention on the International Protection of Adults: authorisation for certain Member States to become parties",
+   "lang": "en",
+   "p": 468,
+   "c": 135,
+   "a": 40,
+   "fr": [
+    41,
+    30,
+    1
+   ],
+   "brief": "Projet de décision du Conseil",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201783"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201815",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Recommendation to the Council on EU priorities for the 71st session of the UN Commission on the Status of Women",
+   "lang": "en",
+   "p": 417,
+   "c": 171,
+   "a": 51,
+   "fr": [
+    38,
+    30,
+    4
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201815"
+    ]
+   ]
+  },
+  {
+   "id": "eu-203095",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "EU-Indonesia Comprehensive Economic Partnership Agreement",
+   "lang": "en",
+   "p": 471,
+   "c": 91,
+   "a": 80,
+   "fr": [
+    19,
+    22,
+    29
+   ],
+   "brief": "Projet de décision du Conseil",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/203095"
+    ]
+   ]
+  },
+  {
+   "id": "eu-203096",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "EU-Indonesia Investment Protection Agreement",
+   "lang": "en",
+   "p": 528,
+   "c": 75,
+   "a": 40,
+   "fr": [
+    48,
+    23,
+    0
+   ],
+   "brief": "Projet de décision du Conseil",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/203096"
+    ]
+   ]
+  },
   {
    "id": "eu-201623",
    "inst": "EU",
@@ -6955,243 +7465,30 @@
      "https://howtheyvote.eu/votes/202336"
     ]
    ]
-  },
-  {
-   "id": "eu-202454",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden",
-   "lang": "en",
-   "p": 100,
-   "c": 545,
-   "a": 5,
-   "fr": [
-    10,
-    62,
-    0
-   ],
-   "brief": "Proposition de rejet - Am 29= 34=",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202454"
-    ]
-   ]
-  },
-  {
-   "id": "eu-202477",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Environnement",
-   "res": false,
-   "status": "",
-   "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
-   "lang": "en",
-   "p": 102,
-   "c": 540,
-   "a": 3,
-   "fr": [
-    10,
-    62,
-    0
-   ],
-   "brief": "Proposition de rejet - Am 86= 112=",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202477"
-    ]
-   ]
-  },
-  {
-   "id": "eu-202544",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "Clean corporate vehicles",
-   "lang": "en",
-   "p": 195,
-   "c": 449,
-   "a": 2,
-   "fr": [
-    30,
-    42,
-    0
-   ],
-   "brief": "Proposition de rejet - Am 83= 97= 98=",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202544"
-    ]
-   ]
-  },
-  {
-   "id": "eu-202878",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "Amending Regulations (EC) No 561/2006, (EU) 2018/858, (EU) 2019/2144 and (EU) 2024/1257 of the European Parliament and of the Council as regards the simplification of technical requirements and testing procedures for motor vehicles and repealing Council Directive 70/157/EEC and Regulation No 540/2014 of the European Parliament and of the Council",
-   "lang": "en",
-   "p": 363,
-   "c": 196,
-   "a": 92,
-   "fr": [
-    30,
-    35,
-    6
-   ],
-   "brief": "Proposition de la Commission",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202878"
-    ]
-   ]
-  },
-  {
-   "id": "eu-202903",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "Objection pursuant to Rule 115(2) and (3), and 4(c): maximum residue levels for cycloxydim, ethofumesate, folpet, mepiquat and quinmerac",
-   "lang": "en",
-   "p": 231,
-   "c": 397,
-   "a": 18,
-   "fr": [
-    35,
-    35,
-    1
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202903"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201321",
-   "inst": "EU",
-   "date": "2026-11-26",
-   "cat": "Environnement",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Reduction of methane emissions in the energy sector: postponement of certain obligations",
-   "lang": "en",
-   "p": 341,
-   "c": 224,
-   "a": 31,
-   "fr": [
-    37,
-    31,
-    0
-   ],
-   "brief": "Accord provisoire - Am 34",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201321"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201482",
-   "inst": "EU",
-   "date": "2026-11-26",
-   "cat": "Autres",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Case of Eritrean Swedish journalist Dawit Isaak, arbitrarily detained in Eritrea",
-   "lang": "en",
-   "p": 529,
-   "c": 2,
-   "a": 25,
-   "fr": [
-    61,
-    0,
-    1
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201482"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201490",
-   "inst": "EU",
-   "date": "2026-11-26",
-   "cat": "Autres",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Condemnation of pro-democracy activist and former lawmaker Au Kam San in Macao",
-   "lang": "en",
-   "p": 469,
-   "c": 9,
-   "a": 87,
-   "fr": [
-    39,
-    0,
-    26
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201490"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201496",
-   "inst": "EU",
-   "date": "2026-11-26",
-   "cat": "Sécurité et justice",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Case of Paata Burchuladze and political prisoners under the Georgian Dream Regime",
-   "lang": "en",
-   "p": 441,
-   "c": 47,
-   "a": 86,
-   "fr": [
-    36,
-    5,
-    25
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201496"
-    ]
-   ]
   }
  ],
  "news": [
+  {
+   "iso": "2026-12-16T11:32:40.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: quatre motions de censure rejetées, deux nouveaux 49.3 attendus ce soir à l'Assemblée",
+   "u": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-16T07:23:17.000Z",
+   "src": "LCP",
+   "t": "David Lisnard, Marine Le Pen, Ségolène Royal… Les phrases politiques distinguées comme les plus drôles de 2026",
+   "u": "https://lcp.fr/actualites/david-lisnard-marine-le-pen-segolene-royal-les-phrases-politiques-distinguees-comme-les",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-16T07:08:53.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
+   "tag": "Présidentielle"
+  },
   {
    "iso": "2026-12-15T18:31:21.000Z",
    "src": "LCP",
@@ -7450,107 +7747,9 @@
    "t": "Présidentielle 2027: David Lisnard veut-il, ou non, privatiser la Sécurité sociale?",
    "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-veut-il-ou-non-privatiser-la-securite-sociale-446580",
    "tag": "Social"
-  },
-  {
-   "iso": "2026-12-09T22:35:20.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: vers un nouveau 49.3 après l'échec des négociations entre députés et sénateurs sur le budget de l'État",
-   "u": "https://lcp.fr/actualites/budget-2027-vers-un-nouveau-493-apres-l-echec-des-negociations-entre-deputes-et",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-09T19:30:03.000Z",
-   "src": "LCP",
-   "t": "Violences sexistes et sexuelles: vers l'adoption définitive d'une loi pour avertir les victimes avant la sortie de prison de leur agresseur",
-   "u": "https://lcp.fr/actualites/violences-sexistes-et-sexuelles-vers-l-adoption-definitive-d-une-loi-pour-avertir-les",
-   "tag": "Sécurité et justice"
-  },
-  {
-   "iso": "2026-12-09T17:59:35.000Z",
-   "src": "LCP",
-   "t": "Protection de l'enfance: ce que prévoit le projet de loi en passe d'être définitivement adopté après le vote des députés",
-   "u": "https://lcp.fr/actualites/protection-de-l-enfance-ce-que-prevoit-le-projet-de-loi-en-passe-d-etre-definitivement",
-   "tag": "Politique"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31127",
-   "iso": "2026-12-15T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Questions au Gouvernement",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur le projet de loi relatif à la résilience des infrastructures critiques et au renforcement de la cybersécurité",
-     "vote": false,
-     "cat": "Sécurité et justice"
-    },
-    {
-     "t": "Éventuellement, discussion, sur le rapport de la commission mixte paritaire, du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    },
-    {
-     "t": "Nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    },
-    {
-     "t": "Discussion, sous réserve de leur dépôt, des conclusions de la commission mixte paritaire sur la proposition de loi visant à garantir l’information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31128",
-   "iso": "2026-12-15T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    },
-    {
-     "t": "Suite de la discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle",
-     "vote": false,
-     "cat": "Social"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Questions au Gouvernement",
-     "vote": false,
-     "cat": ""
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31169",
    "iso": "2026-12-16T08:00:00.000Z",
@@ -7819,6 +8018,27 @@
      "t": "Débat sur le thème : « La prise en charge de l’autisme en France » (salle Lamartine)",
      "vote": false,
      "cat": ""
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31144",
+   "iso": "2027-01-06T13:00:00.000Z",
+   "items": [
+    {
+     "t": "Questions au Gouvernement",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Débat avec invités extérieurs sur le thème : « Cybersécurité et ingérences étrangères : protéger les Français dans un monde sous tension » (salle Lamartine)",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Débat sur le thème : « Gestion de crise et sécurité civile face au changement climatique : prévenir, protéger, anticiper et s’adapter après l’été 2026 » (salle Lamartine)",
+     "vote": false,
+     "cat": "Environnement"
     }
    ]
   }
