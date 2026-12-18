@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:10:50.468Z",
+ "updated": "2026-12-18T10:42:52.946Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7367,12 +7367,168 @@
  ],
  "eu": [
   {
+   "id": "eu-201624",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "International",
+   "res": false,
+   "status": "",
+   "title": "Conclusion, on behalf of the Union, of the Agreement on Digital Trade between the European Union and the Republic of Korea",
+   "lang": "en",
+   "p": 473,
+   "c": 85,
+   "a": 25,
+   "fr": [
+    46,
+    9,
+    7
+   ],
+   "brief": "Projet de décision du Conseil",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201624"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201631",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "International",
+   "res": false,
+   "status": "",
+   "title": "Conclusion, on behalf of the Union, of the Agreement on Digital Trade between the European Union and the Republic of Korea",
+   "lang": "en",
+   "p": 510,
+   "c": 50,
+   "a": 24,
+   "fr": [
+    51,
+    7,
+    4
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201631"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201747",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Deliberations of the Committee on Petitions in 2025",
+   "lang": "en",
+   "p": 194,
+   "c": 264,
+   "a": 111,
+   "fr": [
+    5,
+    42,
+    12
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201747"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201823",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "International",
+   "res": false,
+   "status": "",
+   "title": "Strategic political relations with Australia – potential for deeper ties in the face of a volatile international order",
+   "lang": "en",
+   "p": 438,
+   "c": 48,
+   "a": 65,
+   "fr": [
+    51,
+    8,
+    1
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201823"
+    ]
+   ]
+  },
+  {
+   "id": "eu-201843",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Future revision of the EPPO Regulation",
+   "lang": "en",
+   "p": 427,
+   "c": 108,
+   "a": 45,
+   "fr": [
+    36,
+    22,
+    4
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/201843"
+    ]
+   ]
+  },
+  {
+   "id": "eu-203350",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "Autres",
+   "res": false,
+   "status": "",
+   "title": "Acceleration of industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act)",
+   "lang": "en",
+   "p": 318,
+   "c": 185,
+   "a": 20,
+   "fr": [
+    49,
+    7,
+    0
+   ],
+   "brief": "Décision d'engager des négociations interinstitutionnelles",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/203350"
+    ]
+   ]
+  },
+  {
    "id": "eu-201618",
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Autres",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Dock dues scheme in the French outermost regions",
    "lang": "en",
    "p": 524,
@@ -7397,8 +7553,8 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Autres",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Introducing a book-and-claim mechanism for aviation",
    "lang": "en",
    "p": 542,
@@ -7423,8 +7579,8 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Budget",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget",
    "lang": "en",
    "p": 436,
@@ -7449,8 +7605,8 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Autres",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "EU–Indonesia Comprehensive Economic Partnership Agreement (Interim report)",
    "lang": "en",
    "p": 448,
@@ -7475,9 +7631,9 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Santé",
-   "res": false,
-   "status": "",
-   "title": "Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices, and support of the European Medicines Agency for the expert panels on medical devices and the list of Union harmonisation legislation",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "Simplifying and reducing the burden of the rules on medical devices and in vitro diagnostic medical devices",
    "lang": "en",
    "p": 492,
    "c": 42,
@@ -7501,8 +7657,8 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "International",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "2000 Hague Convention on the International Protection of Adults: authorisation for certain Member States to become parties",
    "lang": "en",
    "p": 468,
@@ -7527,8 +7683,8 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Autres",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Recommendation to the Council on EU priorities for the 71st session of the UN Commission on the Status of Women",
    "lang": "en",
    "p": 417,
@@ -7553,9 +7709,9 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "EU-Indonesia Comprehensive Economic Partnership Agreement",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "EU–Indonesia Comprehensive Economic Partnership Agreement",
    "lang": "en",
    "p": 471,
    "c": 91,
@@ -7579,9 +7735,9 @@
    "inst": "EU",
    "date": "2026-12-16",
    "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "EU-Indonesia Investment Protection Agreement",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "EU–Indonesia Investment Protection Agreement",
    "lang": "en",
    "p": 528,
    "c": 75,
@@ -7601,13 +7757,39 @@
    ]
   },
   {
+   "id": "eu-203153",
+   "inst": "EU",
+   "date": "2026-12-16",
+   "cat": "Sécurité et justice",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "The International Court of Justice’s judgment on Myanmar",
+   "lang": "en",
+   "p": 464,
+   "c": 42,
+   "a": 84,
+   "fr": [
+    63,
+    0,
+    2
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/203153"
+    ]
+   ]
+  },
+  {
    "id": "eu-201623",
    "inst": "EU",
    "date": "2026-12-15",
-   "cat": "Environnement",
-   "res": false,
-   "status": "",
-   "title": "EU Emissions Trading System: heat and fuel benchmark values for 2026–2030",
+   "cat": "International",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "Revised heat and fuel benchmark values for 2026-2030",
    "lang": "en",
    "p": 531,
    "c": 94,
@@ -7630,10 +7812,10 @@
    "id": "eu-201647",
    "inst": "EU",
    "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 as regards simplification of some requirements and reduction of administrative burden",
+   "cat": "Environnement",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
    "lang": "en",
    "p": 445,
    "c": 98,
@@ -7657,8 +7839,8 @@
    "inst": "EU",
    "date": "2026-12-15",
    "cat": "Environnement",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
    "lang": "en",
    "p": 406,
@@ -7683,9 +7865,9 @@
    "inst": "EU",
    "date": "2026-12-15",
    "cat": "International",
-   "res": false,
-   "status": "",
-   "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material. Recast",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast)",
    "lang": "en",
    "p": 637,
    "c": 2,
@@ -7703,191 +7885,58 @@
      "https://howtheyvote.eu/votes/201691"
     ]
    ]
-  },
-  {
-   "id": "eu-201716",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "EU rare disease action plan",
-   "lang": "en",
-   "p": 541,
-   "c": 44,
-   "a": 61,
-   "fr": [
-    66,
-    0,
-    5
-   ],
-   "brief": "Proposition de résolution (ensemble du texte)",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201716"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201778",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "Exemption of certain N2 electric vehicles from the requirement to install and use a speed limitation device (Omnibus IX on automotive)",
-   "lang": "en",
-   "p": 591,
-   "c": 38,
-   "a": 15,
-   "fr": [
-    71,
-    0,
-    0
-   ],
-   "brief": "Proposition de la Commission",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201778"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201788",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "International",
-   "res": false,
-   "status": "",
-   "title": "Suspending the application of the rules on extended producer responsibility for batteries and waste batteries and packaging and packaging waste (Omnibus VIII on environmental legislation)",
-   "lang": "en",
-   "p": 570,
-   "c": 8,
-   "a": 68,
-   "fr": [
-    47,
-    0,
-    25
-   ],
-   "brief": "Accord provisoire - Am 23",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201788"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201984",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Environnement",
-   "res": false,
-   "status": "",
-   "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
-   "lang": "en",
-   "p": 363,
-   "c": 189,
-   "a": 102,
-   "fr": [
-    31,
-    37,
-    5
-   ],
-   "brief": "Proposition de la Commission",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201984"
-    ]
-   ]
-  },
-  {
-   "id": "eu-202056",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Autres",
-   "res": false,
-   "status": "",
-   "title": "Clean corporate vehicles",
-   "lang": "en",
-   "p": 420,
-   "c": 209,
-   "a": 27,
-   "fr": [
-    36,
-    37,
-    0
-   ],
-   "brief": "Proposition de la Commission",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202056"
-    ]
-   ]
-  },
-  {
-   "id": "eu-202335",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Environnement",
-   "res": false,
-   "status": "",
-   "title": "EU Emissions Trading System: heat and fuel benchmark values for 2026–2030",
-   "lang": "en",
-   "p": 82,
-   "c": 559,
-   "a": 9,
-   "fr": [
-    11,
-    62,
-    0
-   ],
-   "brief": "Proposition de rejet - Am 19",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202335"
-    ]
-   ]
-  },
-  {
-   "id": "eu-202336",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Environnement",
-   "res": false,
-   "status": "",
-   "title": "CO2 emission performance standards for new light duty vehicles and vehicle labelling",
-   "lang": "en",
-   "p": 92,
-   "c": 542,
-   "a": 13,
-   "fr": [
-    11,
-    62,
-    0
-   ],
-   "brief": "Proposition de rejet - Am 64= 178=",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/202336"
-    ]
-   ]
   }
  ],
  "news": [
+  {
+   "iso": "2026-12-18T09:10:56.000Z",
+   "src": "LCP",
+   "t": "Mobilisation du 19 décembre: le risque d'un \"17 octobre bis\"?",
+   "u": "https://lcp.fr/actualites/mobilisation-du-19-decembre-le-risque-d-un-17-octobre-bis-447101",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-18T07:43:53.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: le dépôt d'une procuration désormais soumis à une date limite",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-18T06:05:02.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: adoption définitive en vue, quatre motions de censure pour une journée décisive à l’Assemblée nationale",
+   "u": "https://lcp.fr/actualites/budget-2027-adoption-definitive-en-vue-quatre-motions-de-censure-pour-une-journee",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-17T18:51:50.000Z",
+   "src": "LCP",
+   "t": "\"J'ai fait une grosse bêtise\": Dominique de Villepin reconnaît ses erreurs et dévoile ses propositions pour les jeunes",
+   "u": "https://lcp.fr/actualites/j-ai-fait-une-grosse-betise-dominique-de-villepin-reconnait-ses-erreurs-et-devoile-ses",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-17T17:01:38.000Z",
+   "src": "LCP",
+   "t": "La présomption d’usage légal des armes par les forces de l’ordre validée par le Conseil constitutionnel",
+   "u": "https://lcp.fr/actualites/la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre-validee-par-le-conseil",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-17T12:07:59.000Z",
+   "src": "LCP",
+   "t": "Logement: construction et marché locatif, passoires énergétiques, rénovation urbaine... Que prévoit le projet de loi adopté à l'Assemblée?",
+   "u": "https://lcp.fr/actualites/logement-construction-et-marche-locatif-passoires-energetiques-renovation-urbaine-que",
+   "tag": "Logement"
+  },
+  {
+   "iso": "2026-12-17T11:51:32.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
+   "tag": "Sécurité et justice"
+  },
   {
    "iso": "2026-12-17T09:47:44.000Z",
    "src": "LCP",
@@ -8118,106 +8167,9 @@
    "t": "Budget de la Sécu: les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3",
    "u": "https://lcp.fr/actualites/budget-de-la-secu-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee-sebastien",
    "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T10:01:29.000Z",
-   "src": "LCP",
-   "t": "Pourquoi la gauche a-t-elle déposé deux motions de censure plutôt qu'une seule?",
-   "u": "https://lcp.fr/actualites/pourquoi-la-gauche-a-t-elle-depose-deux-motions-de-censure-plutot-qu-une-seule-446656",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-11T08:33:22.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: Sébastien Lecornu prévoit un effort supplémentaire de quatre milliards d'euros d'économies",
-   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T07:52:43.000Z",
-   "src": "LCP",
-   "t": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
-   "u": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-11T07:36:29.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: horaires, motions de censure, 49.3… Le programme d'une journée décisive à l'Assemblée nationale",
-   "u": "https://lcp.fr/actualites/budget-2027-horaires-motions-de-censure-493-le-programme-d-une-journee-decisive-a-l",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T06:05:12.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: Edouard Philippe veut des \"votations annuelles\" pour consulter les Français",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-edouard-philippe-veut-des-votations-annuelles-pour-consulter-les",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-11T05:45:32.000Z",
-   "src": "LCP",
-   "t": "Proportionnelle pour les législatives: comment la proposition de Raphaël Glucksmann pourrait-elle être mise en œuvre?",
-   "u": "https://lcp.fr/actualites/proportionnelle-pour-les-legislatives-comment-la-proposition-de-raphael-glucksmann",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-10T18:02:59.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: abattement fiscal de 10% en faveur des retraités, de quoi parle-t-on?",
-   "u": "https://lcp.fr/actualites/budget-2027-abattement-fiscal-de-10-en-faveur-des-retraites-de-quoi-parle-t-on-446631",
-   "tag": "Budget"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31131",
-   "iso": "2026-12-17T08:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31132",
-   "iso": "2026-12-17T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31133",
-   "iso": "2026-12-17T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31136",
    "iso": "2026-12-18T14:00:00.000Z",
@@ -8421,6 +8373,118 @@
     },
     {
      "t": "Discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31147",
+   "iso": "2027-01-07T14:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+     "vote": false,
+     "cat": "Environnement"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’accueil des gens du voyage au sein des collectivités locales et à renforcer l’encadrement juridique des occupations illicites",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à créer une amende de responsabilisation scolaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à simplifier le régime des nullités en procédure pénale",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi relative à l’autonomie des collèges et des lycées",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34 1 de la Constitution, visant à renforcer la protection de la santé publique par la surveillance, la prévention et la transparence en matière de polluants émergents dans l’eau destinée à la consommation humaine",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à ce que toute amende soit payée",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à reconnaître l’approche « Une seule santé »",
+     "vote": false,
+     "cat": "Santé"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31148",
+   "iso": "2027-01-07T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à prévenir l’utilisation de contrats d’énergie pour légitimer des occupations illicites",
+     "vote": false,
+     "cat": "Environnement"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à améliorer l’accueil des gens du voyage au sein des collectivités locales et à renforcer l’encadrement juridique des occupations illicites",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi constitutionnelle visant l’instauration d’une règle d’or budgétaire pour un retour à l’équilibre des finances publiques",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à créer une amende de responsabilisation scolaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à simplifier le régime des nullités en procédure pénale",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi relative à l’autonomie des collèges et des lycées",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de résolution, déposée en application de l’article 34 1 de la Constitution, visant à renforcer la protection de la santé publique par la surveillance, la prévention et la transparence en matière de polluants émergents dans l’eau destinée à la consommation humaine",
+     "vote": false,
+     "cat": "Institutions"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à ce que toute amende soit payée",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à reconnaître l’approche « Une seule santé »",
+     "vote": false,
+     "cat": "Santé"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
      "vote": false,
      "cat": "Sécurité et justice"
     }
