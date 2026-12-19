@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:42:52.946Z",
+ "updated": "2026-12-19T10:14:23.684Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -8,6 +8,222 @@
   "petitions": "erreur"
  },
  "an": [
+  {
+   "id": "an-10506",
+   "inst": "AN",
+   "n": 10506,
+   "date": "2026-12-18",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés",
+   "p": 142,
+   "c": 0,
+   "a": 0,
+   "votants": 142,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 142 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     66,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     35,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     26,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10506"
+    ]
+   ]
+  },
+  {
+   "id": "an-10505",
+   "inst": "AN",
+   "n": 10505,
+   "date": "2026-12-18",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés",
+   "p": 120,
+   "c": 0,
+   "a": 0,
+   "votants": 120,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 120 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     70,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     11,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     24,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10505"
+    ]
+   ]
+  },
+  {
+   "id": "an-10504",
+   "inst": "AN",
+   "n": 10504,
+   "date": "2026-12-18",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés",
+   "p": 149,
+   "c": 0,
+   "a": 0,
+   "votants": 149,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 149 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     70,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     38,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     26,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10504"
+    ]
+   ]
+  },
+  {
+   "id": "an-10503",
+   "inst": "AN",
+   "n": 10503,
+   "date": "2026-12-18",
+   "type": "motion de censure",
+   "cat": "Institutions",
+   "res": false,
+   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 114 députés",
+   "p": 119,
+   "c": 0,
+   "a": 0,
+   "votants": 119,
+   "maj": 288,
+   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 119 voix pour, 0 contre et 0 abstention.",
+   "groups": [
+    [
+     "La France insoumise - Nouveau Front Populaire",
+     70,
+     0,
+     0
+    ],
+    [
+     "Socialistes et apparentés",
+     8,
+     0,
+     0
+    ],
+    [
+     "Écologiste et Social",
+     26,
+     0,
+     0
+    ],
+    [
+     "Gauche Démocrate et Républicaine",
+     14,
+     0,
+     0
+    ],
+    [
+     "Non inscrit",
+     1,
+     0,
+     0
+    ]
+   ],
+   "links": [
+    [
+     "Analyse complète du scrutin",
+     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10503"
+    ]
+   ]
+  },
   {
    "id": "an-10502",
    "inst": "AN",
@@ -7057,312 +7273,6 @@
      "https://www.assemblee-nationale.fr/dyn/17/scrutins/10427"
     ]
    ]
-  },
-  {
-   "id": "an-10426",
-   "inst": "AN",
-   "n": 10426,
-   "date": "2026-12-14",
-   "type": "scrutin public solennel",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à moderniser et à rééquilibrer le fonctionnement du titre-restaurant (texte de la commission mixte paritaire)",
-   "p": 220,
-   "c": 0,
-   "a": 76,
-   "votants": 296,
-   "maj": 111,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 220 voix pour, 0 contre et 76 abstentions.",
-   "groups": [
-    [
-     "Rassemblement National",
-     58,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     39,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     2,
-     0,
-     52
-    ],
-    [
-     "Socialistes et apparentés",
-     28,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     24,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     0,
-     0,
-     24
-    ],
-    [
-     "Les Démocrates",
-     24,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     16,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     14,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     6,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     3,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10426"
-    ]
-   ]
-  },
-  {
-   "id": "an-10425",
-   "inst": "AN",
-   "n": 10425,
-   "date": "2026-12-14",
-   "type": "scrutin public solennel",
-   "cat": "Autres",
-   "res": true,
-   "title": "L'ensemble de la proposition de loi visant à garantir l'information et la protection effective des victimes de violences sexistes et sexuelles lors de la libération de leur agresseur (texte de la commission mixte paritaire)",
-   "p": 312,
-   "c": 0,
-   "a": 0,
-   "votants": 312,
-   "maj": 157,
-   "brief": "Vote sur l’ensemble du texte : il décide si le texte est adopté à cette étape de son examen. Adopté par 312 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "Rassemblement National",
-     64,
-     0,
-     0
-    ],
-    [
-     "Ensemble pour la République",
-     49,
-     0,
-     0
-    ],
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     54,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     37,
-     0,
-     0
-    ],
-    [
-     "Droite Républicaine",
-     20,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     24,
-     0,
-     0
-    ],
-    [
-     "Les Démocrates",
-     22,
-     0,
-     0
-    ],
-    [
-     "Horizons & Indépendants",
-     10,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     14,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     6,
-     0,
-     0
-    ],
-    [
-     "Union des droites pour la République",
-     8,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     4,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10425"
-    ]
-   ]
-  },
-  {
-   "id": "an-10424",
-   "inst": "AN",
-   "n": 10424,
-   "date": "2026-12-14",
-   "type": "motion de censure",
-   "cat": "Institutions",
-   "res": false,
-   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par M. Boris Vallaud et 60 députés",
-   "p": 166,
-   "c": 0,
-   "a": 0,
-   "votants": 166,
-   "maj": 288,
-   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 166 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     70,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     48,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     34,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     12,
-     0,
-     0
-    ],
-    [
-     "Non inscrit",
-     1,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10424"
-    ]
-   ]
-  },
-  {
-   "id": "an-10423",
-   "inst": "AN",
-   "n": 10423,
-   "date": "2026-12-14",
-   "type": "motion de censure",
-   "cat": "Institutions",
-   "res": false,
-   "title": "La motion de censure déposée en application de l'article 49, alinéa 3, de la Constitution par Mme Mathilde Panot, Mme Cyrielle Chatelain, M. Stéphane Peu et 113 députés",
-   "p": 125,
-   "c": 0,
-   "a": 0,
-   "votants": 125,
-   "maj": 288,
-   "brief": "Motion de censure : si elle est adoptée, le gouvernement doit démissionner. Rejeté par 125 voix pour, 0 contre et 0 abstention.",
-   "groups": [
-    [
-     "La France insoumise - Nouveau Front Populaire",
-     70,
-     0,
-     0
-    ],
-    [
-     "Socialistes et apparentés",
-     7,
-     0,
-     0
-    ],
-    [
-     "Écologiste et Social",
-     36,
-     0,
-     0
-    ],
-    [
-     "Libertés, Indépendants, Outre-mer et Territoires",
-     1,
-     0,
-     0
-    ],
-    [
-     "Gauche Démocrate et Républicaine",
-     11,
-     0,
-     0
-    ]
-   ],
-   "links": [
-    [
-     "Analyse complète du scrutin",
-     "https://www.assemblee-nationale.fr/dyn/17/scrutins/10423"
-    ]
-   ]
   }
  ],
  "eu": [
@@ -7371,9 +7281,9 @@
    "inst": "EU",
    "date": "2026-12-17",
    "cat": "International",
-   "res": false,
-   "status": "",
-   "title": "Conclusion, on behalf of the Union, of the Agreement on Digital Trade between the European Union and the Republic of Korea",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "EU-Korea Digital Trade Agreement",
    "lang": "en",
    "p": 473,
    "c": 85,
@@ -7397,9 +7307,9 @@
    "inst": "EU",
    "date": "2026-12-17",
    "cat": "International",
-   "res": false,
-   "status": "",
-   "title": "Conclusion, on behalf of the Union, of the Agreement on Digital Trade between the European Union and the Republic of Korea",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "EU-Korea Digital Trade Agreement (Resolution)",
    "lang": "en",
    "p": 510,
    "c": 50,
@@ -7424,7 +7334,7 @@
    "date": "2026-12-17",
    "cat": "Autres",
    "res": false,
-   "status": "",
+   "status": "REJECTED",
    "title": "Deliberations of the Committee on Petitions in 2025",
    "lang": "en",
    "p": 194,
@@ -7449,8 +7359,8 @@
    "inst": "EU",
    "date": "2026-12-17",
    "cat": "International",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Strategic political relations with Australia – potential for deeper ties in the face of a volatile international order",
    "lang": "en",
    "p": 438,
@@ -7475,8 +7385,8 @@
    "inst": "EU",
    "date": "2026-12-17",
    "cat": "Autres",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Future revision of the EPPO Regulation",
    "lang": "en",
    "p": 427,
@@ -7497,12 +7407,90 @@
    ]
   },
   {
+   "id": "eu-203310",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "Autres",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi",
+   "lang": "en",
+   "p": 461,
+   "c": 17,
+   "a": 97,
+   "fr": [
+    36,
+    12,
+    13
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/203310"
+    ]
+   ]
+  },
+  {
+   "id": "eu-203337",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "Autres",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "Israeli settler attacks on churches in the West Bank and violations of freedom of religion",
+   "lang": "en",
+   "p": 462,
+   "c": 24,
+   "a": 84,
+   "fr": [
+    52,
+    0,
+    10
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/203337"
+    ]
+   ]
+  },
+  {
+   "id": "eu-203345",
+   "inst": "EU",
+   "date": "2026-12-17",
+   "cat": "Autres",
+   "res": true,
+   "status": "ADOPTED",
+   "title": "The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18",
+   "lang": "en",
+   "p": 510,
+   "c": 1,
+   "a": 64,
+   "fr": [
+    56,
+    0,
+    4
+   ],
+   "brief": "Proposition de résolution (ensemble du texte)",
+   "manual": false,
+   "links": [
+    [
+     "Détail du vote (HowTheyVote.eu)",
+     "https://howtheyvote.eu/votes/203345"
+    ]
+   ]
+  },
+  {
    "id": "eu-203350",
    "inst": "EU",
    "date": "2026-12-17",
    "cat": "Autres",
-   "res": false,
-   "status": "",
+   "res": true,
+   "status": "ADOPTED",
    "title": "Acceleration of industrial capacity and decarbonisation in strategic sectors (Industrial Accelerator Act)",
    "lang": "en",
    "p": 318,
@@ -7807,87 +7795,51 @@
      "https://howtheyvote.eu/votes/201623"
     ]
    ]
-  },
-  {
-   "id": "eu-201647",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Environnement",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Simplification of some requirements and reduction of administrative burden in the areas of batteries and industrial emissions reporting (Omnibus VIII on environmental legislation)",
-   "lang": "en",
-   "p": 445,
-   "c": 98,
-   "a": 105,
-   "fr": [
-    36,
-    10,
-    26
-   ],
-   "brief": "Proposition de la Commission",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201647"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201688",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "Environnement",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Simplification of some requirements and reduction of administrative burden in waste and industrial emissions legislation (Omnibus VIII on environmental legislation)",
-   "lang": "en",
-   "p": 406,
-   "c": 223,
-   "a": 14,
-   "fr": [
-    47,
-    21,
-    2
-   ],
-   "brief": "Proposition de la Commission",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201688"
-    ]
-   ]
-  },
-  {
-   "id": "eu-201691",
-   "inst": "EU",
-   "date": "2026-12-15",
-   "cat": "International",
-   "res": true,
-   "status": "ADOPTED",
-   "title": "Combating the sexual abuse and sexual exploitation of children and child sexual abuse material (recast)",
-   "lang": "en",
-   "p": 637,
-   "c": 2,
-   "a": 9,
-   "fr": [
-    72,
-    0,
-    0
-   ],
-   "brief": "Accord provisoire - Am 190",
-   "manual": false,
-   "links": [
-    [
-     "Détail du vote (HowTheyVote.eu)",
-     "https://howtheyvote.eu/votes/201691"
-    ]
-   ]
   }
  ],
  "news": [
+  {
+   "iso": "2026-12-19T07:05:12.000Z",
+   "src": "LCP",
+   "t": "Fraudes bancaires, arnaques en lignes: Bruxelles veut mieux protéger les consommateurs",
+   "u": "https://lcp.fr/actualites/fraudes-bancaires-arnaques-en-lignes-bruxelles-veut-mieux-proteger-les-consommateurs",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-18T20:20:25.000Z",
+   "src": "LCP",
+   "t": "Budgets de l'État et de la Sécu: les deux textes définitivement adoptés après le rejet d'ultimes motions de censure à l'Assemblée",
+   "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-18T19:47:08.000Z",
+   "src": "LCP",
+   "t": "Le budget de la Sécurité sociale définitivement adopté après le rejet d'ultimes motions de censure à l'Assemblée",
+   "u": "https://lcp.fr/actualites/le-budget-de-la-securite-sociale-definitivement-adopte-apres-le-rejet-d-ultimes-motions",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-18T17:01:31.000Z",
+   "src": "LCP",
+   "t": "Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
+   "u": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-18T14:15:10.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: Yaël Braun-Pivet veut \"un vrai candidat du centre\" et exclut toute idée d'alliance avec le Rassemblement national",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-18T10:43:02.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+   "tag": "Présidentielle"
+  },
   {
    "iso": "2026-12-18T09:10:56.000Z",
    "src": "LCP",
@@ -8125,129 +8077,9 @@
    "t": "Budget 2027: \"la perspective d'une crise financière est à cette heure écartée\", se félicite Sébastien Lecornu, après la non-censure annoncée du RN",
    "u": "https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite",
    "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T16:20:42.000Z",
-   "src": "LCP",
-   "t": "Budget de l'État: \"pas de raison de censurer\", annonce le député Jean-Philippe Tanguy (RN)",
-   "u": "https://lcp.fr/actualites/budget-de-l-etat-pas-de-raison-de-censurer-annonce-le-depute-jean-philippe-tanguy-rn",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T14:03:42.000Z",
-   "src": "LCP",
-   "t": "Amendement déposé puis retiré du RN sur les retraités: qu'est-ce qu'un \"amendement de repli\"?",
-   "u": "https://lcp.fr/actualites/amendement-depose-puis-retire-du-rn-sur-les-retraites-qu-est-ce-qu-un-amendement-de",
-   "tag": "International"
-  },
-  {
-   "iso": "2026-12-11T13:54:21.000Z",
-   "src": "LCP",
-   "t": "Budget de la Sécu: la gauche dépose deux nouvelles motions de censure, en réponse au déclenchement d'un nouveau 49.3",
-   "u": "https://lcp.fr/actualites/budget-de-la-secu-la-gauche-depose-deux-nouvelles-motions-de-censure-en-reponse-au",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T13:51:54.000Z",
-   "src": "LCP",
-   "t": "Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
-   "u": "https://lcp.fr/actualites/le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis-446687",
-   "tag": "Sécurité et justice"
-  },
-  {
-   "iso": "2026-12-11T11:59:40.000Z",
-   "src": "LCP",
-   "t": "Budget de la Sécu: qui a voté, ou pas, les motions de censure de la gauche, rejetées par l'Assemblée nationale?",
-   "u": "https://lcp.fr/actualites/budget-de-la-secu-qui-a-vote-ou-pas-les-motions-de-censure-de-la-gauche-rejetees-par-l",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T10:36:21.000Z",
-   "src": "LCP",
-   "t": "Budget de la Sécu: les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3",
-   "u": "https://lcp.fr/actualites/budget-de-la-secu-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee-sebastien",
-   "tag": "Budget"
   }
  ],
  "agenda": [
-  {
-   "id": "RUANR5L17S2027IDS31136",
-   "iso": "2026-12-18T14:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31135",
-   "iso": "2026-12-18T15:00:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    },
-    {
-     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (lecture définitive du PLFSS pour 2027)",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Discussion de deux motions de censure déposées en application de l'article 49, alinéa 3, de la Constitution (lecture définitive du PLF pour 2027)",
-     "vote": false,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 114 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par Mme Panot, Mme Chatelain, M. Peu et 113 députés",
-     "vote": true,
-     "cat": "Institutions"
-    },
-    {
-     "t": "Vote sur la motion de censure déposée par M. Vallaud et 60 députés",
-     "vote": true,
-     "cat": "Institutions"
-    }
-   ]
-  },
-  {
-   "id": "RUANR5L17S2027IDS31137",
-   "iso": "2026-12-18T20:30:00.000Z",
-   "items": [
-    {
-     "t": "Suite de la discussion du projet de loi, adopté par le Sénat après engagement de la procédure accélérée, relatif à la régulation de l’enseignement supérieur privé",
-     "vote": false,
-     "cat": "Éducation"
-    },
-    {
-     "t": "Suite de la nouvelle lecture du projet de loi visant la relance et la décentralisation du logement",
-     "vote": false,
-     "cat": "Logement"
-    }
-   ]
-  },
   {
    "id": "RUANR5L17S2027IDS31142",
    "iso": "2027-01-05T14:00:00.000Z",
