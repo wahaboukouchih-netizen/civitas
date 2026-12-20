@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:14:23.684Z",
+ "updated": "2026-12-20T10:18:46.935Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,13 @@
  ],
  "news": [
   {
+   "iso": "2026-12-20T07:05:02.000Z",
+   "src": "LCP",
+   "t": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu’en pensent les candidats à la présidentielle",
+   "u": "https://lcp.fr/actualites/faut-il-faire-payer-davantage-les-retraites-les-plus-aises-ce-qu-en-pensent-les",
+   "tag": "International"
+  },
+  {
    "iso": "2026-12-19T07:05:12.000Z",
    "src": "LCP",
    "t": "Fraudes bancaires, arnaques en lignes: Bruxelles veut mieux protéger les consommateurs",
@@ -8069,13 +8076,6 @@
    "src": "LCP",
    "t": "Budget européen: pourquoi les 27 pays de l'Union européenne peinent à s'accorder",
    "u": "https://lcp.fr/actualites/budget-europeen-pourquoi-les-27-pays-de-l-union-europeenne-peinent-a-s-accorder-446705",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-11T17:24:27.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: \"la perspective d'une crise financière est à cette heure écartée\", se félicite Sébastien Lecornu, après la non-censure annoncée du RN",
-   "u": "https://lcp.fr/actualites/budget-2027-la-perspective-d-une-crise-financiere-est-a-cette-heure-ecartee-se-felicite",
    "tag": "Budget"
   }
  ],
