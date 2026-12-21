@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:18:46.935Z",
+ "updated": "2026-12-21T12:11:15.488Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,20 @@
  ],
  "news": [
   {
+   "iso": "2026-12-21T10:09:42.000Z",
+   "src": "LCP",
+   "t": "Projet terroriste contre le siège de La France insoumise: quels dispositifs de protection pour nos responsables politiques?",
+   "u": "https://lcp.fr/actualites/projet-terroriste-contre-le-siege-de-la-france-insoumise-quels-dispositifs-de-protection",
+   "tag": "Sécurité et justice"
+  },
+  {
+   "iso": "2026-12-21T06:05:01.000Z",
+   "src": "LCP",
+   "t": "Faut-il davantage taxer les grandes fortunes et les héritages? Ce qu’en pensent les candidats à la présidentielle",
+   "u": "https://lcp.fr/actualites/faut-il-davantage-taxer-les-grandes-fortunes-et-les-heritages-ce-qu-en-pensent-les",
+   "tag": "Budget"
+  },
+  {
    "iso": "2026-12-20T07:05:02.000Z",
    "src": "LCP",
    "t": "Faut-il faire payer davantage les retraités les plus aisés? Ce qu’en pensent les candidats à la présidentielle",
@@ -8063,20 +8077,6 @@
    "t": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
    "u": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-13T09:09:42.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: les Écologistes approuvent leur accord de coalition avec La France insoumise à 67%",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
-   "tag": "International"
-  },
-  {
-   "iso": "2026-12-12T07:05:03.000Z",
-   "src": "LCP",
-   "t": "Budget européen: pourquoi les 27 pays de l'Union européenne peinent à s'accorder",
-   "u": "https://lcp.fr/actualites/budget-europeen-pourquoi-les-27-pays-de-l-union-europeenne-peinent-a-s-accorder-446705",
-   "tag": "Budget"
   }
  ],
  "agenda": [
