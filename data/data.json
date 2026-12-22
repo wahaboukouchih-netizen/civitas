@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:11:15.488Z",
+ "updated": "2026-12-22T11:57:09.450Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,48 @@
  ],
  "news": [
   {
+   "iso": "2026-12-22T11:07:05.000Z",
+   "src": "LCP",
+   "t": "Les dates définitives de l'élection présidentielle connues \"dans les prochains jours\", selon le porte-parole du gouvernement",
+   "u": "https://lcp.fr/actualites/les-dates-definitives-de-l-election-presidentielle-connues-dans-les-prochains-jours",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-22T09:56:47.000Z",
+   "src": "LCP",
+   "t": "Faut-il climatiser massivement la France? Ce qu’en pensent les candidats à la présidentielle",
+   "u": "https://lcp.fr/actualites/faut-il-climatiser-massivement-la-france-ce-qu-en-pensent-les-candidats-a-la",
+   "tag": "Environnement"
+  },
+  {
+   "iso": "2026-12-22T09:42:51.000Z",
+   "src": "LCP",
+   "t": "Après avoir claqué la porte des Écologistes, Amine Kessaci pourrait rallier la candidature de Raphaël Glucksmann",
+   "u": "https://lcp.fr/actualites/apres-avoir-claque-la-porte-des-ecologistes-amine-kessaci-pourrait-rallier-la",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-21T17:26:41.000Z",
+   "src": "LCP",
+   "t": "Résiliation de ses accords de financement par le groupe Canal+: le cinéma français menacé?",
+   "u": "https://lcp.fr/actualites/resiliation-de-ses-accords-de-financement-par-le-groupe-canal-le-cinema-francais-menace",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-21T17:21:46.000Z",
+   "src": "LCP",
+   "t": "Face à Trump, Poutine et Xi Jinping, l’Europe peut-elle encore maîtriser son destin?",
+   "u": "https://lcp.fr/actualites/face-a-trump-poutine-et-xi-jinping-l-europe-peut-elle-encore-maitriser-son-destin-447180",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-21T14:40:11.000Z",
+   "src": "LCP",
+   "t": "Budget: et maintenant, la balle revient au Conseil constitutionnel",
+   "u": "https://lcp.fr/actualites/budget-et-maintenant-la-balle-revient-au-conseil-constitutionnel-447217",
+   "tag": "Institutions"
+  },
+  {
    "iso": "2026-12-21T10:09:42.000Z",
    "src": "LCP",
    "t": "Projet terroriste contre le siège de La France insoumise: quels dispositifs de protection pour nos responsables politiques?",
@@ -8035,48 +8077,6 @@
    "t": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
    "u": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
    "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-14T13:59:03.000Z",
-   "src": "LCP",
-   "t": "Antisémitisme: Marine Tondelier appelle Jean-Luc Mélenchon à avoir \"des mots forts, justes et sincères\"",
-   "u": "https://lcp.fr/actualites/antisemitisme-marine-tondelier-appelle-jean-luc-melenchon-a-avoir-des-mots-forts-justes",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-14T13:53:25.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: retraites, immigration, santé… Que propose David Lisnard?",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
-   "tag": "Santé"
-  },
-  {
-   "iso": "2026-12-14T10:54:12.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: les quatre motions de censure de gauche repoussées, deux nouveaux 49.3 déclenchés par le gouvernement",
-   "u": "https://lcp.fr/actualites/budget-2027-les-quatre-motions-de-censure-de-gauche-repoussees-deux-nouveaux-493",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-14T09:39:53.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: entre 49.3 et motions de censure, quel calendrier pour la fin de la séquence budgétaire?",
-   "u": "https://lcp.fr/actualites/budget-2027-entre-493-et-motions-de-censure-quel-calendrier-pour-la-fin-de-la-sequence",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-14T07:50:50.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: vers un scrutin avancé d'une semaine? Le gouvernement relance les consultations",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-vers-un-scrutin-avance-d-une-semaine-le-gouvernement-relance-les",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-13T20:41:52.000Z",
-   "src": "LCP",
-   "t": "A Lyon, David Lisnard fait le plein et veut faire \"voler en éclats\" le scénario d'un duel Le Pen-Mélenchon",
-   "u": "https://lcp.fr/actualites/a-lyon-david-lisnard-fait-le-plein-et-veut-faire-voler-en-eclats-le-scenario-d-un-duel",
-   "tag": "Politique"
   }
  ],
  "agenda": [
@@ -8319,6 +8319,58 @@
      "t": "Suite de la discussion de la proposition de loi visant à renforcer la réponse pénale contre les narcotrafiquants",
      "vote": false,
      "cat": "Sécurité et justice"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31152",
+   "iso": "2027-01-11T15:00:00.000Z",
+   "items": [
+    {
+     "t": "Discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31153",
+   "iso": "2027-01-11T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
     }
    ]
   }
