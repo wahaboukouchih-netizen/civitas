@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T11:57:09.450Z",
+ "updated": "2026-12-23T11:44:07.721Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,34 @@
  ],
  "news": [
   {
+   "iso": "2026-12-23T09:16:48.000Z",
+   "src": "LCP",
+   "t": "Espagne: une nouvelle législature du Parlement sur fond d'union des droites en péril?",
+   "u": "https://lcp.fr/actualites/espagne-une-nouvelle-legislature-du-parlement-sur-fond-d-union-des-droites-en-peril",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-23T07:20:01.000Z",
+   "src": "LCP",
+   "t": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+   "u": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+   "tag": "International"
+  },
+  {
+   "iso": "2026-12-22T16:19:08.000Z",
+   "src": "LCP",
+   "t": "État de droit: Jean-Luc Mélenchon estime que la police \"doit être profondément rééduquée\"",
+   "u": "https://lcp.fr/actualites/etat-de-droit-jean-luc-melenchon-estime-que-la-police-doit-etre-profondement-reeduquee",
+   "tag": "Sécurité et justice"
+  },
+  {
+   "iso": "2026-12-22T14:31:12.000Z",
+   "src": "LCP",
+   "t": "À ses côtés à Marseille, Amine Kessaci annonce son ralliement à la candidature de Raphaël Glucksmann",
+   "u": "https://lcp.fr/actualites/a-ses-cotes-a-marseille-amine-kessaci-annonce-son-ralliement-a-la-candidature-de-raphael",
+   "tag": "Présidentielle"
+  },
+  {
    "iso": "2026-12-22T11:07:05.000Z",
    "src": "LCP",
    "t": "Les dates définitives de l'élection présidentielle connues \"dans les prochains jours\", selon le porte-parole du gouvernement",
@@ -8049,34 +8077,6 @@
    "t": "Budget 2027: les indemnités de rupture de contrat de travail versées en 2026 rattrapées par l'impôt au-delà de ​48.060 euros",
    "u": "https://lcp.fr/actualites/budget-2027-les-indemnites-de-rupture-de-contrat-de-travail-versees-en-2026-rattrapees",
    "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-15T09:27:09.000Z",
-   "src": "LCP",
-   "t": "Hommage national à Ginette Kolinka: malgré l’opposition de la famille, le RN annonce qu’il sera présent",
-   "u": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-15T07:43:56.000Z",
-   "src": "LCP",
-   "t": "Interdiction des réseaux sociaux aux moins de 15 ans: feu vert de Bruxelles, Macron veut le faire \"le plus vite possible\"",
-   "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-feu-vert-de-bruxelles-macron-veut",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-14T17:51:26.000Z",
-   "src": "LCP",
-   "t": "Présidentielle: Gabriel Attal prend acte que la primaire n'aura pas lieu et maintient sa candidature",
-   "u": "https://lcp.fr/actualites/presidentielle-gabriel-attal-prend-acte-que-la-primaire-n-aura-pas-lieu-et-maintient-sa",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-14T15:18:09.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
-   "tag": "Présidentielle"
   }
  ],
  "agenda": [
@@ -8371,6 +8371,63 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
      "vote": false,
      "cat": ""
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31154",
+   "iso": "2027-01-12T14:00:00.000Z",
+   "items": [
+    {
+     "t": "Questions au Gouvernement",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi organique, adoptée par le Sénat, après engagement de la procédure accélérée, portant renforcement de la chaîne pénale criminelle et diverses dispositions de modernisation du corps judiciaire",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion de la proposition de loi, adoptée par le Sénat, après engagement de la procédure accélérée, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+     "vote": false,
+     "cat": "International"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31155",
+   "iso": "2027-01-12T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+     "vote": false,
+     "cat": "Sécurité et justice"
     }
    ]
   }
