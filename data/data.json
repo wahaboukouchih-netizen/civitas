@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:44:07.721Z",
+ "updated": "2026-12-24T11:49:28.303Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,34 @@
  ],
  "news": [
   {
+   "iso": "2026-12-24T07:20:13.000Z",
+   "src": "LCP",
+   "t": "Faut-il baisser d’urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
+   "u": "https://lcp.fr/actualites/faut-il-baisser-d-urgence-le-deficit-ce-qu-en-pensent-les-candidats-a-la-presidentielle",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-23T15:52:46.000Z",
+   "src": "LCP",
+   "t": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
+   "u": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-23T15:34:41.000Z",
+   "src": "LCP",
+   "t": "Présidentielle 2027: les dates de l'élection avancées aux 11 et 25 avril, annonce l'Élysée",
+   "u": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-23T12:51:45.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: le gouvernement renforce le gel des crédits des ministères avant l'élection présidentielle",
+   "u": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election",
+   "tag": "Institutions"
+  },
+  {
    "iso": "2026-12-23T09:16:48.000Z",
    "src": "LCP",
    "t": "Espagne: une nouvelle législature du Parlement sur fond d'union des droites en péril?",
@@ -8049,34 +8077,6 @@
    "t": "Présidentielle 2027: ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
    "u": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
    "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-15T18:31:21.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: déficit, retraités, donations... Ce que contient la copie que le gouvernement veut faire adopter via le 49.3",
-   "u": "https://lcp.fr/actualites/budget-2027-deficit-retraites-donations-ce-que-contient-la-copie-que-le-gouvernement",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-15T12:23:29.000Z",
-   "src": "LCP",
-   "t": "Logement: le projet de loi destiné à relancer la construction et le marché locatif de retour ce mardi à l'Assemblée",
-   "u": "https://lcp.fr/actualites/logement-le-projet-de-loi-destine-a-relancer-la-construction-et-le-marche-locatif-de",
-   "tag": "Logement"
-  },
-  {
-   "iso": "2026-12-15T11:44:46.000Z",
-   "src": "LCP",
-   "t": "\"Vous devez arrêter la guerre\": au sommet du G20, les Européens font bloc face à Poutine",
-   "u": "https://lcp.fr/actualites/vous-devez-arreter-la-guerre-au-sommet-du-g20-les-europeens-font-bloc-face-a-poutine",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-15T11:27:26.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: les indemnités de rupture de contrat de travail versées en 2026 rattrapées par l'impôt au-delà de ​48.060 euros",
-   "u": "https://lcp.fr/actualites/budget-2027-les-indemnites-de-rupture-de-contrat-de-travail-versees-en-2026-rattrapees",
-   "tag": "Budget"
   }
  ],
  "agenda": [
@@ -8428,6 +8428,94 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
      "vote": false,
      "cat": "Sécurité et justice"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31156",
+   "iso": "2027-01-13T13:00:00.000Z",
+   "items": [
+    {
+     "t": "Questions au Gouvernement",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    },
+    {
+     "t": "Éventuellement, discussion de la proposition de loi, modifiée par le Sénat, simplifiant l’ouverture des débits de boissons en zone rurale",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Discussion, sur le rapport de la commission mixte paritaire, de la proposition de loi visant à simplifier l'ouverture des débits de boisson en zone rurale",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31157",
+   "iso": "2027-01-13T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à l’extension des prérogatives, des moyens, de l’organisation et du contrôle des polices municipales et des gardes champêtres",
+     "vote": false,
+     "cat": "Sécurité et justice"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31158",
+   "iso": "2027-01-14T08:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, autorisant l’approbation de l’accord entre le Gouvernement de la République française et le Gouvernement de la République du Kazakhstan sur la réadmission des personnes",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, autorisant l’approbation de la convention entre le Gouvernement de la République française et le Gouvernement de la République de Chypre pour l’élimination de la double imposition en matière d’impôts sur le revenu et la prévention de l’évasion et de la fraude fiscales",
+     "vote": false,
+     "cat": "Budget"
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
     }
    ]
   }
