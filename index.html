@@ -473,7 +473,7 @@ function drawFlash(){
   if(end)store("civitas-vu",DATA.updated||"");
   f.innerHTML='<div class="steps" aria-hidden="true">'+c.map(function(_,i){return '<i'+(i<=fl.i?' class="on"':'')+'></i>';}).join("")+'</div>'+
    '<div class="fhead"><span>'+(end?"Terminé":"Carte "+(fl.i+1)+" sur "+c.length)+'</span><button data-act="fclose" aria-label="Fermer">'+ic("no")+'</button></div>'+
-   '<div class="fbody"><div class="fcard" tabindex="-1">'+(end?'<span class="tile"><span class="ico" style="width:72px;height:72px;background:var(--prim);color:var(--on-prim)">'+ic("yes",38)+'</span></span><h2>Vous êtes à jour</h2><p class="muted">Vous savez l\'essentiel de ce qui se passe à l\'Assemblée et en Europe. Les données changent chaque jour.</p>':c[fl.i]())+'</div></div>'+
+   '<div class="fbody"><div class="fcard" tabindex="-1">'+(end?'<span class="tile"><span class="ico" style="width:72px;height:72px;background:var(--prim);color:var(--on-prim)">'+ic("yes",38)+'</span></span><h2>Vous êtes à jour</h2><p class="muted">Vous savez l\'essentiel de ce qui se passe à l\'Assemblée et en Europe. Les données changent chaque jour.</p>'+(DATA.an.length?'<button class="btn" data-act="story">'+ic("film")+'Partager en story</button>':''):c[fl.i]())+'</div></div>'+
    '<div class="ffoot">'+(fl.i?'<button class="btn back" data-act="fprev" aria-label="Carte précédente">'+ic("back")+'</button>':'')+'<button class="btn go"'+(fl.i?'':' style="grid-column:1/-1"')+' data-act="'+(end?"fclose":"fnext")+'">'+(end?"Retour à l'accueil":"Suivant")+'</button></div>';
   f.querySelector(".fcard").focus({preventScroll:true});
 }
@@ -528,6 +528,14 @@ function viewNews(){
   return head("Actus","Que de la politique, du plus récent au plus ancien")+(DATA.news.map(newsCard).join("")||empty("Pas d'actualité disponible pour le moment."))+(s.length?'<p class="note">Source : '+esc(s.join(", "))+'. Hémiclair affiche les titres et renvoie vers les articles.</p>':'');
 }
 var upTab="odj";
+function viewStories(){
+  var b=function(act,data,i,t,sub){return '<button class="card link" data-act="'+act+'" '+data+'>'+ic(i)+'<span>'+t+(act==="clip"?"":"<br>")+'<span class="small muted">'+sub+'</span></span>'+ic("next",20)+'</button>';},g=DATA.an.filter(isMajor).slice(0,5),eu=DATA.eu.slice(0,3);
+  var vb=function(v){var p=parts(v);return b("clip",'data-id="'+esc(v.id)+'"',"film",'<span class="clip">'+(isCensure(v)?"Motion de censure":esc(p.t))+'</span>',(isCensure(v)?esc(p.k)+"<br>":"")+resWord(v)+" · "+fdate(v.date));};
+  return head("Stories du jour","Touchez, puis partagez sur Instagram, TikTok ou WhatsApp",["plus","Plus"])+
+   (DATA.an.length?b("story",'data-v="essentiel"',"play","L'essentiel","Le résumé du jour"):"")+(DATA.news.length?b("story",'data-v="actus"',"news","Les derniers titres","Quatre titres de l'actualité politique"):"")+
+   (g.length?sec("Les grands votes")+g.map(vb).join(""):"")+(eu.length?sec("En Europe")+eu.map(vb).join(""):"")+
+   '<p class="note">La vidéo se fabrique sur votre appareil, sans son. Gardez l\'écran allumé pendant la préparation. Dans Instagram, ajoutez l\'autocollant « Lien » pour renvoyer vers Hémiclair.</p>';
+}
 function viewUpcoming(){
   var odj=upTab==="odj",h=head("À venir","",["plus","Plus"])+'<div class="seg"><button data-act="uptab" data-v="odj" aria-pressed="'+odj+'">Séances</button><button data-act="uptab" data-v="pet" aria-pressed="'+!odj+'">Pétitions</button></div>';
   if(odj){
@@ -585,7 +593,7 @@ function viewHelp(){
    ["Savoir qui siège où","Dans « Nos députés », touchez un point de la salle : vous voyez qui occupe ce siège et son groupe. Vous pouvez aussi chercher un nom ou un département.",go2("deputes","Voir la salle")],
    ["Savoir ce qui va être débattu","« À venir » donne les prochaines séances de l'Assemblée. L'étiquette « Vote prévu » signale les points où un vote est annoncé.",go2("avenir","Voir les séances")],
    ["Comprendre un mot","49.3, navette, motion de censure : « Comprendre » les explique en quelques lignes, avec un schéma et la source officielle.",go2("comprendre","Ouvrir les mots")],
-   ["Partager un vote en vidéo","Ouvrez un vote, puis touchez « Partager en vidéo ». L'appli fabrique une courte vidéo sur votre appareil. Elle n'a pas de son : ajoutez votre voix ou une musique en la publiant.",""],
+   ["Partager en story ou en vidéo","« Stories du jour » prépare une vidéo de l'essentiel, des titres ou d'un vote. Touchez ensuite « Partager », puis Instagram ou une autre appli. Elle n'a pas de son : ajoutez une musique en la publiant.",go2("stories","Voir les stories")],
    ["Changer les couleurs","Dans « Plus », choisissez une palette, et le mode jour ou nuit.",go2("plus","Choisir mes couleurs")]
   ];
   return head("Comment ça marche","Touchez ce que vous voulez faire",["plus","Plus"])+
@@ -657,7 +665,7 @@ function viewJustice(){
 }
 function viewMore(){
   var dark=theme()==="dark";
-  return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
+  return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("film","Stories du jour","L'essentiel, les titres et les votes, à partager","#stories")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
    sec("Couleurs")+'<div class="pals">'+PALS.map(function(p){return '<button class="card" data-act="pal" data-v="'+p[0]+'" aria-pressed="'+(pal()===p[0])+'"><span class="pv" style="background:'+p[2]+'"><i style="background:'+p[3]+'"></i><i style="background:'+p[4]+'"></i></span>'+p[1]+'</button>';}).join("")+'</div>'+
    sec("Réglages")+(pal()==="neon"?'<p class="note">Le thème Néon est toujours en mode nuit.</p>':'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button>')+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
    '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
@@ -665,12 +673,12 @@ function viewMore(){
 
 // ---------- navigation ----------
 var TABS=[["aujourdhui","Accueil","home"],["votes","Votes","ballot"],null,["actus","Actus","news"],["plus","Plus","more"]];
-var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,deputes:viewDeputes,justice:viewJustice,comprendre:viewLearn,aide:viewHelp,plus:viewMore,aujourdhui:viewHome};
+var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,deputes:viewDeputes,justice:viewJustice,comprendre:viewLearn,aide:viewHelp,stories:viewStories,plus:viewMore,aujourdhui:viewHome};
 function hash(){return (location.hash||"").slice(1)||"aujourdhui";}
 function route(){
   closeClip();
   if(!loaded)return;
-  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/^aide$|avenir|justice|comprendre|depute|^elu-/.test(h)?"plus":h;
+  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/^aide$|^stories$|avenir|justice|comprendre|depute|^elu-/.test(h)?"plus":h;
   if(h==="europe"){st.inst="EU";st.cat="Tous";st.q="";history.replaceState(null,"","#votes");h=cur="votes";}
   if(h!=="votes"&&!VIEWS[h]&&h.indexOf("vote-")&&h.indexOf("elu-"))h=cur="aujourdhui";
   app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):h.indexOf("elu-")===0?viewElu(h.slice(4)):VIEWS[h]();
@@ -738,20 +746,65 @@ function drawClip(x,v,I,t){
     x.font="800 "+S.s+"px Nunito,system-ui,sans-serif";x.fillStyle="#CFCDF2";S.l.forEach(function(l){x.fillText(l,mid,y+S.s*.8);y+=S.s*1.3;});I.end=y;x.restore();}
   txt("Hémiclair",1590,52,"#FFFFFF",900);if(CFG.site)txt(CFG.site.replace(/^https?:\/\/|\/$/g,""),1634,30,"#CFCDF2");txt(I.src,1676,26,"#CFCDF2",700);
 }
+// ---------- L'essentiel en story ----------
+// Mêmes informations que les cartes, sans « votre député » (c'est personnel) ni les titres de presse (ils ne sont pas à nous).
+function topNews(){var seen={},a=[],b=[];DATA.news.forEach(function(n){(seen[n.src]?b:a).push(n);seen[n.src]=1;});return a.concat(b).slice(0,4);}
+function storyScenes(kind){
+  var S=[],day=lastDay(),k=keyVote(),eu=DATA.eu[0],nx=nextSessions()[0],W=CLIP.W,mid=W/2,P="#82AEFF",C="#F3A25F",A="#CFCDF2",R="rgba(255,255,255,.17)",Y="#FFC93C";
+  function txt(x,s,y,size,color,weight,xx){x.font=(weight||800)+" "+size+"px Nunito,system-ui,sans-serif";x.fillStyle=color;x.fillText(s,xx===undefined?mid:xx,y);}
+  function para(x,s,y,w,max,sizes,color,weight,lh){var f=fit(x,s,w,max,sizes,weight);x.fillStyle=color;f.l.forEach(function(l){x.font=weight+" "+f.s+"px Nunito,system-ui,sans-serif";x.fillText(l,mid,y+f.s*.8);y+=f.s*(lh||1.18);});return y;}
+  function up(t,a,d){return ease((t-a)/(d||.5));}
+  function pill(x,s,y,k){if(k<=0)return;x.save();x.globalAlpha*=k;x.translate(mid,y);x.scale(1.2-.2*k,1.2-.2*k);var f=fit(x,s,820,1,[60,52,44],900),w=x.measureText(f.l[0]).width+96;x.fillStyle="#FFFFFF";x.beginPath();if(x.roundRect)x.roundRect(-w/2,-56,w,112,56);else x.rect(-w/2,-56,w,112);x.fill();x.fillStyle="#1D1C3B";x.fillText(f.l[0],0,f.s*.34);x.restore();}
+  function salleVote(x,v,t,cy){
+    var pts=seatPts(seats(v)),g=Math.max(0,Math.min(1,(t-.5)/1.7));g=g*g*(3-2*g);var np=Math.round(v.p*g),nc=Math.round(v.c*g),na=Math.round(v.a*g),cen=isCensure(v)&&v.maj;
+    pts.forEach(function(p,q){x.fillStyle=q<v.p?(q<np?P:R):q<v.p+v.c?(q-v.p<nc?C:R):q<v.p+v.c+v.a?(q-v.p-v.c<na?A:R):R;x.beginPath();x.arc(mid+410*p[1]*Math.cos(p[0]),cy-410*p[1]*Math.sin(p[0]),pts.length>600?8.4:9.3,0,7);x.fill();});
+    (cen?[[nf(np),"voix pour",P,.3],[nf(v.maj),"voix nécessaires","#FFFFFF",.7]]:[[nf(np),"pour",P,.2],[nf(nc),"contre",C,.5],[nf(na),"abstention"+(v.a>1?"s":""),A,.8]]).forEach(function(n){txt(x,n[0],cy+112,88,n[2],900,W*n[3]);txt(x,n[1],cy+158,36,"#FFFFFF",800,W*n[3]);});
+  }
+  function vote(top,v,law){return {d:6,f:function(x,t){txt(x,top,430,40,A);x.save();x.globalAlpha*=up(t,.1);var y=para(x,law,480,900,5,[60,54,48,42,36],"#FFFFFF",900);x.restore();salleVote(x,v,t,Math.max(1130,y+480));pill(x,resWord(v),Math.max(1130,y+480)+280,up(t,2.5));}};}
+  S.push({d:2.6,f:function(x,t){var a=up(t,0,.6);x.save();x.globalAlpha*=a;x.translate(0,40*(1-a));x.fillStyle=Y;x.beginPath();x.arc(mid,640,96,0,7);x.fill();x.fillStyle="#1D1C3B";x.beginPath();x.moveTo(mid-26,594);x.lineTo(mid+50,640);x.lineTo(mid-26,686);x.fill();x.restore();
+    x.save();x.globalAlpha*=up(t,.25);para(x,kind==="actus"?"Les derniers titres politiques":"L'essentiel de la politique",830,900,2,[104,92],"#FFFFFF",900,1.08);txt(x,up1(fdate(new Date().toISOString(),true)),1160,48,Y,800);x.restore();}});
+  if(kind==="actus")topNews().forEach(function(n){S.push({d:4.4,f:function(x,t){var a=up(t,.1),f=fit(x,n.t,820,8,[72,64,56,48,42],900),h=f.l.length*f.s*1.2+250,y=Math.max(420,880-h/2);x.save();x.globalAlpha*=a;x.translate(0,50*(1-a));x.fillStyle="#FFFFFF";x.beginPath();if(x.roundRect)x.roundRect(80,y,920,h,56);else x.rect(80,y,920,h);x.fill();x.fillStyle="#1D1C3B";f.l.forEach(function(l,j){x.font="900 "+f.s+"px Nunito,system-ui,sans-serif";x.fillText(l,mid,y+80+f.s*(.8+j*1.2));});txt(x,n.src+" · "+ago(n.iso),y+h-64,38,"#413AA8",900);x.restore();txt(x,"L'article complet est sur le site du média",y+h+80,34,A,700);}});});
+  else{
+  if(day.length){var cen=day.filter(isCensure),ok=day.filter(function(v){return v.res;}).length;
+    S.push({d:4.2,f:function(x,t){txt(x,"Assemblée nationale",430,40,A);para(x,"Dernière séance : "+fdate(day[0].date,true),480,900,2,[70,60],"#FFFFFF",900);
+      [[day.length,day.length>1?"votes":"vote","#FFFFFF"],[ok,ok>1?"adoptés":"adopté","#FFFFFF"],[day.length-ok,day.length-ok>1?"rejetés":"rejeté","#FFFFFF"]].forEach(function(n,i){var a=up(t,.4+i*.35);x.save();x.globalAlpha*=a;x.translate(0,50*(1-a));x.fillStyle="rgba(255,255,255,.1)";x.beginPath();if(x.roundRect)x.roundRect(130,720+i*210,820,180,44);else x.rect(130,720+i*210,820,180);x.fill();x.textAlign="right";txt(x,nf(n[0]),850+i*210,116,i?"#FFFFFF":Y,900,470);x.textAlign="left";txt(x,n[1],840+i*210,60,"#FFFFFF",800,520);x.textAlign="center";x.restore();});
+      if(cen.length){x.save();x.globalAlpha*=up(t,1.6);txt(x,"Dont "+pl(cen.length,"motion de censure","motions de censure"),1420,42,A);x.restore();}}});}
+  if(k){var I=clipInfo(k),pk=parts(k);S.push(vote(/^Vote sur l.ensemble/.test(pk.k)?"Le dernier grand vote":pk.k.length<44?pk.k:"Le dernier grand vote",k,isCensure(k)?pk.t:I.main));}
+  if(eu)S.push(vote("Au Parlement européen"+(eu.lang==="en"?" (titre officiel en anglais)":""),eu,parts(eu).t));
+  if(nx)S.push({d:4.6,f:function(x,t){txt(x,"Bientôt à l'Assemblée",430,40,A);var y=para(x,up1(fdate(nx.iso,true)),480,900,1,[80,70],Y,900)+50;nx.items.slice(0,3).forEach(function(it,i){var a=up(t,.3+i*.35),f=fit(x,it.t,760,4,[42,38],800),h=f.l.length*f.s*1.25+64;if(y+h>1500)return;x.save();x.globalAlpha*=a;x.translate(0,40*(1-a));x.fillStyle="rgba(255,255,255,.1)";x.beginPath();if(x.roundRect)x.roundRect(100,y,880,h,40);else x.rect(100,y,880,h);x.fill();x.fillStyle="#FFFFFF";x.textAlign="left";f.l.forEach(function(l,j){x.font="800 "+f.s+"px Nunito,system-ui,sans-serif";x.fillText(l,150,y+34+f.s*(.8+j*1.25));});x.textAlign="center";x.restore();y+=h+26;});}});
+  }
+  S.push({d:2.6,f:function(x,t){var a=up(t,0,.5);x.save();x.globalAlpha*=a;x.translate(0,30*(1-a));para(x,kind==="actus"?"À suivre":"Vous êtes à jour",760,900,1,[110,96],"#FFFFFF",900);txt(x,"Hémiclair",1010,76,Y,900);if(CFG.site)txt(x,CFG.site.replace(/^https?:\/\/|\/$/g,""),1080,46,A);x.restore();txt(x,kind==="actus"?"Titres : "+topNews().map(function(n){return n.src;}).filter(function(n,i,a){return a.indexOf(n)===i;}).join(", "):"Sources : Assemblée nationale, HowTheyVote.eu",1300,30,A,700);}});
+  return S;
+}
+function drawStory(x,S,t){
+  var T=0,i=0;while(i<S.length-1&&t>=T+S[i].d){T+=S[i].d;i++;}
+  var u=t-T,n=S.length,w=(CLIP.W-120-(n-1)*12)/n;
+  x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.textAlign="center";x.textBaseline="alphabetic";x.fillStyle="#29266B";x.fillRect(0,0,CLIP.W,CLIP.H);
+  for(var j=0;j<n;j++){var X=60+j*(w+12),p=j<i?1:j>i?0:Math.min(1,u/S[i].d);x.fillStyle="rgba(255,255,255,.25)";x.fillRect(X,270,w,8);x.fillStyle="#FFC93C";x.fillRect(X,270,w*p,8);}
+  x.save();x.globalAlpha=i===n-1?1:Math.min(1,(S[i].d-u)/.25);S[i].f(x,u);x.restore();
+  if(i&&i<n-1){x.font="900 44px Nunito,system-ui,sans-serif";x.fillStyle="#FFFFFF";x.fillText("Hémiclair",CLIP.W/2,1620);}
+}
+function openStory(kind){
+  kind=kind==="actus"?kind:"essentiel";var S=storyScenes(kind),d=S.reduce(function(a,s){return a+s.d;},0),k=keyVote();
+  startClip({dur:d,name:kind+"-"+new Date().toISOString().slice(0,10),title:kind==="actus"?"Les titres en story":"L'essentiel en story",label:kind==="actus"?"Titres politiques du jour, animés":"Résumé animé de l'essentiel du jour",wait:"environ "+Math.round(d)+" secondes",still:S[0].d+(S.length>3?S[1].d:0)+5,text:kind==="actus"?"Les derniers titres politiques":"L'essentiel de la politique en 1 minute",draw:function(x,t){drawStory(x,S,t);}});
+}
 function clipMime(){if(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream)return "";return ["video/mp4;codecs=avc1.640028","video/mp4;codecs=avc1.4D0028","video/mp4","video/webm;codecs=vp9","video/webm"].filter(function(m){return MediaRecorder.isTypeSupported(m);})[0]||"";}
 function openClip(id){
-  var v=find(id);if(!v)return;closeClip();
-  var box=$("clip"),me=clip={v:v,I:clipInfo(v),from:document.activeElement};
+  var v=find(id);if(!v)return;var I=clipInfo(v);
+  startClip({v:v,I:I,dur:CLIP.DUR,name:v.id,title:"Partager ce vote",label:I.res+". "+I.main+". "+I.sub,wait:"une dizaine de secondes",still:CLIP.DUR,draw:function(x,t){drawClip(x,v,I,t);}});
+}
+function startClip(me){
+  closeClip();clip=me;me.from=document.activeElement;var box=$("clip");box.setAttribute("aria-label",me.title);
   box.hidden=false;app.inert=$("nav").inert=true;
-  box.innerHTML='<div class="panel"><div class="row"><h2>Partager ce vote</h2><button class="textbtn" data-act="clipclose">Fermer</button></div><div class="cv"><canvas width="'+CLIP.W+'" height="'+CLIP.H+'" role="img" aria-label="'+esc(me.I.res+". "+me.I.main+". "+me.I.sub)+'"></canvas></div><p class="small muted" id="clipMsg" role="status">La vidéo se prépare, une dizaine de secondes…</p><div class="acts" id="clipActs"></div></div>';
+  box.innerHTML='<div class="panel"><div class="row"><h2>'+me.title+'</h2><button class="textbtn" data-act="clipclose">Fermer</button></div><div class="cv"><canvas width="'+CLIP.W+'" height="'+CLIP.H+'" role="img" aria-label="'+esc(me.label)+'"></canvas></div><p class="small muted" id="clipMsg" role="status">La vidéo se prépare, '+me.wait+'…</p><div class="acts" id="clipActs"></div></div>';
   box.querySelector("button").focus();
   var fonts=document.fonts?Promise.all([700,800,900].map(function(w){return document.fonts.load(w+" 40px Nunito");})).catch(function(){}):Promise.resolve();
   Promise.race([fonts,new Promise(function(k){setTimeout(k,2500);})]).then(function(){if(clip===me)recordClip(me);});
 }
 function recordClip(me){
   var cv=$("clip").querySelector("canvas"),x=cv.getContext("2d"),mime=clipMime(),bits=[],t0=null,rec=null;
-  drawClip(x,me.v,me.I,0);
-  function image(){drawClip(x,me.v,me.I,CLIP.DUR);cv.toBlob(function(b){if(clip===me)clipReady(me,b,"png");},"image/png");}
+  me.draw(x,0);
+  function image(){me.draw(x,me.still);cv.toBlob(function(b){if(clip===me)clipReady(me,b,"png");},"image/png");}
   if(!mime)return image();
   try{rec=new MediaRecorder(cv.captureStream(30),{mimeType:mime,videoBitsPerSecond:6e6});}catch(e){return image();}
   me.stop=function(){me.off=true;cancelAnimationFrame(me.raf);if(rec.state!=="inactive")rec.stop();rec.stream.getTracks().forEach(function(k){k.stop();});};
@@ -761,13 +814,13 @@ function recordClip(me){
   rec.start();
   me.raf=requestAnimationFrame(function tick(now){
     if(me.off)return;if(t0===null)t0=now;var t=(now-t0)/1000;
-    drawClip(x,me.v,me.I,t);
-    if(t<CLIP.DUR)me.raf=requestAnimationFrame(tick);else rec.stop();
+    me.draw(x,t);
+    if(t<me.dur)me.raf=requestAnimationFrame(tick);else rec.stop();
   });
 }
 function clipReady(me,blob,ext){
   me.done=true;me.url=URL.createObjectURL(blob);
-  me.file=new File([blob],"hemiclair-"+me.v.id+"."+ext,{type:blob.type});
+  me.file=new File([blob],"hemiclair-"+me.name+"."+ext,{type:blob.type});
   var can=false;try{can=!!(navigator.canShare&&navigator.canShare({files:[me.file]}));}catch(e){}
   $("clipMsg").textContent=ext==="png"?"Ce navigateur ne sait pas créer de vidéo. Voici une image à partager.":"Votre vidéo est prête. Elle n'a pas de son : ajoutez votre voix ou une musique en la publiant.";
   $("clipActs").innerHTML=(can?'<button class="btn go" data-act="clipshare">Partager</button>':'')+'<a class="btn'+(can?'':' go')+'" href="'+me.url+'" download="'+esc(me.file.name)+'">Enregistrer</a>';
@@ -778,7 +831,7 @@ function clipReady(me,blob,ext){
 }
 function shareClip(){
   var me=clip,I=me.I;
-  navigator.share({files:[me.file],text:I.res+(isCensure(me.v)?". ":" : ")+I.main+(I.sub?" ("+I.sub.charAt(0).toLowerCase()+I.sub.slice(1)+")":"")+(CFG.site?"\n"+CFG.site:"")}).catch(function(e){if(e.name!=="AbortError"&&clip===me)$("clipMsg").textContent="Le partage n'a pas marché. Enregistrez la vidéo, puis publiez-la.";});
+  navigator.share({files:[me.file],text:me.text?me.text+(CFG.site?"\n"+CFG.site:""):I.res+(isCensure(me.v)?". ":" : ")+I.main+(I.sub?" ("+I.sub.charAt(0).toLowerCase()+I.sub.slice(1)+")":"")+(CFG.site?"\n"+CFG.site:"")}).catch(function(e){if(e.name!=="AbortError"&&clip===me)$("clipMsg").textContent="Le partage n'a pas marché. Enregistrez la vidéo, puis publiez-la.";});
 }
 function closeClip(){
   var me=clip;if(!me)return;clip=null;if(me.stop&&!me.done)me.stop();if(me.url)URL.revokeObjectURL(me.url);
@@ -792,7 +845,7 @@ document.addEventListener("visibilitychange",function(){
 });
 
 var ACT={
- clip:function(b){openClip(b.dataset.id);},clipclose:function(){closeClip();},clipshare:function(){shareClip();},
+ clip:function(b){openClip(b.dataset.id);},story:function(b){closeFlash();openStory(b.dataset.v);},clipclose:function(){closeClip();},clipshare:function(){shareClip();},
  theme:function(){var t=theme()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",t);store("civitas-theme",t);paint();route();},
  pal:function(b){var y=window.scrollY;store("civitas-palette",b.dataset.v);document.documentElement.setAttribute("data-pal",b.dataset.v);paint();route();window.scrollTo(0,y);},
  flash:function(){openFlash();},tour:openTour,fclose:function(){closeFlash();},fnext:function(){go(1);},fprev:function(){go(-1);},
