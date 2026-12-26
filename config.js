@@ -3,7 +3,7 @@
 // email  : une adresse de contact affichée dans le formulaire de bug (facultatif).
 // site   : l'adresse de l'appli, écrite sur les vidéos partagées.
 window.CIVITAS = {
-  site: "https://wahaboukouchih-netizen.github.io/civitas/",
+  site: "https://hemiclair.fr/",
   github: "wahaboukouchih-netizen/civitas",
-  email: ""
+  email: "contact@hemiclair.fr"
 };
