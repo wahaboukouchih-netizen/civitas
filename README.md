@@ -62,3 +62,7 @@ Les décisions sont saisies à la main dans `data/justice.json`, après vérific
 ## Mon député
 
 Le robot crée `data/deputes.json` : la liste des députés en exercice (département, circonscription, groupe) et leur position sur chacun des derniers scrutins gardés. Dans l'appli, chacun choisit son département puis son député ; le choix reste sur l'appareil. Le vote du député s'affiche aussi sur la page de chaque scrutin.
+
+## Partager un vote en vidéo
+
+Sur la page d'un vote, « Partager en vidéo » fabrique une vidéo verticale d'environ 9 secondes, sans son. Tout se fait sur l'appareil, rien n'est envoyé. Si le navigateur ne sait pas créer de vidéo, l'appli propose une image. L'adresse écrite sur la vidéo se règle avec `site` dans `config.js`.

@@ -4,455 +4,722 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Civitas</title>
-<meta name="description" content="Les votes de l'Assemblée nationale et du Parlement européen, et l'actualité politique, expliqués simplement.">
-<meta name="theme-color" content="#1F4FD1">
+<meta name="claude:search" content="Appli citoyenne pour suivre la vie politique française : l'essentiel du moment en quelques cartes, les votes de l'Assemblée nationale et du Parlement européen, le vote de son député, l'actualité et l'agenda. Interface ronde et colorée, bleu nuit et jaune.">
+<meta name="description" content="Ce qui se passe dans votre pays, en un clic : les votes de l'Assemblée nationale et du Parlement européen, et l'actualité politique, expliqués simplement.">
+<meta name="theme-color" content="#F3F3FC">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap">
 <script src="config.js"></script>
 <style>
-/* Colonne unique centrée, barre d'onglets fixe en bas ; bleu = pour, orange = contre */
+/* Principes repris du QG : cartes rondes sans bordure, ombres douces, zones tactiles de 48 px,
+   gros bouton central, une seule chose importante à la fois. Forme ludique, fond sérieux.
+   Bleu = pour, orange = contre. Le jaune est réservé aux actions : il ne désigne jamais un camp. */
 :root{
-  --bg:#F4F5F7;--surface:#FFFFFF;--ink:#151821;--muted:#5A606B;--line:#E2E5EA;
-  --accent:#1F4FD1;--chip:#E8EEFC;--chip2:#E6E8EC;--pour:#1F4FD1;--contre:#B4540F;--abst:#A1A6AF;
-  --display:"Space Grotesk",system-ui,sans-serif;--body:Inter,system-ui,-apple-system,sans-serif;
-  color-scheme:light;
+  --bg:#F3F3FC;--surface:#FFFFFF;--soft:#E9E9F8;--ink:#1D1C3B;--muted:#5D5C78;--line:#DEDEEF;
+  --prim:#FFC93C;--on-prim:#1D1C3B;--link:#413AA8;--hero:#29266B;--on-hero:#FFFFFF;--hero-muted:#CFCDF2;
+  --pour:#1F5FD6;--contre:#B4540F;--abst:#8C8BA3;--rest:#CDCDE0;
+  --shadow:0 8px 24px rgba(40,36,107,.09);--r:24px;color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0E1117;--surface:#171B23;--ink:#ECEFF4;--muted:#A3AAB6;--line:#262C37;
-  --accent:#8AABFF;--chip:#1D2740;--chip2:#1A1F29;--pour:#8AABFF;--contre:#F0A15E;--abst:#6B7280;color-scheme:dark}}
+  --bg:#13132A;--surface:#1F1F3D;--soft:#2B2B50;--ink:#F2F1FC;--muted:#B4B3D0;--line:#35355C;
+  --link:#B9B4FF;--hero:#37338A;--hero-muted:#D6D4F6;
+  --pour:#82AEFF;--contre:#F3A25F;--abst:#9A99B5;--rest:#45456C;--shadow:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0E1117;--surface:#171B23;--ink:#ECEFF4;--muted:#A3AAB6;--line:#262C37;
-  --accent:#8AABFF;--chip:#1D2740;--chip2:#1A1F29;--pour:#8AABFF;--contre:#F0A15E;--abst:#6B7280;color-scheme:dark}
-*{box-sizing:border-box}
-html{padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
-  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
-a{color:var(--accent)}
-button,input,textarea{font:inherit;color:inherit}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.wrap{max-width:720px;margin:0 auto;padding-block:20px calc(120px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:16px}
-header.top{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:flex;flex-direction:column}
-.brand b{font-family:var(--display);font-size:28px;letter-spacing:-.5px;line-height:1.1}
-.brand span{font-size:13px;color:var(--muted)}
-h1{font-family:var(--display);font-size:26px;letter-spacing:-.4px;margin:0;line-height:1.2;text-wrap:balance}
-h2{font-family:var(--display);font-size:18px;font-weight:600;margin:0;text-wrap:balance}
-.iconbtn{width:44px;height:44px;border-radius:22px;border:1px solid var(--line);background:var(--surface);display:flex;align-items:center;justify-content:center;cursor:pointer;flex:none}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;min-width:0}
-.eyebrow{font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--accent)}
+  --bg:#13132A;--surface:#1F1F3D;--soft:#2B2B50;--ink:#F2F1FC;--muted:#B4B3D0;--line:#35355C;
+  --link:#B9B4FF;--hero:#37338A;--hero-muted:#D6D4F6;
+  --pour:#82AEFF;--contre:#F3A25F;--abst:#9A99B5;--rest:#45456C;--shadow:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.5 Nunito,Quicksand,system-ui,sans-serif;
+  padding-inline:max(18px,env(safe-area-inset-left,0px)) max(18px,env(safe-area-inset-right,0px));overflow-x:clip}
+a{color:var(--link);font-weight:800}
+p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--link);outline-offset:2px}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.wrap{max-width:760px;margin:0 auto;padding-block:22px calc(130px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:14px}
+h1{font-size:30px;font-weight:900;line-height:1.12;margin:0;text-wrap:balance}
+h2{font-size:21px;font-weight:900;line-height:1.25;margin:0;text-wrap:balance}
+h3{font-size:17px;font-weight:900;line-height:1.3;margin:0}
 .muted{color:var(--muted)}
-.small{font-size:13px}
-.tag{font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--chip);color:var(--accent);white-space:nowrap}
-.row{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-.res-ok{font-size:12px;font-weight:600;color:var(--pour)}
-.res-ko{font-size:12px;font-weight:600;color:var(--contre)}
-.bar{display:flex;height:10px;border-radius:5px;overflow:hidden;gap:2px;background:var(--line)}
-.bar.thin{height:6px}
+.small{font-size:14px;font-weight:700}
+.note{font-size:14px;line-height:1.5;color:var(--muted)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px 12px;flex-wrap:wrap}
+.sec{margin-top:10px}
+.top{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.round{width:48px;height:48px;flex:none;border:0;border-radius:999px;background:var(--surface);box-shadow:var(--shadow);display:inline-flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:none}
+.card{background:var(--surface);border-radius:var(--r);padding:18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px;color:var(--ink);text-decoration:none;font-weight:600;border:0;text-align:left;width:100%}
+button.card,a.card{transition:transform .15s}
+button.card:active,a.card:active,.btn:active,.round:active{transform:scale(.98)}
+.tag{font-size:13px;font-weight:800;padding:4px 12px;border-radius:999px;background:var(--soft);color:var(--ink);white-space:nowrap}
+.res{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:900}
+.btn{min-height:48px;padding:0 22px;border:0;border-radius:999px;background:var(--soft);color:var(--ink);font-weight:900;display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.btn.go{background:var(--prim);color:var(--on-prim)}
+.textbtn{border:0;background:none;min-height:48px;padding:0 4px;color:var(--link);font-weight:800;display:inline-flex;align-items:center;gap:6px;text-decoration:none}
+
+/* Accueil */
+.hero{background:var(--hero);color:var(--on-hero);border:0;border-radius:28px;padding:22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;text-align:left;width:100%;overflow:hidden;box-shadow:var(--shadow)}
+.hero .hm{grid-column:1/-1;margin:0 auto -4px;width:min(100%,360px)}
+.hero b{font-size:25px;font-weight:900;line-height:1.15;display:block}
+.hero span.s{color:var(--hero-muted);font-size:15px;font-weight:700}
+.hero .play{width:60px;height:60px;border-radius:999px;background:var(--prim);color:var(--on-prim);display:flex;align-items:center;justify-content:center}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tile{padding:16px;gap:6px}
+.tile .ico{width:44px;height:44px;border-radius:999px;background:var(--soft);display:flex;align-items:center;justify-content:center;color:var(--link)}
+.tile b{font-size:17px;font-weight:900;line-height:1.2}
+.clip{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+
+/* Votes */
+.title{font-size:17px;font-weight:800;line-height:1.35}
+.bar{display:flex;height:12px;border-radius:999px;overflow:hidden;gap:2px;background:var(--rest);position:relative}
 .bar i{display:block;height:100%}
 .bar .p{background:var(--pour)}.bar .c{background:var(--contre)}.bar .a{background:var(--abst)}
-.nums{display:flex;gap:14px;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;flex-wrap:wrap}
-.nums b{color:var(--ink)}
-.votecard{cursor:pointer;text-align:left;width:100%;background:none;border:none;padding:0;display:flex;flex-direction:column;gap:10px}
-.title{font-size:16px;font-weight:600;line-height:1.35}
-.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:4px;border-radius:12px;background:var(--chip2)}
-.seg button{height:40px;border:none;border-radius:9px;font-weight:600;font-size:14px;background:transparent;color:var(--muted);cursor:pointer}
-.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink)}
+.goal{position:absolute;top:0;bottom:0;width:3px;background:var(--ink)}
+.nums{display:flex;gap:4px 16px;font-size:14px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;flex-wrap:wrap}
+.nums b{color:var(--ink);font-weight:900}
+.hemi{display:block;width:100%;height:auto}
+.f-p{fill:var(--pour)}.f-c{fill:var(--contre)}.f-a{fill:var(--abst)}.f-r{fill:var(--rest)}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;text-align:center}
+.big3 strong{display:block;font-size:32px;font-weight:900;line-height:1.1;font-variant-numeric:tabular-nums}
+.big3 span{font-size:14px;font-weight:800}
+.big3 .p{color:var(--pour)}.big3 .c{color:var(--contre)}.big3 .a{color:var(--muted)}
+.grp{display:flex;flex-direction:column;gap:5px}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:5px;border-radius:999px;background:var(--soft)}
+.seg button{min-height:48px;border:0;border-radius:999px;font-weight:800;font-size:15px;line-height:1.15;background:none;color:var(--muted)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
 .search{position:relative;display:block}
-.search svg{position:absolute;left:14px;top:13px;color:var(--muted)}
-.search input{width:100%;height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);padding:0 14px 0 40px;font-size:15px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px}
-.chips button{flex:none;height:34px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:600;cursor:pointer}
-.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.toggle{width:44px;height:44px;margin:-10px -10px -10px 0;border:none;border-radius:22px;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer}
-.toggle svg{transition:transform .2s}
-.toggle[aria-expanded="true"] svg{transform:rotate(180deg)}
-.brief{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
-.linkbtn{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 14px;border-radius:12px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--ink);font-weight:500}
-.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.big3 div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
-.big3 strong{display:block;font-family:var(--display);font-size:26px;font-variant-numeric:tabular-nums}
-.grp{display:flex;flex-direction:column;gap:6px}
+.search svg{position:absolute;left:18px;top:15px;color:var(--muted)}
+.search input,select{width:100%;height:52px;border-radius:999px;border:0;background:var(--surface);box-shadow:var(--shadow);padding:0 18px;font-size:16px}
+.search input{padding-left:48px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 18px 10px;margin-inline:-18px;scrollbar-width:none}
+.chips button{flex:none;min-height:48px;padding:0 18px;border-radius:999px;border:0;background:var(--surface);font-size:15px;font-weight:800}
+.chips button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
 .choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.choices button{height:48px;border-radius:12px;border:1.5px solid var(--line);background:transparent;font-weight:600;cursor:pointer}
-.choices button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.note{font-size:12px;line-height:1.55;color:var(--muted)}
-.back{display:inline-flex;align-items:center;gap:6px;border:none;background:none;cursor:pointer;font-weight:600;padding:8px 0;color:var(--ink);align-self:flex-start}
-.empty{text-align:center;padding:60px 16px;display:flex;flex-direction:column;align-items:center;gap:14px}
-.empty .ic{width:88px;height:88px;border-radius:44px;background:var(--chip);color:var(--accent);display:flex;align-items:center;justify-content:center}
-.legend{display:flex;gap:14px;font-size:12px;color:var(--muted);flex-wrap:wrap}
-.legend span{display:flex;align-items:center;gap:6px}
-.legend i{width:10px;height:10px;border-radius:2px;display:block}
-nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--surface);border-top:1px solid var(--line);
-  padding:8px max(8px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(8px,env(safe-area-inset-left,0px))}
-nav.tabs .in{max-width:720px;margin:0 auto;display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
-nav.tabs a{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--muted);text-decoration:none;padding:4px 0}
-nav.tabs a[aria-current="page"]{color:var(--accent);font-weight:600}
-.fab{position:fixed;z-index:21;right:max(18px,calc(env(safe-area-inset-right,0px) + 18px));bottom:calc(96px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:24px;border:none;background:var(--ink);color:var(--bg);display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.18)}
-.sheet{position:fixed;inset:0;z-index:30;background:rgba(10,12,16,.45);display:flex;align-items:flex-end;justify-content:center}
-.sheet .panel{background:var(--surface);color:var(--ink);width:100%;max-width:560px;border-radius:20px 20px 0 0;padding:20px max(20px,env(safe-area-inset-right,0px)) calc(20px + env(safe-area-inset-bottom,0px)) max(20px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:12px}
-.sheet textarea{width:100%;min-height:120px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:12px}
-.primary{height:48px;border:none;border-radius:12px;background:var(--accent);color:var(--bg);font-weight:600;cursor:pointer;padding:0 20px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
-.banner{font-size:13px;border:1px solid var(--line);background:var(--surface);border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-[hidden]{display:none!important}
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.choices.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.choices button{min-height:56px;padding:0 6px;border-radius:18px;border:0;background:var(--soft);font-weight:900}
+.choices button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.link{flex-direction:row;align-items:center;gap:14px;min-height:60px;padding:10px 18px;font-weight:800}
+.link svg{flex:none;color:var(--link)}
+.link>span{flex:1}
+
+/* Mots expliqués */
+details.card{display:block}
+details summary{list-style:none;min-height:44px;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;font-weight:900;cursor:pointer}
+details summary::-webkit-details-marker{display:none}
+details summary svg{flex:none;transition:transform .2s;color:var(--link)}
+details[open] summary svg{transform:rotate(180deg)}
+details p{padding-top:8px}
+
+.def{display:flex;flex-direction:column;gap:14px;padding-top:6px}
+.def p{padding:0}
+.flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px}
+.flow li{position:relative;background:var(--soft);border:2px solid transparent;border-radius:18px;padding:10px 16px}
+.flow li b,.fork b{display:block;font-weight:900}.flow li span,.fork span{font-size:14px;font-weight:700}
+.flow li+li::before{content:"";position:absolute;left:28px;top:-20px;height:14px;border-left:3px solid var(--link)}
+.flow .opt{background:none;border:2px dashed var(--abst)}.flow .end{background:var(--hero);color:var(--on-hero)}
+.fork{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;text-align:center}
+.fork>div{background:var(--soft);border-radius:18px;padding:14px 10px}
+.dots{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;padding-top:10px}.dots i{width:16px;height:16px;border-radius:99px}
+.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.filters select{height:48px;margin-top:4px;font-weight:800;text-overflow:ellipsis}
+.frise{margin-inline:-6px}.frise svg{display:block;width:100%;height:auto}
+.frise svg{cursor:pointer}.ax{font:800 12px Nunito,system-ui,sans-serif;fill:var(--muted)}
+#jfiche:empty{display:none}
+
+/* Barre du bas */
+nav.tabs{position:fixed;inset:auto 0 0;z-index:20;background:var(--surface);box-shadow:0 -6px 24px rgba(20,18,60,.09);
+  padding:8px max(6px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(6px,env(safe-area-inset-left,0px))}
+nav.tabs .in{max-width:620px;margin:0 auto;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center}
+nav.tabs a{min-height:52px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;font-weight:800;color:var(--muted);text-decoration:none}
+nav.tabs a[aria-current="page"]{color:var(--link);font-weight:900}
+nav.tabs button{justify-self:center;width:68px;height:68px;margin-top:-32px;border:0;border-radius:999px;background:var(--prim);color:var(--on-prim);box-shadow:0 0 0 6px var(--bg),0 10px 24px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:center}
+
+/* L'essentiel : une carte à la fois, plein écran */
+#flash{position:fixed;inset:0;z-index:40;background:var(--hero);color:var(--on-hero);display:flex;flex-direction:column;align-items:center;
+  padding:calc(14px + env(safe-area-inset-top,0px)) 18px calc(18px + env(safe-area-inset-bottom,0px))}
+#flash>*{width:100%;max-width:560px}
+.steps{display:flex;gap:5px}
+.steps i{flex:1;height:5px;border-radius:9px;background:rgba(255,255,255,.28)}
+.steps i.on{background:var(--prim)}
+.fhead{display:flex;align-items:center;justify-content:space-between;padding-block:8px;font-weight:800}
+.fhead button{width:48px;height:48px;border:0;border-radius:999px;background:rgba(255,255,255,.14);color:inherit;display:flex;align-items:center;justify-content:center}
+.fbody{flex:1;overflow:hidden auto;display:flex;flex-direction:column}
+.fcard{margin:auto 0;background:var(--surface);color:var(--ink);border-radius:30px;padding:24px 22px;display:flex;flex-direction:column;gap:14px;animation:in .22s ease-out}
+.fcard h2{font-size:26px;line-height:1.18}
+.fcard:focus{outline:none}
+.kick{font-size:15px;font-weight:800;color:var(--link)}
+.ffoot{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding-top:14px}
+.ffoot .btn{min-height:56px;font-size:17px}
+.ffoot .back{background:rgba(255,255,255,.14);color:inherit}
+.hl{display:flex;flex-direction:column}
+.hl a{padding:12px 0;border-top:1px solid var(--line);color:var(--ink);text-decoration:none;line-height:1.35}
+.hl a:first-child{border:0}
+.hl a span{display:block;color:var(--muted);font-size:14px;font-weight:700}
+@keyframes in{from{opacity:0;transform:translateX(24px)}}
+
+.sheet{position:fixed;inset:0;z-index:50;background:rgba(10,10,30,.5);display:flex;align-items:flex-end;justify-content:center}
+.sheet form{background:var(--surface);width:100%;max-width:560px;border-radius:28px 28px 0 0;padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:12px}
+.sheet .panel{background:var(--surface);width:100%;max-width:560px;max-height:100%;overflow:auto;border-radius:28px 28px 0 0;padding:16px 20px calc(24px + env(safe-area-inset-bottom,0px));display:flex;flex-direction:column;gap:12px;text-align:center}
+.cv canvas,.cv video{display:block;height:min(56vh,620px);aspect-ratio:9/16;margin:auto;border-radius:20px;background:var(--hero)}
+.acts{display:flex;gap:10px;min-height:56px}.acts .btn{flex:1;min-height:56px}
+.sheet textarea{width:100%;min-height:120px;border-radius:18px;border:0;background:var(--soft);padding:14px}
+@media(min-width:640px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.hero .hm{width:420px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<div class="wrap" id="app"><p class="muted">Chargement…</p></div>
+<main class="wrap" id="app"><p class="muted">Chargement…</p></main>
+<nav class="tabs" id="nav" aria-label="Navigation principale"><div class="in" id="tabs"></div></nav>
+<div id="flash" role="dialog" aria-modal="true" aria-label="L'essentiel" hidden></div>
 
-<button class="fab" id="bugBtn" aria-label="Signaler un bug">
-<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="7" width="10" height="13" rx="5"></rect><path d="M9 7V5a3 3 0 0 1 6 0v2M3 12h4M17 12h4M4 7l3 2M20 7l-3 2M4 18l3-2M20 18l-3-2"></path></svg>
-</button>
-
-<nav class="tabs" aria-label="Navigation principale"><div class="in" id="tabs"></div></nav>
-
-<div class="sheet" id="sheet" hidden>
-  <form class="panel" id="bugForm">
-    <h2>Signaler un bug</h2>
-    <label for="bugText" class="small muted">Décrivez ce qui ne marche pas, et sur quel écran.</label>
+<div class="sheet" id="clip" role="dialog" aria-modal="true" aria-label="Partager ce vote" hidden></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="bugTitle" hidden>
+  <form id="bugForm">
+    <h2 id="bugTitle">Signaler un problème</h2>
+    <label for="bugText" class="muted">Qu'est-ce qui ne marche pas, et sur quel écran ?</label>
     <textarea id="bugText" required></textarea>
     <p class="note" id="bugMsg" hidden></p>
-    <div class="row"><button type="button" class="back" id="bugClose">Fermer</button><button type="submit" class="primary">Préparer le signalement</button></div>
+    <div class="row"><button type="button" class="textbtn" id="bugClose">Fermer</button><button type="submit" class="btn go">Préparer le signalement</button></div>
   </form>
 </div>
 
 <script>
 (function(){
-var CFG = window.CIVITAS || {};
-var DATA = {an:[],eu:[],news:[],updated:null,status:{}};
-var app = document.getElementById("app");
-var st = {inst:"AN", cat:"Tous", q:"", open:{}};
+var CFG=window.CIVITAS||{};
+var DATA={an:[],eu:[],news:[],agenda:[],petitions:[],updated:null};
+var $=function(id){return document.getElementById(id);};
+var app=$("app"), loaded=false;
+var st={inst:"AN",cat:"Tous",q:"",all:false};
 
-var ICONS = {
- moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>',
- sun:'<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>',
- home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"></path>',
- ballot:'<rect x="4" y="10" width="16" height="10" rx="2"></rect><path d="M9 10V4h6v6M10 7h4"></path>',
- news:'<rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M7 9h6M7 13h10M7 16h7"></path>',
- book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"></path><path d="M4 19V5"></path>',
- scale:'<path d="M12 3v18M8 21h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"></path>',
- chev:'<path d="M6 9l6 6 6-6"></path>',
- back:'<path d="M15 5l-7 7 7 7"></path>',
- play:'<rect x="3" y="5" width="18" height="14" rx="3"></rect><path d="M10 9l5 3-5 3z"></path>',
- doc:'<path d="M7 3h7l5 5v13H7z"></path><path d="M14 3v5h5M10 13h6M10 17h6"></path>',
- search:'<circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path>',
- hemi:'<path d="M2 20h20M4 20V10M20 20V10M8 20v-6M12 20v-6M16 20v-6M2 10l10-6 10 6z"></path>',
- cal:'<rect x="3" y="5" width="18" height="16" rx="2"></rect><path d="M3 10h18M8 3v4M16 3v4"></path>',
- pen:'<path d="M4 20h4L19 9l-4-4L4 16z"></path><path d="M13 7l4 4"></path>'
+// ---------- petits outils ----------
+var ICONS={
+ moon:'<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>',
+ sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>',
+ home:'<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/>',
+ ballot:'<rect x="4" y="10" width="16" height="10" rx="2"/><path d="M9 10V4h6v6M10 7h4"/>',
+ news:'<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h6M7 13h10M7 16h7"/>',
+ book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/>',
+ scale:'<path d="M12 3v18M8 21h8M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/>',
+ chev:'<path d="M6 9l6 6 6-6"/>',next:'<path d="M9 5l7 7-7 7"/>',back:'<path d="M15 5l-7 7 7 7"/>',
+ play:'<path d="M8 5l11 7-11 7z" fill="currentColor"/>',
+ film:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/>',
+ doc:'<path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/>',
+ search:'<circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/>',
+ cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
+ pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
+ user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
+ globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+ more:'<path d="M4 7h16M4 12h16M4 17h10"/>',
+ yes:'<path d="M4 12l5 5L20 6"/>',no:'<path d="M6 6l12 12M18 6L6 18"/>',
+ flag:'<path d="M5 21V4h13l-3 4 3 4H5"/>'
 };
-var JUSTICE = {decisions:[],partis:{}};
-var STATUTS = {definitive:"Définitive",appel:"En appel",cassation:"Pourvoi en cassation",relaxe:"Relaxe"};
-function ic(n,s){s=s||22;return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';}
-function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(ch){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch];});}
-function pct(v,t){return t?(v/t*100).toFixed(1)+"%":"0%";}
-function bar(p,c,a,thin){var t=p+c+a;return '<div class="bar'+(thin?' thin':'')+'" role="img" aria-label="'+p+' pour, '+c+' contre, '+a+' abstentions"><i class="p" style="width:'+pct(p,t)+'"></i><i class="c" style="width:'+pct(c,t)+'"></i><i class="a" style="width:'+pct(a,t)+'"></i></div>';}
+function ic(n,s){s=s||24;return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function url(u){return /^https?:\/\//i.test(u||"")?esc(u):"#";}
+function up1(s){return s?s.charAt(0).toUpperCase()+s.slice(1):"";}
 function nf(x){return Number(x||0).toLocaleString("fr-FR");}
+function pl(n,s,p){return nf(n)+" "+(n>1?(p||s+"s"):s);}
 function store(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v);}catch(e){return null;}}
-function fdate(iso,long){if(!iso)return "";var d=new Date(iso.length<=10?iso+"T12:00:00":iso);if(isNaN(d))return iso;return d.toLocaleDateString("fr-FR",long?{weekday:"long",day:"numeric",month:"long"}:{day:"numeric",month:"short",year:"numeric"});}
-function ago(iso){var d=new Date(iso);if(isNaN(d))return "";var h=Math.round((Date.now()-d)/3600000);if(h<1)return "à l'instant";if(h<24)return "il y a "+h+" h";return fdate(iso);}
-function allVotes(){return DATA.an.concat(DATA.eu);}
-
-function theme(){var t=document.documentElement.getAttribute("data-theme");if(t)return t;return window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";}
+function fdate(iso,long){if(!iso)return "";var d=new Date(iso.length<=10?iso+"T12:00:00":iso);if(isNaN(d))return esc(iso);return d.toLocaleDateString("fr-FR",long?{weekday:"long",day:"numeric",month:"long"}:{day:"numeric",month:"long"});}
+function ago(iso){var h=Math.round((Date.now()-new Date(iso))/36e5);return isNaN(h)?"":h<1?"à l'instant":h<24?"il y a "+h+" h":fdate(iso);}
+function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
+function find(id){return DATA.an.concat(DATA.eu).filter(function(v){return v.id===id;})[0];}
+function theme(){return document.documentElement.getAttribute("data-theme")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}
 var saved=store("civitas-theme");if(saved)document.documentElement.setAttribute("data-theme",saved);
 
-function header(title){
-  var dark=theme()==="dark";
-  var upd=DATA.updated?"Mis à jour le "+new Date(DATA.updated).toLocaleString("fr-FR",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}):"";
-  return '<header class="top">'+(title?'<h1>'+title+'</h1>':'<div class="brand"><b>Civitas</b><span>'+upd+'</span></div>')+
-   '<button class="iconbtn" data-act="theme" aria-label="'+(dark?'Passer en mode jour':'Passer en mode nuit')+'">'+ic(dark?'sun':'moon',20)+'</button></header>';
+// ---------- lire un vote ----------
+function isCensure(v){return /motion de censure/i.test(v.title);}
+// Les « grands votes » : ceux qui décident du sort d'un texte ou du gouvernement, pas les amendements.
+function isMajor(v){return v.inst!=="AN"||/^l.ensemble|vote sur l.ensemble|motion de (censure|rejet)|déclaration/i.test(v.title);}
+// « L'amendement n° 8 de Mme X à l'article 2 du projet de loi… » → ce qu'on vote / sur quel texte
+function parts(v){
+  var t=String(v.title);
+  if(v.inst!=="AN")return {k:"Parlement européen",t:t};
+  if(isCensure(v)){var by=t.match(/ par (?!.* par )(.+)$/);return {k:by?"Déposée par "+by[1]:"Assemblée nationale",t:"Motion de censure contre le gouvernement"};}
+  var m=t.match(/(projet|proposition) de (loi|résolution).*$/i);
+  if(!m)return {k:"Assemblée nationale",t:t};
+  var pre=t.slice(0,m.index).replace(/[\s—,(]*(du|de la|à la|au|la)?\s*$/i,"").trim();
+  var name=up1(m[0]).replace(/ — vote sur l.ensemble.*/i,"");
+  if(!pre||/^l.ensemble/i.test(pre))return {k:"Vote sur l'ensemble du texte",t:name};
+  return {k:up1(pre.replace(/^(l'|l’|la |le |les )/i,"")),t:name};
 }
-function instLabel(v){return v.inst==="AN"?"Assemblée nationale":"Parlement européen";}
-function resLabel(v){if(v.status&&v.status!=="ADOPTED"&&v.status!=="REJECTED")return "Autre issue";return v.res?"Adopté":"Rejeté";}
-function enNote(v){return v.lang==="en"?' <span class="small muted">(intitulé officiel en anglais)</span>':'';}
-
-function voteCard(v,big){
-  var open=!!st.open[v.id];
-  var h='<div class="card"><button class="votecard" data-vote="'+esc(v.id)+'">'+
-   '<div class="row"><span class="tag">'+esc(v.cat)+'</span><span class="'+(v.res?'res-ok':'res-ko')+'">'+resLabel(v)+'</span></div>'+
-   '<span class="muted small">'+instLabel(v)+' · '+fdate(v.date)+'</span>'+
-   '<span class="title">'+esc(v.title)+enNote(v)+'</span>'+bar(v.p,v.c,v.a,!big)+'</button>'+
-   '<div class="row"><div class="nums"><span><b>'+nf(v.p)+'</b> pour</span><span><b>'+nf(v.c)+'</b> contre</span><span><b>'+nf(v.a)+'</b> abst.</span></div>'+
-   '<button class="toggle" data-act="brief" data-id="'+esc(v.id)+'" aria-expanded="'+open+'" aria-label="'+(open?'Masquer le résumé':'Afficher le résumé en bref')+'">'+ic('chev')+'</button></div>';
-  if(open)h+='<div class="brief"><span class="eyebrow" style="color:var(--muted)">En bref</span><p style="margin:0">'+esc(v.brief||"Pas encore de résumé pour ce vote.")+'</p><a href="#vote-'+esc(v.id)+'" style="font-weight:600;text-decoration:none">Tout le détail : groupes, liens, votre avis →</a></div>';
-  return h+'</div>';
+function resWord(v){return v.status&&v.status!=="ADOPTED"&&v.status!=="REJECTED"?"Autre issue":isCensure(v)||/^la motion/i.test(v.title)?(v.res?"Adoptée":"Rejetée"):v.res?"Adopté":"Rejeté";}
+function res(v){return '<span class="res">'+ic(v.res?"yes":"no",18)+resWord(v)+'</span>';}
+function brief(v){
+  if(isCensure(v))return "Une motion de censure sert à renverser le gouvernement. "+(v.maj?"Il fallait "+nf(v.maj)+" voix : elle en a obtenu "+nf(v.p)+".":"Elle a obtenu "+pl(v.p,"voix","voix")+".")+" Seules les voix pour sont comptées, c'est la règle.";
+  return v.brief||"";
+}
+function seats(v){return v.inst==="AN"?577:Math.max(720,v.p+v.c+v.a);}
+// Pour une censure, 142 voix « pour » et 0 « contre » ne veut pas dire unanimité : on montre le seuil à atteindre.
+function bar(v){
+  var cen=isCensure(v)&&v.maj, t=cen?577:v.p+v.c+v.a, w=function(x){return t?(x/t*100).toFixed(1):0;};
+  return '<div class="bar" role="img" aria-label="'+(cen?v.p+" voix, il en fallait "+v.maj:v.p+" pour, "+v.c+" contre, "+v.a+" abstentions")+'"><i class="p" style="width:'+w(v.p)+'%"></i><i class="c" style="width:'+w(v.c)+'%"></i><i class="a" style="width:'+w(v.a)+'%"></i>'+(cen?'<span class="goal" style="left:'+w(v.maj)+'%"></span>':'')+'</div>';
+}
+function nums(v){
+  if(isCensure(v)&&v.maj)return '<div class="nums"><span><b>'+nf(v.p)+'</b> voix</span><span>il en fallait <b>'+nf(v.maj)+'</b></span></div>';
+  return '<div class="nums"><span><b>'+nf(v.p)+'</b> pour</span><span><b>'+nf(v.c)+'</b> contre</span><span><b>'+nf(v.a)+'</b> abst.</span></div>';
+}
+// Hémicycle : un point par siège, rangé par vote (et non par place réelle).
+function seatPts(total){
+  var R=total>600?11:10,i,j,rad=[],sum=0,pts=[],n=0;
+  for(i=0;i<R;i++){rad[i]=.4+.6*i/(R-1);sum+=rad[i];}
+  for(i=0;i<R;i++){var k=i===R-1?total-n:Math.round(total*rad[i]/sum);n+=k;for(j=0;j<k;j++)pts.push([Math.PI*(1-j/(k-1)),rad[i]]);}
+  return pts.sort(function(a,b){return b[0]-a[0]||a[1]-b[1];});
+}
+function hemi(list,total,label){
+  var pts=seatPts(total),cls=[];list.forEach(function(x){for(var q=0;q<x[1];q++)cls.push(x[0]);});
+  return '<svg class="hemi" viewBox="0 0 400 206" role="img" aria-label="'+esc(label)+'">'+pts.map(function(p,q){return '<circle cx="'+(200+192*p[1]*Math.cos(p[0])).toFixed(1)+'" cy="'+(198-190*p[1]*Math.sin(p[0])).toFixed(1)+'" r="'+(total>600?4:4.5)+'" class="f-'+(cls[q]||"r")+'"/>';}).join("")+'</svg>';
+}
+function voteHemi(v){var t=seats(v);return hemi([["p",v.p],["c",v.c],["a",v.a]],t,v.p+" pour, "+v.c+" contre, "+v.a+" abstentions, sur "+t+" sièges");}
+function big3(v){
+  if(isCensure(v)&&v.maj)return '<div class="big3" style="grid-template-columns:1fr 1fr"><div class="p"><strong>'+nf(v.p)+'</strong><span>voix pour</span></div><div class="a"><strong>'+nf(v.maj)+'</strong><span>voix nécessaires</span></div></div>';
+  return '<div class="big3"><div class="p"><strong>'+nf(v.p)+'</strong><span>Pour</span></div><div class="c"><strong>'+nf(v.c)+'</strong><span>Contre</span></div><div class="a"><strong>'+nf(v.a)+'</strong><span>Abstention</span></div></div>';
+}
+function voteCard(v){
+  var p=parts(v);
+  return '<a class="card" href="#vote-'+esc(v.id)+'"><span class="row"><span class="tag">'+esc(v.cat)+'</span>'+res(v)+'</span><span class="title clip">'+esc(p.t)+'</span><span class="small muted clip">'+esc(p.k)+(v.lang==="en"?" · intitulé en anglais":"")+'</span>'+bar(v)+nums(v)+'</a>';
 }
 
-function dayPoint(){
-  if(!DATA.an.length)return "";
-  var d=DATA.an[0].date, day=DATA.an.filter(function(v){return v.date===d;});
-  var ok=day.filter(function(v){return v.res;}).length;
-  var main=day.filter(function(v){return /^l.ensemble/i.test(v.title)||/motion de censure/i.test(v.title);});
-  var txt='Ce jour-là, '+day.length+' scrutin'+(day.length>1?'s publics':' public')+' : '+ok+' adopté'+(ok>1?'s':'')+', '+(day.length-ok)+' rejeté'+(day.length-ok>1?'s':'')+'.';
-  if(main.length)txt+=' Textes votés dans leur ensemble : '+main.map(function(v){return esc(v.title.replace(/^l.ensemble (de la |du |des |de l.)/i,""))+' ('+(v.res?'adopté':'rejeté')+')';}).join(' ; ')+'.';
-  return '<section class="card"><span class="eyebrow">Le point</span><h2 style="font-size:21px">Dernière séance à l\'Assemblée : '+fdate(d,true)+'</h2><p class="muted" style="margin:0">'+txt+'</p></section>';
+// ---------- éléments communs ----------
+function head(t,sub,back){
+  return '<header class="top"><div>'+(back?'<a class="textbtn" href="#'+back[0]+'">'+ic("back",20)+back[1]+'</a>':'')+'<h1>'+t+'</h1>'+(sub?'<p class="small muted" style="margin-top:4px">'+sub+'</p>':'')+'</div></header>';
 }
+function linkCard(icon,t,sub,href,ext){return '<a class="card link" href="'+href+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+ic(icon)+'<span>'+t+(sub?'<br><span class="small muted">'+sub+'</span>':'')+'</span>'+ic("next",20)+'</a>';}
+function sec(t,href,label){return '<div class="row sec"><h2>'+t+'</h2>'+(href?'<a class="textbtn" href="#'+href+'">'+label+'</a>':'')+'</div>';}
+function searchBox(id,ph,val){return '<label class="search"><span class="vh">'+ph+'</span>'+ic("search",22)+'<input id="'+id+'" type="search" placeholder="'+ph+'" value="'+esc(val)+'"></label>';}
+function empty(t){return '<div class="card"><p class="muted">'+t+'</p></div>';}
+function newsCard(n){return '<a class="card" href="'+url(n.u)+'" target="_blank" rel="noopener"><span class="row"><span class="tag">'+esc(n.tag)+'</span><span class="small muted">'+ago(n.iso)+'</span></span><span class="title">'+esc(n.t)+'</span><span class="small" style="color:var(--link)">Lire sur '+esc(n.src)+' ↗</span></a>';}
+function nextSessions(){return DATA.agenda.filter(function(s){return new Date(s.iso)>Date.now()-108e5;});}
 
-// ----- Mon député -----
-var DEP=null, depState={loading:false,failed:false,dep:"",q:""};
-var POS={P:"Pour",C:"Contre",A:"Abstention",N:"Non-votant","-":"N'a pas pris part au vote"};
+// ---------- mon député ----------
+var DEP=null,dst={loading:false,failed:false,dep:"",q:"",choosing:false};
+var POS={P:"Pour",C:"Contre",A:"Abstention",N:"Non-votant","-":"N'a pas pris part"};
 function loadDep(){
-  if(DEP||depState.loading)return;depState.loading=true;
+  if(DEP||dst.loading||dst.failed)return;dst.loading=true;
   fetch("data/deputes.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();})
-   .then(function(d){DEP=d;depState.loading=false;route();}).catch(function(){depState.loading=false;depState.failed=true;route();});
+   .then(function(d){DEP=d;}).catch(function(){dst.failed=true;}).then(function(){dst.loading=false;route();if(!$("flash").hidden)drawFlash();});
 }
-function myDep(){var id=store("civitas-depute");if(!id||!DEP)return null;return DEP.deputes.filter(function(d){return d.id===id;})[0]||null;}
-function posOf(d,voteId){if(!DEP||!d)return null;var i=DEP.scrutins.indexOf(voteId);return i<0?null:(d.v.charAt(i)||"-");}
-function posChip(c){var col=c==="P"?"var(--pour)":c==="C"?"var(--contre)":"var(--muted)";return '<span style="font-size:12px;font-weight:600;color:'+col+'">'+POS[c]+'</span>';}
-function depCardToday(){
-  loadDep();var d=myDep();
-  if(!d)return '<a class="linkbtn" href="#depute">'+ic('home',20)+' Mon député : comment a-t-il voté ? Choisissez votre député</a>';
-  var last=DEP.scrutins.slice(0,3).map(function(id){var v=allVotes().filter(function(x){return x.id===id;})[0];return v?'<div class="row small" style="flex-wrap:nowrap;align-items:flex-start"><span style="min-width:0">'+esc(v.title)+'</span>'+posChip(posOf(d,id))+'</div>':"";}).join("");
-  return '<a class="card" href="#depute" style="text-decoration:none;color:var(--ink)"><span class="eyebrow">Mon député</span><div><b style="font-size:16px">'+esc(d.nom)+'</b><div class="small muted">'+esc(d.groupe)+' · '+esc(d.depNom)+', '+d.circo+(d.circo===1?'re':'e')+' circonscription</div></div>'+last+'</a>';
-}
+function myDep(){var id=store("civitas-depute");return id&&DEP?DEP.deputes.filter(function(d){return d.id===id;})[0]:null;}
+function posOf(d,id){if(!d)return null;var i=DEP.scrutins.indexOf(id);return i<0?null:d.v.charAt(i)||"-";}
+function posChip(c){return '<span class="res" style="color:var(--'+(c==="P"?"pour":c==="C"?"contre":"muted")+')">'+POS[c]+'</span>';}
+function circo(d){return d.circo+(d.circo===1?"re":"e")+" circonscription";}
 function viewDepute(){
   loadDep();
-  var h=header("Mon député");
-  if(!DEP){
-    return h+'<div class="card"><p class="muted" style="margin:0">'+(depState.failed?'La liste des députés sera disponible après la première mise à jour automatique.':'Chargement de la liste des députés…')+'</p></div>';
-  }
+  var h=head("Mon député","",["aujourdhui","Accueil"]);
+  if(!DEP)return h+empty(dst.failed?"La liste des députés n'est pas disponible pour le moment.":"Chargement de la liste des députés…");
   var d=myDep();
-  if(d&&!depState.choosing){
-    var n={P:0,C:0,A:0,N:0,"-":0};d.v.split("").forEach(function(c){if(n[c]!=null)n[c]++;});
-    var tot=d.v.length, took=tot-n["-"];
-    h+='<section class="card"><div style="font-family:var(--display);font-size:22px;font-weight:600">'+esc(d.nom)+'</div><div class="muted">'+esc(d.groupe)+'</div><div class="small muted">'+esc(d.depNom)+' ('+esc(d.dep)+'), '+d.circo+(d.circo===1?'re':'e')+' circonscription</div>'+
-     '<div class="nums"><span><b>'+took+'</b> votes sur les '+tot+' derniers scrutins</span><span><b>'+n.P+'</b> pour</span><span><b>'+n.C+'</b> contre</span><span><b>'+n.A+'</b> abst.</span></div>'+
-     '<p class="note" style="margin:0">Ne pas prendre part à un scrutin ne veut pas dire être absent de l\'Assemblée : les députés travaillent aussi en commission et en circonscription, et beaucoup de scrutins ordinaires se tiennent avec peu de votants.</p>'+
-     '<div class="row"><a href="'+esc(d.fiche)+'" target="_blank" rel="noopener" style="font-weight:600;text-decoration:none">Fiche officielle ↗</a><button class="back" data-act="depchange">Changer de député</button></div></section><h2>Ses derniers votes</h2>';
-    h+=DEP.scrutins.map(function(id,i){var v=allVotes().filter(function(x){return x.id===id;})[0];if(!v)return "";
-      return '<a class="card" href="#vote-'+esc(id)+'" style="text-decoration:none;color:var(--ink);gap:6px"><div class="row"><span class="small muted">'+fdate(v.date)+' · '+(v.res?'adopté':'rejeté')+'</span>'+posChip(d.v.charAt(i)||"-")+'</div><span style="font-weight:500">'+esc(v.title)+'</span></a>';}).join("");
-    return h;
+  if(d&&!dst.choosing){
+    var n={P:0,C:0,A:0,N:0,"-":0};d.v.split("").forEach(function(c){n[c]++;});var tot=d.v.length;
+    var list=DEP.scrutins.map(find).filter(Boolean),maj=list.filter(isMajor);
+    return h+'<section class="card"><h2>'+esc(d.nom)+'</h2><p class="muted">'+esc(d.groupe)+'<br>'+esc(d.depNom)+', '+circo(d)+'</p>'+
+     '<div class="big3"><div class="p"><strong>'+n.P+'</strong><span>Pour</span></div><div class="c"><strong>'+n.C+'</strong><span>Contre</span></div><div class="a"><strong>'+n.A+'</strong><span>Abstention</span></div></div>'+
+     '<p class="small">A pris part à '+(tot-n["-"])+' des '+tot+' derniers scrutins.</p><p class="note">Ne pas voter ne veut pas dire être absent : les députés travaillent aussi en commission et en circonscription, et beaucoup de scrutins se tiennent avec peu de votants.</p>'+
+     '<div class="row"><a class="textbtn" href="'+url(d.fiche)+'" target="_blank" rel="noopener">Fiche officielle ↗</a><button class="btn" data-act="depchange">Changer</button></div></section>'+
+     sec("Ses votes sur les grands textes")+(maj.length?maj:list.slice(0,10)).map(function(v){var p=parts(v);return '<a class="card" href="#vote-'+esc(v.id)+'"><span class="row"><span class="small muted">'+fdate(v.date)+'</span>'+posChip(posOf(d,v.id))+'</span><span class="title clip">'+esc(p.t)+'</span></a>';}).join("");
   }
-  var deps=[];DEP.deputes.forEach(function(x){if(!deps.some(function(y){return y[0]===x.dep;}))deps.push([x.dep,x.depNom]);});
-  h+='<p class="muted small" style="margin:0">Choisissez votre département, puis votre député. Votre choix reste sur cet appareil.</p>'+
-   '<label class="small" for="depSel" style="font-weight:600">Département</label><select id="depSel" style="height:44px;border-radius:12px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:0 12px;font:inherit"><option value="">Choisir…</option>'+
-   deps.map(function(x){return '<option value="'+esc(x[0])+'"'+(x[0]===depState.dep?' selected':'')+'>'+esc(x[0])+' · '+esc(x[1])+'</option>';}).join("")+'</select>'+
-   '<label class="search"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Ou cherchez par nom</span>'+ic('search',18)+'<input id="depq" type="search" placeholder="Ou cherchez un nom…" value="'+esc(depState.q)+'"></label>';
-  var q=depState.q.toLowerCase();
-  var list=DEP.deputes.filter(function(x){return q?x.nom.toLowerCase().indexOf(q)>=0:(depState.dep&&x.dep===depState.dep);});
-  h+=list.slice(0,60).map(function(x){return '<button class="linkbtn" data-act="deppick" data-id="'+esc(x.id)+'" style="text-align:left;cursor:pointer;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:10px 14px"><b>'+esc(x.nom)+'</b><span class="small muted">'+x.circo+(x.circo===1?'re':'e')+' circonscription · '+esc(x.depNom)+' · '+esc(x.groupe)+'</span></button>';}).join("");
-  h+='<p class="note">Vous ne connaissez pas votre circonscription ? La carte interactive de l\'Assemblée permet de la retrouver : <a href="https://www.assemblee-nationale.fr/dyn/vos-deputes" target="_blank" rel="noopener">Vos députés ↗</a></p>';
+  var deps=[],seen={};DEP.deputes.forEach(function(x){if(!seen[x.dep]){seen[x.dep]=1;deps.push(x);}});
+  var q=norm(dst.q),list2=DEP.deputes.filter(function(x){return q?norm(x.nom).indexOf(q)>=0:dst.dep&&x.dep===dst.dep;}).slice(0,60);
+  return h+'<p class="muted">Choisissez votre département, puis votre député. Ce choix reste sur votre appareil.</p>'+
+   '<label class="vh" for="depSel">Département</label><select id="depSel"><option value="">Mon département…</option>'+deps.map(function(x){return '<option value="'+esc(x.dep)+'"'+(x.dep===dst.dep?" selected":"")+'>'+esc(x.dep)+' · '+esc(x.depNom)+'</option>';}).join("")+'</select>'+
+   searchBox("depq","Ou chercher un nom",dst.q)+
+   list2.map(function(x){return '<button class="card link" data-act="deppick" data-id="'+esc(x.id)+'">'+ic("user")+'<span>'+esc(x.nom)+'<br><span class="small muted">'+circo(x)+' · '+esc(x.groupe)+'</span></span></button>';}).join("")+
+   (q&&!list2.length?empty("Aucun député ne porte ce nom."):"")+
+   '<p class="note">Vous ne connaissez pas votre circonscription ? <a href="https://www.assemblee-nationale.fr/dyn/vos-deputes" target="_blank" rel="noopener">La carte de l\'Assemblée ↗</a></p>';
+}
+
+// ---------- accueil ----------
+function lastDay(){var d=DATA.an[0]&&DATA.an[0].date;return DATA.an.filter(function(v){return v.date===d;});}
+function keyVote(){return DATA.an.filter(function(v){return isMajor(v)&&!isCensure(v);})[0]||DATA.an[0];}
+function tile(icon,t,sub,href){return '<a class="card tile" href="#'+href+'"><span class="ico">'+ic(icon)+'</span><b>'+t+'</b><span class="small muted clip">'+sub+'</span></a>';}
+function viewHome(){
+  loadDep();
+  var hr=new Date().getHours(),k=keyVote(),eu=DATA.eu[0],nx=nextSessions()[0],d=myDep(),seen=store("civitas-vu")===DATA.updated,dark=theme()==="dark";
+  var upd=DATA.updated?"Mis à jour "+(ago(DATA.updated).indexOf("il y a")===0?ago(DATA.updated):"le "+fdate(DATA.updated)):"";
+  var h='<header class="top"><div><h1>'+(hr>=18||hr<5?"Bonsoir":"Bonjour")+'</h1><p class="small muted">'+up1(fdate(new Date().toISOString(),true))+' · '+upd+'</p></div><button class="round" data-act="theme" aria-label="'+(dark?"Passer en mode jour":"Passer en mode nuit")+'">'+ic(dark?"sun":"moon")+'</button></header>';
+  h+='<button class="hero" data-act="flash">'+(k?'<span class="hm" style="--pour:#8FB6FF;--contre:#FFAA66;--abst:#A9A7D6;--rest:#4B478F">'+voteHemi(k)+'</span>':'')+'<span><b>'+(seen?"Vous êtes à jour":"L'essentiel en 1&nbsp;minute")+'</b><span class="s">'+(seen?"Revoir les cartes":pl(cards().length,"carte")+" et vous êtes à jour")+'</span></span><span class="play">'+ic(seen?"yes":"play",28)+'</span></button>';
+  h+='<div class="tiles">';
+  h+=tile("user",d?esc(d.nom):"Mon député",d&&k&&posOf(d,k.id)?"Dernier grand texte : "+POS[posOf(d,k.id)].toLowerCase():"Comment vote-t-il ? Choisissez-le","depute");
+  h+=tile("cal","À venir",nx?up1(fdate(nx.iso,true)):"Prochaines séances et pétitions","avenir");
+  h+=tile("globe","Europe",eu?resWord(eu)+" : "+esc(parts(eu).t):"Les votes européens","europe");
+  h+=tile("book","Comprendre","49.3, censure, navette : les mots expliqués","comprendre");
+  h+='</div>';
+  if(k)h+=sec("Le dernier grand vote","votes","Tous les votes")+voteCard(k);
+  if(DATA.news.length)h+=sec("À la une","actus","Toute l'actu")+DATA.news.slice(0,3).map(newsCard).join("");
   return h;
 }
 
-function viewToday(){
-  var h=header()+dayPoint()+depCardToday();
-  if(DATA.an[0])h+='<h2>Dernier vote</h2>'+voteCard(DATA.an[0],true);
-  if(DATA.eu[0])h+='<div class="row"><h2>Parlement européen</h2><a href="#votes" data-act="eu" style="font-weight:600;text-decoration:none">Tous les votes →</a></div>'+voteCard(DATA.eu[0],true);
-  if(DATA.news.length)h+='<div class="row"><h2>À la une</h2><a href="#actus" style="font-weight:600;text-decoration:none">Toute l\'actu →</a></div>'+DATA.news.slice(0,3).map(newsCard).join("");
-  return h;
+// ---------- l'essentiel (cartes) ----------
+var fl={i:0,guess:null,from:null};
+function cards(){
+  var c=[],day=lastDay(),k=keyVote(),cen=day.filter(isCensure),eu=DATA.eu[0],nx=nextSessions()[0],d=myDep();
+  if(cen.length){
+    var best=cen.slice().sort(function(a,b){return b.p-a.p;})[0];
+    c.push(function(){return '<span class="kick">Assemblée nationale · '+fdate(best.date)+'</span><h2>'+(cen.length>1?cen.length+" motions de censure, "+(cen.some(function(v){return v.res;})?"dont une adoptée":"toutes rejetées"):"Motion de censure "+resWord(best).toLowerCase())+'</h2>'+voteHemi(best)+big3(best)+'<p class="muted">'+(cen.length>1?"Résultat de celle qui a réuni le plus de voix. ":"")+'Une censure adoptée oblige le gouvernement à démissionner.</p>';});
+  }else if(day.length){
+    c.push(function(){var ok=day.filter(function(v){return v.res;}).length;return '<span class="kick">Assemblée nationale</span><h2>Dernière séance : '+fdate(day[0].date,true)+'</h2><div class="big3"><div><strong>'+day.length+'</strong><span>'+(day.length>1?"votes":"vote")+'</span></div><div><strong>'+ok+'</strong><span>'+(ok>1?"adoptés":"adopté")+'</span></div><div><strong>'+(day.length-ok)+'</strong><span>'+(day.length-ok>1?"rejetés":"rejeté")+'</span></div></div>';});
+  }
+  if(k)c.push(function(){
+    var p=parts(k),h='<span class="kick">'+esc(p.k)+' · '+fdate(k.date)+'</span><h2 style="font-size:22px">'+esc(p.t)+'</h2>';
+    if(!fl.guess)return h+'<p class="muted">À votre avis, les députés ont dit oui ou non ?</p><div class="choices two"><button data-act="guess" data-v="1">Adopté</button><button data-act="guess" data-v="0">Rejeté</button></div>';
+    return h+'<p style="font-weight:900">'+((fl.guess==="1")===k.res?"Bien vu. ":"Eh non. ")+'Le résultat : '+resWord(k).toLowerCase()+'.</p>'+voteHemi(k)+big3(k)+'<a class="textbtn" href="#vote-'+esc(k.id)+'">Voir qui a voté quoi '+ic("next",18)+'</a>';
+  });
+  if(k&&!dst.failed)c.push(function(){
+    var c1=d&&posOf(d,k.id);
+    if(!d)return '<span class="kick">Près de chez vous</span><h2>Et votre député, il a voté quoi ?</h2><p class="muted">Choisissez-le une fois : Civitas vous montrera ses votes à chaque visite.</p><a class="btn go" href="#depute">Trouver mon député</a>';
+    return '<span class="kick">Votre député</span><h2>'+esc(d.nom)+'</h2><p class="muted">Sur « '+esc(parts(k).t)+' » :</p><p style="font-size:24px">'+(c1?posChip(c1).replace('class="res"','style="font-size:26px;font-weight:900" class="res"'):"Pas de donnée")+'</p><a class="textbtn" href="#depute">Tous ses votes '+ic("next",18)+'</a>';
+  });
+  if(eu)c.push(function(){return '<span class="kick">Parlement européen · '+fdate(eu.date)+'</span><h2 style="font-size:22px">'+esc(eu.title)+'</h2>'+(eu.lang==="en"?'<p class="note">Intitulé officiel, disponible en anglais.</p>':'')+'<div>'+res(eu)+'</div>'+big3(eu)+bar(eu)+'<a class="textbtn" href="#vote-'+esc(eu.id)+'">Le vote des Français '+ic("next",18)+'</a>';});
+  if(DATA.news.length)c.push(function(){return '<span class="kick">À la une</span><h2>Les derniers titres</h2><div class="hl">'+DATA.news.slice(0,3).map(function(n){return '<a href="'+url(n.u)+'" target="_blank" rel="noopener">'+esc(n.t)+'<span>'+esc(n.src)+' · '+ago(n.iso)+' ↗</span></a>';}).join("")+'</div>';});
+  if(nx)c.push(function(){return '<span class="kick">Bientôt à l\'Assemblée</span><h2>'+up1(fdate(nx.iso,true))+'</h2><div class="hl">'+nx.items.slice(0,3).map(function(it){return '<a href="#avenir">'+esc(it.t)+(it.vote?'<span>Vote prévu</span>':'')+'</a>';}).join("")+'</div>';});
+  return c;
 }
+function drawFlash(){
+  var c=cards(),f=$("flash");fl.i=Math.max(0,Math.min(fl.i,c.length));var end=fl.i===c.length;
+  if(end)store("civitas-vu",DATA.updated||"");
+  f.innerHTML='<div class="steps" aria-hidden="true">'+c.map(function(_,i){return '<i'+(i<=fl.i?' class="on"':'')+'></i>';}).join("")+'</div>'+
+   '<div class="fhead"><span>'+(end?"Terminé":"Carte "+(fl.i+1)+" sur "+c.length)+'</span><button data-act="fclose" aria-label="Fermer">'+ic("no")+'</button></div>'+
+   '<div class="fbody"><div class="fcard" tabindex="-1">'+(end?'<span class="tile"><span class="ico" style="width:72px;height:72px;background:var(--prim);color:var(--on-prim)">'+ic("yes",38)+'</span></span><h2>Vous êtes à jour</h2><p class="muted">Vous savez l\'essentiel de ce qui se passe à l\'Assemblée et en Europe. Les données changent chaque jour.</p>':c[fl.i]())+'</div></div>'+
+   '<div class="ffoot">'+(fl.i?'<button class="btn back" data-act="fprev" aria-label="Carte précédente">'+ic("back")+'</button>':'')+'<button class="btn go"'+(fl.i?'':' style="grid-column:1/-1"')+' data-act="'+(end?"fclose":"fnext")+'">'+(end?"Retour à l'accueil":"Suivant")+'</button></div>';
+  f.querySelector(".fcard").focus({preventScroll:true});
+}
+function openFlash(){fl.i=0;fl.guess=null;fl.from=document.activeElement;loadDep();$("flash").hidden=false;app.inert=$("nav").inert=true;document.body.style.overflow="hidden";drawFlash();}
+function closeFlash(stay){if($("flash").hidden)return;$("flash").hidden=true;app.inert=$("nav").inert=false;document.body.style.overflow="";if(!stay){route();var b=document.querySelector("nav.tabs button");if(b)b.focus({preventScroll:true});}}
+function go(n){fl.i+=n;drawFlash();}
 
+// ---------- votes ----------
 function viewVotes(){
-  var src=st.inst==="AN"?DATA.an:DATA.eu;
-  var cats=["Tous"];src.forEach(function(v){if(cats.indexOf(v.cat)<0)cats.push(v.cat);});
+  var eu=st.inst==="EU",src=eu?DATA.eu:DATA.an,cats=["Tous"];
+  var base=eu||st.all||st.q?src:src.filter(isMajor);
+  base.forEach(function(v){if(cats.indexOf(v.cat)<0)cats.push(v.cat);});
   if(cats.indexOf(st.cat)<0)st.cat="Tous";
-  var q=st.q.toLowerCase();
-  var list=src.filter(function(v){return (st.cat==="Tous"||v.cat===st.cat)&&(!q||(v.title+" "+v.cat+" "+(v.brief||"")).toLowerCase().indexOf(q)>=0);});
-  return header("Votes")+
-  '<div class="seg"><button data-act="inst" data-v="AN" aria-pressed="'+(st.inst==="AN")+'">Assemblée nationale</button><button data-act="inst" data-v="EU" aria-pressed="'+(st.inst==="EU")+'">Parlement européen</button></div>'+
-  '<label class="search"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Rechercher un vote</span>'+ic('search',18)+'<input id="q" type="search" placeholder="Rechercher un mot : santé, budget, RSA…" value="'+esc(st.q)+'"></label>'+
-  '<div class="chips">'+cats.map(function(c){return '<button data-act="cat" data-v="'+esc(c)+'" aria-pressed="'+(c===st.cat)+'">'+esc(c)+'</button>';}).join("")+'</div>'+
-  '<span class="small muted">'+list.length+(list.length>1?' votes':' vote')+' · plus récents d\'abord</span>'+
-  (list.length?list.map(function(v){return voteCard(v,false);}).join(""):'<p class="muted" style="text-align:center;padding:24px 0">Aucun vote ne correspond à cette recherche.</p>');
+  var q=norm(st.q),list=base.filter(function(v){return (st.cat==="Tous"||v.cat===st.cat)&&(!q||norm(v.title+" "+v.cat+" "+v.brief).indexOf(q)>=0);});
+  var h=head("Votes")+'<div class="seg"><button data-act="inst" data-v="AN" aria-pressed="'+!eu+'">Assemblée</button><button data-act="inst" data-v="EU" aria-pressed="'+eu+'">Europe</button></div>'+
+   searchBox("q","Santé, logement, budget…",st.q)+
+   (cats.length>2?'<div class="chips">'+cats.map(function(c){return '<button data-act="cat" data-v="'+esc(c)+'" aria-pressed="'+(c===st.cat)+'">'+esc(c)+'</button>';}).join("")+'</div>':'');
+  var last="";
+  list.forEach(function(v){if(v.date!==last){last=v.date;h+='<h2 class="sec">'+up1(fdate(v.date,true))+'</h2>';}h+=voteCard(v);});
+  if(!list.length)h+=empty("Aucun vote ne correspond à cette recherche.");
+  if(!eu&&!st.q){var rest=src.length-src.filter(isMajor).length;if(rest)h+='<button class="btn" data-act="all">'+(st.all?"Ne garder que les grands votes":"Voir aussi "+pl(rest,"amendement et vote technique","amendements et votes techniques"))+'</button>';}
+  return h;
 }
-
 function viewVote(id){
   loadDep();
-  var v=allVotes().filter(function(x){return x.id===id;})[0];
-  if(!v)return viewVotes();
-  var mine=store("civitas-vote-"+id);
-  var h='<button class="back" data-act="back">'+ic('back',20)+' Retour</button>'+
-  '<div class="row" style="justify-content:flex-start"><span class="tag">'+esc(v.cat)+'</span><span class="small muted">'+instLabel(v)+(v.n?' · scrutin n° '+v.n:'')+' · '+fdate(v.date)+'</span></div>'+
-  '<h1 style="font-size:23px">'+esc(v.title)+'</h1>'+enNote(v)+
-  '<span class="'+(v.res?'res-ok':'res-ko')+'" style="font-size:14px">'+(v.inst==="AN"?(v.res?"L'Assemblée nationale a adopté":"L'Assemblée nationale n'a pas adopté"):(v.res?"Le Parlement européen a adopté":"Le Parlement européen n'a pas adopté"))+'</span>';
-  if(v.brief)h+='<section class="card"><h2 style="font-size:15px">En bref</h2><p style="margin:0" class="muted">'+esc(v.brief)+'</p></section>';
-  h+='<h2>Le résultat</h2><div class="big3"><div><strong style="color:var(--pour)">'+nf(v.p)+'</strong><span class="small muted">Pour</span></div><div><strong style="color:var(--contre)">'+nf(v.c)+'</strong><span class="small muted">Contre</span></div><div><strong>'+nf(v.a)+'</strong><span class="small muted">Abstention</span></div></div>';
-  if(v.votants)h+='<span class="small muted">'+v.votants+' votants'+(v.maj?' · majorité requise : '+v.maj:'')+'</span>';
-  if(v.groups&&v.groups.length){
-    h+='<h2>Par groupe politique</h2><div class="card">'+v.groups.map(function(g){return '<div class="grp"><div class="row small"><b>'+esc(g[0])+'</b><span class="muted" style="font-variant-numeric:tabular-nums">'+g[1]+' pour · '+g[2]+' contre · '+g[3]+' abst.</span></div>'+bar(g[1],g[2],g[3],true)+'</div>';}).join("")+
-    '<div class="legend"><span><i style="background:var(--pour)"></i>Pour</span><span><i style="background:var(--contre)"></i>Contre</span><span><i style="background:var(--abst)"></i>Abstention</span></div>'+
-    '<p class="note" style="margin:0">Seuls les députés présents votent : les chiffres ne reflètent pas tous les membres de chaque groupe.</p></div>';
-  }
-  if(v.fr)h+='<h2>Les eurodéputés français</h2><div class="card">'+bar(v.fr[0],v.fr[1],v.fr[2])+'<div class="nums"><span><b>'+v.fr[0]+'</b> pour</span><span><b>'+v.fr[1]+'</b> contre</span><span><b>'+v.fr[2]+'</b> abst.</span><span>sur 81</span></div></div>';
-  h+='<div style="display:flex;flex-direction:column;gap:8px">';
-  if(v.inst==="AN")h+='<a class="linkbtn" href="https://videos.assemblee-nationale.fr/" target="_blank" rel="noopener">'+ic('play',20)+' Vidéos des séances (Assemblée nationale)</a>';
-  h+=(v.links||[]).map(function(l){return '<a class="linkbtn" href="'+esc(l[1])+'" target="_blank" rel="noopener">'+ic('doc',20)+' '+esc(l[0])+'</a>';}).join("")+'</div>';
-  var md=myDep(), mp=md&&posOf(md,id);
-  if(md&&mp)h+='<a class="card" href="#depute" style="text-decoration:none;color:var(--ink);flex-direction:row;justify-content:space-between;align-items:center"><span><span class="small muted">Votre député</span><br><b>'+esc(md.nom)+'</b></span>'+posChip(mp)+'</a>';
-  h+='<section class="card"><h2>Et vous, qu\'auriez-vous voté ?</h2><div class="choices">'+["Pour","Contre","Abstention"].map(function(c){return '<button data-act="myvote" data-id="'+esc(id)+'" data-v="'+c+'" aria-pressed="'+(mine===c)+'">'+c+'</button>';}).join("")+'</div>'+
-  (mine?'<p class="small" style="margin:0">Votre choix « '+mine+' » est gardé sur cet appareil. La comparaison avec l\'ensemble des utilisateurs arrivera dans une prochaine version.</p>':'')+
-  '<p class="note" style="margin:0;border-top:1px solid var(--line);padding-top:12px">Consultation anonyme et non représentative : ce n\'est pas un sondage. Les élus votent avec l\'ensemble du dossier (travaux de commission, auditions, amendements), des éléments que le débat public ne restitue pas toujours en entier.</p></section>';
+  var v=find(id);if(!v)return loaded?head("Vote introuvable","",["votes","Votes"])+empty("Ce vote n'est plus dans les plus récents."):"";
+  var p=parts(v),mine=store("civitas-vote-"+id),d=myDep(),mp=posOf(d,id),rest=seats(v)-v.p-v.c-v.a,b=brief(v);
+  var h='<div><button class="textbtn" data-act="back">'+ic("back",20)+'Retour</button></div><div class="row"><span class="tag">'+esc(v.cat)+'</span><span class="small muted">'+fdate(v.date,true)+'</span></div><h1 style="font-size:25px">'+esc(p.t)+'</h1><p class="small muted">'+esc(p.k)+(v.lang==="en"?" · intitulé officiel en anglais":"")+'</p>';
+  h+='<section class="card"><h2 style="display:flex;align-items:center;gap:8px">'+ic(v.res?"yes":"no",26)+resWord(v)+'</h2>'+voteHemi(v)+big3(v)+'<p class="note">'+(rest>0?'En gris, '+nf(rest)+' sièges sans vote enregistré. ':'')+'Chaque point est un siège ; ils sont rangés par vote, pas par place réelle.</p><button class="btn go" data-act="clip" data-id="'+esc(id)+'">'+ic("film")+'Partager en vidéo</button></section>';
+  if(b)h+='<section class="card"><h3>En bref</h3><p>'+esc(b)+'</p><a class="textbtn" href="#comprendre">Un mot vous échappe ?</a></section>';
+  if(mp)h+='<a class="card link" href="#depute">'+ic("user")+'<span><span class="small muted">Votre député</span><br>'+esc(d.nom)+'</span>'+posChip(mp)+'</a>';
+  else if(v.inst==="AN"&&!d&&!dst.failed)h+=linkCard("user","Et mon député ?","Choisissez-le pour voir son vote","#depute");
+  h+='<section class="card"><h3>Et vous, qu\'auriez-vous voté ?</h3><div class="choices">'+["Pour","Contre","Abstention"].map(function(c){return '<button data-act="myvote" data-id="'+esc(id)+'" data-v="'+c+'" aria-pressed="'+(mine===c)+'">'+c+'</button>';}).join("")+'</div><p class="note">'+(mine?"Votre choix est gardé sur cet appareil, il n'est envoyé à personne.":"Pour vous seul : rien n'est envoyé.")+' Les élus votent avec tout le dossier (commission, auditions, amendements), que ce résumé ne reprend pas.</p></section>';
+  if(v.groups&&v.groups.length)h+='<section class="card"><h3>Qui a voté quoi</h3><div class="nums"><span style="color:var(--pour)">Bleu : pour</span><span style="color:var(--contre)">Orange : contre</span><span>Gris : abstention</span></div>'+v.groups.map(function(g){return '<div class="grp"><span class="small">'+esc(g[0])+'</span>'+bar({title:"",p:g[1],c:g[2],a:g[3]})+nums({title:"",p:g[1],c:g[2],a:g[3]})+'</div>';}).join("")+'<p class="note">Seuls les députés ayant pris part au vote sont comptés.</p></section>';
+  if(v.fr){var f={title:"",p:v.fr[0],c:v.fr[1],a:v.fr[2]};h+='<section class="card"><h3>Les eurodéputés français</h3>'+bar(f)+nums(f)+'<p class="note">Sur 81 élus français.</p></section>';}
+  h+=(v.links||[]).map(function(l){return linkCard("doc",esc(l[0]),"",url(l[1]),true);}).join("");
+  if(v.inst==="AN")h+=linkCard("film","Vidéos des séances","","https://videos.assemblee-nationale.fr/",true);
   return h;
 }
 
-function newsCard(n){
-  return '<article class="card"><div class="row"><span class="tag">'+esc(n.tag)+'</span><span class="small muted">'+ago(n.iso)+'</span></div>'+
-   '<h2 style="font-size:16px;font-family:var(--body);line-height:1.35">'+esc(n.t)+'</h2>'+
-   '<a href="'+esc(n.u)+'" target="_blank" rel="noopener" style="font-weight:600;text-decoration:none;font-size:14px">Lire sur '+esc(n.src)+' ↗</a></article>';
-}
+// ---------- actus, à venir ----------
 function viewNews(){
-  var srcs=[];DATA.news.forEach(function(n){if(srcs.indexOf(n.src)<0)srcs.push(n.src);});
-  return header("Actualités")+'<p class="muted small" style="margin:0">Actualité politique uniquement, par ordre chronologique. Chaque info renvoie vers le média d\'origine.</p>'+
-   (DATA.news.length?DATA.news.map(newsCard).join(""):'<p class="muted">Pas d\'actualité disponible pour le moment.</p>')+
-   '<p class="note">Titres et liens des médias ; aucun article n\'est reproduit.'+(srcs.length?' Sources : '+esc(srcs.join(", "))+'.':'')+'</p>';
+  var s=[];DATA.news.forEach(function(n){if(s.indexOf(n.src)<0)s.push(n.src);});
+  return head("Actus","Que de la politique, du plus récent au plus ancien")+(DATA.news.map(newsCard).join("")||empty("Pas d'actualité disponible pour le moment."))+(s.length?'<p class="note">Source : '+esc(s.join(", "))+'. Civitas affiche les titres et renvoie vers les articles.</p>':'');
 }
-// ----- Justice -----
-var jst={mode:"raw",filter:"Toutes",q:""};
-function justiceLinks(){
-  return '<div style="display:flex;flex-direction:column;gap:8px;width:100%"><a class="linkbtn" href="https://casier-politique.fr/" target="_blank" rel="noopener">'+ic('doc',20)+' casier-politique.fr</a><a class="linkbtn" href="https://poligraph.fr/" target="_blank" rel="noopener">'+ic('doc',20)+' poligraph.fr</a></div>'+
-  '<p class="note" style="margin:0">Ce sont des initiatives citoyennes, pas des registres officiels.</p>';
-}
-function viewJustice(){
-  var D=JUSTICE.decisions||[];
-  var h=header("Condamnations")+'<p class="muted small" style="margin:0">Décisions de justice visant des personnalités politiques, avec leur statut et leur source. Chaque fiche est vérifiée à la main avant publication.</p>';
-  if(!D.length){
-    return h+'<div class="empty" style="padding:32px 0"><div class="ic">'+ic('scale',40)+'</div><h2 style="font-size:22px">Base en cours de vérification</h2>'+
-    '<p class="muted" style="margin:0;max-width:46ch">Les premières décisions apparaîtront ici une fois vérifiées à leur source. En attendant, deux bases citoyennes existent :</p>'+justiceLinks()+'</div>';
-  }
-  // Graphique : condamnations définitives par parti (brut ou pour 100 élus)
-  var counts={};D.forEach(function(d){if(d.statut==="definitive")counts[d.parti]=(counts[d.parti]||0)+1;});
-  var P=JUSTICE.partis||{}, raw=jst.mode==="raw"||!Object.keys(P).length;
-  var rows=Object.keys(counts).map(function(k){var v=raw?counts[k]:(P[k]&&P[k].elus?counts[k]/P[k].elus*100:null);return [k,v];}).filter(function(r){return r[1]!=null;}).sort(function(a,b){return b[1]-a[1];});
-  var max=Math.max.apply(null,rows.map(function(r){return r[1];}).concat([1]));
-  if(rows.length){
-    h+='<section class="card"><div class="row"><h2>Condamnations définitives par parti</h2></div>';
-    if(Object.keys(P).length)h+='<div class="seg"><button data-act="jmode" data-v="raw" aria-pressed="'+raw+'">Chiffres bruts</button><button data-act="jmode" data-v="rate" aria-pressed="'+(!raw)+'">Pour 100 élus</button></div>';
-    h+=rows.map(function(r){return '<div style="display:grid;grid-template-columns:minmax(0,9rem) minmax(0,1fr) 3rem;gap:10px;align-items:center;font-size:13px"><b style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap">'+esc(r[0])+'</b><div class="bar"><i class="p" style="width:'+(r[1]/max*100).toFixed(1)+'%"></i></div><span style="text-align:right;font-variant-numeric:tabular-nums">'+(raw?r[1]:r[1].toFixed(1).replace(".",","))+'</span></div>';}).join("")+
-    '<p class="note" style="margin:0">'+(raw?'Un grand parti ou un parti ancien en compte mécaniquement plus'+(Object.keys(P).length?' : comparez aussi « pour 100 élus ».':'.'):'Rapporté au nombre d\'élus de chaque parti, pour comparer des partis de tailles différentes.')+'</p></section>';
-  }
-  var q=jst.q.toLowerCase();
-  var list=D.filter(function(d){
-    var okF=jst.filter==="Toutes"||(jst.filter==="Définitives"&&d.statut==="definitive")||(jst.filter==="Non définitives"&&(d.statut==="appel"||d.statut==="cassation"))||(jst.filter==="Relaxes"&&d.statut==="relaxe");
-    return okF&&(!q||(d.personne+" "+d.parti+" "+d.motif).toLowerCase().indexOf(q)>=0);
-  }).sort(function(a,b){return String(b.date).localeCompare(String(a.date));});
-  h+='<label class="search"><span style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Rechercher une personne ou un parti</span>'+ic('search',18)+'<input id="jq" type="search" placeholder="Nom, parti, infraction…" value="'+esc(jst.q)+'"></label>'+
-  '<div class="chips">'+["Toutes","Définitives","Non définitives","Relaxes"].map(function(c){return '<button data-act="jfilter" data-v="'+c+'" aria-pressed="'+(c===jst.filter)+'">'+c+'</button>';}).join("")+'</div>'+
-  '<span class="small muted">'+list.length+(list.length>1?' décisions':' décision')+'</span>';
-  h+=list.map(function(d){
-    var nonDef=d.statut==="appel"||d.statut==="cassation", rel=d.statut==="relaxe";
-    var badge=nonDef?'background:var(--chip);color:var(--contre)':(rel?'border:1px solid var(--line);color:var(--muted)':'background:var(--ink);color:var(--bg)');
-    return '<article class="card"><div class="row" style="align-items:flex-start"><div><div style="font-size:16px;font-weight:600">'+esc(d.personne)+'</div><div class="small muted">'+esc(d.parti)+(d.mandat?' · '+esc(d.mandat):'')+'</div></div>'+
-    '<span style="font-size:12px;font-weight:600;padding:5px 10px;border-radius:8px;'+badge+'">'+(STATUTS[d.statut]||esc(d.statut))+'</span></div>'+
-    '<div style="display:grid;grid-template-columns:6rem minmax(0,1fr);gap:6px 10px;font-size:13px"><span class="muted">Motif</span><span>'+esc(d.motif)+'</span><span class="muted">Décision</span><span>'+fdate(d.date)+(d.juridiction?' · '+esc(d.juridiction):'')+'</span>'+(d.peine?'<span class="muted">Peine</span><span>'+esc(d.peine)+'</span>':'')+'</div>'+
-    (nonDef?'<p class="note" style="margin:0;background:var(--bg);border-radius:8px;padding:8px 10px">Décision non définitive : la personne reste présumée innocente.</p>':'')+
-    (d.source_url?'<a href="'+esc(d.source_url)+'" target="_blank" rel="noopener" style="font-weight:600;text-decoration:none;font-size:14px">'+esc(d.source_label||"Voir la source")+' ↗</a>':'')+
-    (d.verifie_le?'<span class="note">Vérifié le '+fdate(d.verifie_le)+'</span>':'')+'</article>';
-  }).join("");
-  h+='<p class="note">Une erreur ? Utilisez le bouton de signalement en bas à droite pour demander une correction.</p>';
-  return h;
-}
-
-// ----- À venir -----
-var up={tab:"odj"};
+var upTab="odj";
 function viewUpcoming(){
-  var A=DATA.agenda||[], Pt=DATA.petitions||[];
-  var h=header("À venir")+'<div class="seg"><button data-act="uptab" data-v="odj" aria-pressed="'+(up.tab==="odj")+'">Prochaines séances</button><button data-act="uptab" data-v="pet" aria-pressed="'+(up.tab==="pet")+'">Pétitions</button></div>';
-  if(up.tab==="odj"){
-    h+='<p class="muted small" style="margin:0">Ordre du jour des séances publiques de l\'Assemblée nationale pour les trois prochaines semaines. Il peut changer jusqu\'au dernier moment.</p>';
-    if(!A.length)return h+'<div class="card"><p class="muted" style="margin:0">L\'ordre du jour sera affiché après la prochaine mise à jour automatique.</p></div>';
-    var lastDay="";
-    A.forEach(function(s){
-      var day=fdate(s.iso,true);
-      if(day!==lastDay){h+='<h2>'+day.charAt(0).toUpperCase()+day.slice(1)+'</h2>';lastDay=day;}
-      h+='<div class="card"><span class="small muted">Séance de '+new Date(s.iso).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+'</span>'+
-      s.items.map(function(it){return '<div style="display:flex;gap:10px;align-items:flex-start"><span style="flex:none;margin-top:7px;width:8px;height:8px;border-radius:4px;background:'+(it.vote?'var(--accent)':'var(--line)')+'"></span><span>'+esc(it.t)+(it.vote?' <span class="tag" style="margin-left:4px">Vote prévu</span>':'')+'</span></div>';}).join("")+'</div>';
-    });
-    h+='<a class="linkbtn" href="https://www.assemblee-nationale.fr/dyn/agenda" target="_blank" rel="noopener">'+ic('cal',20)+' Agenda complet sur le site de l\'Assemblée</a>';
-    return h;
+  var odj=upTab==="odj",h=head("À venir","",["plus","Plus"])+'<div class="seg"><button data-act="uptab" data-v="odj" aria-pressed="'+odj+'">Séances</button><button data-act="uptab" data-v="pet" aria-pressed="'+!odj+'">Pétitions</button></div>';
+  if(odj){
+    var A=nextSessions(),last="";
+    A.forEach(function(s){var day=fdate(s.iso,true);if(day!==last){last=day;h+='<h2 class="sec">'+up1(day)+'</h2>';}
+      h+='<div class="card"><span class="small muted">'+new Date(s.iso).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+'</span><div class="hl">'+s.items.map(function(it){return '<div style="padding:6px 0">'+esc(it.t)+(it.vote?' <span class="tag">Vote prévu</span>':'')+'</div>';}).join("")+'</div></div>';});
+    if(!A.length)h+=empty("Aucune séance annoncée pour l'instant.");
+    return h+'<p class="note">Cet ordre du jour peut changer jusqu\'au dernier moment.</p>'+linkCard("cal","Agenda complet","Site de l'Assemblée","https://www.assemblee-nationale.fr/dyn/agenda",true);
   }
-  h+='<p class="muted small" style="margin:0">Pétitions ouvertes à la signature sur le site officiel de l\'Assemblée, les plus signées d\'abord. À 100 000 signatures, la commission compétente désigne un rapporteur ; à 500 000 signatures venant d\'au moins 30 départements, un débat en séance peut être organisé.</p>';
-  if(!Pt.length)return h+'<div class="card"><p class="muted" style="margin:0">Les pétitions seront affichées après la prochaine mise à jour automatique.</p></div><a class="linkbtn" href="https://petitions.assemblee-nationale.fr/" target="_blank" rel="noopener">'+ic('pen',20)+' Plateforme des pétitions de l\'Assemblée</a>';
-  h+=Pt.map(function(p){
-    var w=p.n!=null?Math.min(100,p.n/100000*100):null;
-    return '<article class="card"><div class="row"><span class="tag">'+esc(p.cat)+'</span>'+(p.end?'<span class="small muted">Jusqu\'au '+fdate(p.end)+'</span>':'')+'</div>'+
-    '<h2 style="font-size:16px;font-family:var(--body);line-height:1.35">'+esc(p.t)+'</h2>'+
-    (w!=null?'<div class="bar thin" role="img" aria-label="'+p.n+' signatures sur 100 000"><i class="p" style="width:'+w.toFixed(1)+'%"></i></div><span class="small muted"><b style="color:var(--ink)">'+nf(p.n)+'</b> signature'+(p.n>1?'s':'')+' · seuil de 100 000</span>':'')+
-    '<a href="'+esc(p.u)+'" target="_blank" rel="noopener" style="font-weight:600;text-decoration:none;font-size:14px">Lire et signer sur le site de l\'Assemblée ↗</a></article>';
-  }).join("");
-  return h;
-}
-function viewLearn(){
-  return header("Comprendre")+'<div class="empty"><div class="ic">'+ic('hemi',40)+'</div><h2 style="font-size:22px">En construction</h2><p class="muted" style="margin:0;max-width:40ch">Bientôt ici : comment fonctionnent nos institutions, et un espace pour poser vos questions d\'histoire.</p></div>';
+  h+='<p class="muted">Au-delà de 100 000 signatures, une pétition est mise en ligne sur le site de l\'Assemblée. Au-delà de 500 000, venues d\'au moins 30 départements ou collectivités d\'outre-mer, un débat en séance devient possible.</p>';
+  h+=DATA.petitions.map(function(p){var has=p.n!=null;return '<a class="card" href="'+url(p.u)+'" target="_blank" rel="noopener"><span class="row"><span class="tag">'+esc(p.cat)+'</span>'+(p.end?'<span class="small muted">Jusqu\'au '+fdate(p.end)+'</span>':'')+'</span><span class="title">'+esc(p.t)+'</span>'+(has?'<div class="bar"><i class="p" style="width:'+Math.min(100,p.n/1000).toFixed(1)+'%"></i></div><span class="small muted">'+pl(p.n,"signature")+' sur 100 000</span>':'')+'</a>';}).join("")||empty("La liste des pétitions n'est pas disponible ici pour le moment.");
+  return h+linkCard("pen","Toutes les pétitions","Site de l'Assemblée","https://petitions.assemblee-nationale.fr/",true);
 }
 
-var TABS=[["aujourdhui","Aujourd'hui","home"],["votes","Votes","ballot"],["avenir","À venir","cal"],["actus","Actus","news"],["justice","Justice","scale"],["comprendre","Comprendre","book"]];
+// ---------- comprendre ----------
+// Chaque définition a été vérifiée le 26 décembre 2026 sur la page officielle indiquée.
+var AN_F="https://www.assemblee-nationale.fr/dyn/synthese/fonctionnement-assemblee-nationale/";
+var SRC={
+ proc:["Assemblée nationale, la procédure législative",AN_F+"travail-legislatif/la-procedure-legislative"],
+ amdt:["Assemblée nationale, le droit d'amendement",AN_F+"travail-legislatif/l-exercice-du-droit-d-amendement"],
+ vote:["Assemblée nationale, les votes",AN_F+"travail-legislatif/les-votes-a-l-assemblee-nationale"],
+ resp:["Assemblée nationale, la responsabilité du gouvernement",AN_F+"evaluation-politiques-publiques-controle-gouvernement/la-mise-en-cause-de-la-responsabilite-du-gouvernement"],
+ cons:["Constitution, articles 10, 45 et 61","https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"],
+ regl:["Règlement de l'Assemblée, article 91","https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.pdf"],
+ euro:["Parlement européen, bureau de Paris","https://paris.europarl.europa.eu/home/pagecontent/grid/main/actualites/trombinoscope.html"],
+ eur2:["Parlement européen, les députés","https://www.europarl.europa.eu/about-parliament/en/organisation-and-rules/organisation/members"],
+ peti:["Assemblée nationale, le parcours d'une pétition","https://petitions.assemblee-nationale.fr/pages/parcours_petition?format=html&locale=fr"]
+};
+function flow(a){return '<ol class="flow">'+a.map(function(x){return '<li'+(x[2]?' class="'+x[2]+'"':'')+'><b>'+x[0]+'</b>'+(x[1]?'<span>'+x[1]+'</span>':'')+'</li>';}).join("")+'</ol>';}
+function fork(a,b){return '<div class="fork"><div><b>'+a[0]+'</b><span>'+a[1]+'</span></div><div><b>'+b[0]+'</b><span>'+b[1]+'</span></div></div>';}
+function dots(n,c){return '<span class="dots">'+Array(n+1).join('<i style="background:var(--'+c+')"></i>')+'</span>';}
+var WORDS=[
+ ["loi","Projet ou proposition de loi ?","La différence, c'est l'auteur. Un projet de loi vient du Premier ministre. Une proposition de loi vient d'un ou de plusieurs députés ou sénateurs.",function(){return fork(["Gouvernement","dépose un projet de loi"],["Député ou sénateur","dépose une proposition de loi"]);},["proc"]],
+ ["navette","Navette parlementaire","L'Assemblée et le Sénat examinent le texte tour à tour, jusqu'à voter exactement la même version. En cas de désaccord persistant, le gouvernement peut demander à l'Assemblée de trancher.",function(){return flow([["Dépôt du texte"],["Commission","Un petit groupe de parlementaires l'étudie et le modifie"],["Séance publique","Débat, amendements, puis vote sur l'ensemble"],["L'autre chambre","Mêmes étapes, et retour si le texte a changé"],["Commission mixte paritaire","Seulement si les deux chambres ne sont pas d'accord","opt"],["Conseil constitutionnel","S'il est saisi : un mois pour vérifier la loi","opt"],["Promulgation","Le président signe la loi dans les 15 jours","end"]])+'<p class="note">En pointillés : les étapes qui n\'ont pas toujours lieu.</p>';},["proc","cons"]],
+ ["cmp","Commission mixte paritaire","Un groupe de parlementaires des deux chambres, chargé de trouver un texte commun. Elle peut être réunie après deux lectures dans chaque chambre, ou une seule en procédure accélérée.",function(){return '<div class="fork"><div><b>7 députés</b>'+dots(7,"link")+'</div><div><b>7 sénateurs</b>'+dots(7,"prim")+'</div></div>';},["proc","cons"]],
+ ["amendement","Amendement","Une modification proposée à un texte : ajouter, changer ou supprimer un passage. Les parlementaires et le gouvernement peuvent en déposer. Les amendements sont votés avant l'ensemble du texte.",null,["amdt","proc"]],
+ ["ensemble","Vote sur l'ensemble","Le vote d'une chambre sur le texte entier, tel que les amendements adoptés l'ont modifié. C'est celui que Civitas met en avant.",function(){return flow([["Les amendements"],["Les articles, un par un"],["L'ensemble du texte","Le vote qui compte le plus","end"]]);},["proc","vote"]],
+ ["censure","Motion de censure","Le moyen pour les députés de renverser le gouvernement. Elle doit être signée par un dixième des députés, et le vote a lieu au moins 48 heures après son dépôt. Seules les voix pour sont comptées.",function(){return hemi([["p",289]],577,"289 sièges sur 577, la majorité absolue")+'<p class="small" style="text-align:center">Il faut 289 voix sur 577 quand tous les sièges sont occupés. Le seuil baisse un peu si des sièges sont vides.</p>'+fork(["Adoptée","Le gouvernement démissionne"],["Rejetée","Le gouvernement reste"]);},["resp"]],
+ ["493","49.3","L'article 49, alinéa 3, de la Constitution. Le Premier ministre engage la responsabilité du gouvernement sur un texte : le débat s'arrête et le texte passe sans vote, sauf si le gouvernement est renversé. Possible sans limite sur le budget et la Sécurité sociale, et sur un seul autre texte par session.",function(){return flow([["Le gouvernement déclenche le 49.3"],["24 heures","pour déposer une motion de censure"]])+fork(["Pas de motion, ou motion rejetée","Le texte est adopté"],["Motion adoptée","Texte rejeté, gouvernement renversé"]);},["resp"]],
+ ["rejet","Motion de rejet préalable","Un vote pour écarter un texte avant même d'examiner ses articles. Son but : faire reconnaître que le texte est contraire à la Constitution, ou qu'il n'y a pas lieu d'en débattre.",function(){return fork(["Adoptée","Le texte est rejeté"],["Rejetée","L'examen continue"]);},["regl","proc"]],
+ ["scrutin","Scrutin public","Un vote dont le détail est publié, député par député. La plupart des votes se font à main levée, sans trace de qui a voté quoi : ils n'apparaissent pas dans Civitas.",function(){return fork(["Main levée","Rien n'est enregistré"],["Scrutin public","Chaque vote est publié"]);},["vote","proc"]],
+ ["europe-parlement","Parlement européen","720 députés élus pour cinq ans dans les 27 pays de l'Union, dont 81 en France. Il décide des lois européennes avec le Conseil, qui réunit les gouvernements.",function(){return hemi([["p",81]],720,"81 sièges français sur 720")+'<p class="small" style="text-align:center">En bleu, les 81 élus français. Dans la vraie salle, ils siègent par groupe politique et non par pays.</p>';},["euro","eur2"]],
+ ["petition","Pétition à l'Assemblée","Chaque pétition recevable est envoyée à une commission. Un député rapporteur l'étudie, puis la commission la classe ou l'examine.",function(){return flow([["100 000 signatures","La pétition est mise en ligne sur le site de l'Assemblée"],["500 000 signatures","venues d'au moins 30 départements ou collectivités d'outre-mer : un débat en séance devient possible, mais pas automatique","end"]]);},["peti"]]
+];
+function viewLearn(){return head("Comprendre","Touchez un mot pour l'ouvrir",["plus","Plus"])+WORDS.map(function(w){return '<details class="card"><summary>'+w[1]+ic("chev")+'</summary><div class="def"><p>'+w[2]+'</p>'+(w[3]?w[3]():'')+'<p class="note">Source : '+w[4].map(function(k){return '<a href="'+esc(SRC[k][1])+'" target="_blank" rel="noopener">'+SRC[k][0]+' ↗</a>';}).join(" ; ")+'</p></div></details>';}).join("")+'<p class="note">Définitions vérifiées le 26 décembre 2026.</p>';}
+
+// ---------- justice ----------
+var JUSTICE={decisions:[]},jst={q:"",parti:"",cat:"",statut:"",de:2000,n:20,sel:null};
+var STATUTS={definitive:"Définitive",appel:"En appel",cassation:"Pourvoi en cassation",relaxe:"Relaxe",inconnu:"Recours non précisé"};
+// Colonnes de la frise : même ordre que le graphique de casier-politique.fr
+var COLS=[["PCF",/^Parti communiste français/,"#D8232A"],["LFI",/France insoumise/,"#8A3FFC"],["Écolos",/Écologistes|Verts/,"#2F9E44"],["PS",/^Parti socialiste/,"#E8608F"],["Centre",/^(Mouvement démocrate|Union pour la démocratie|Renaissance|Union des démocrates et ind|Horizons|Les Centristes)/,"#E8912D"],["LR",/^Les Républicains/,"#3B5BDB"],["RN",/^Rassemblement national/,"#8B5A2B"],["Autres",/./,"#8C8BA3"]];
+function col(d){for(var i=0;i<COLS.length;i++)if(COLS[i][1].test(d.parti))return i;return COLS.length-1;}
+function yr(d){return +String(d.date).slice(0,4);}
+function jdate(s){s=String(s);return /-01-01$/.test(s)?s.slice(0,4):new Date(s+"T12:00:00").toLocaleDateString("fr-FR",/-01$/.test(s)?{month:"long",year:"numeric"}:{day:"numeric",month:"long",year:"numeric"});}
+function jlist(){
+  var q=norm(jst.q);
+  return (JUSTICE.decisions||[]).map(function(d,i){d.i=i;return d;}).filter(function(d){return yr(d)>=jst.de&&(jst.parti===""||col(d)===+jst.parti)&&(!jst.cat||(d.categories||[]).indexOf(jst.cat)>=0)&&(!jst.statut||d.statut===jst.statut)&&(!q||norm([d.personne,d.parti,d.motif,d.affaire].join(" ")).indexOf(q)>=0);});
+}
+// Un rond par fiche : la hauteur donne l'année, la taille la durée de prison. Les ronds se poussent sans se recouvrir.
+// Toutes les colonnes tiennent toujours dans l'écran : aucun parti ne doit être caché.
+function frise(list){
+  var room=Math.max(280,app.clientWidth-36),small=room<560,y1=new Date().getFullYear(),y0=jst.de,n=y1-y0+1;
+  var step=n>16?(small?44:26):n>7?52:80,cs=COLS.map(function(c,i){return {n:c[0],c:c[2],p:[],w:0};});
+  list.slice().sort(function(a,b){return (b.mois||0)-(a.mois||0);}).forEach(function(d){
+    var c=cs[col(d)],r=4.5+Math.min(7.5,Math.sqrt(d.mois||0)),yc=(y1-yr(d)+.5)*step,best=null,m=Math.max(0,step/2-r-1);
+    for(var x=0;!best;x=x>0?-x:-x+2)[0,-m,m,-m/2,m/2].some(function(dy){
+      if(c.p.some(function(o){return Math.hypot(o.x-x,o.y-yc-dy)<o.r+r+1;}))return false;best={x:x,y:yc+dy,r:r,d:d};return true;});
+    c.p.push(best);c.w=Math.max(c.w,Math.abs(best.x)+r);
+  });
+  cs=cs.filter(function(c){return c.p.length;});
+  var W=360,fs=12,X,i;
+  for(i=0;i<4;i++){X=fs*2.7;cs.forEach(function(c){var h=Math.max(c.w+4,c.n.length*fs*.31+3);c.x=X+h;X+=2*h;});W=Math.max(X,room);fs=Math.max(12,11*W/room);}
+  var top=fs*2,H=top+n*step+4,sh=(W-X)/2,s="",ax=' class="ax" style="font-size:'+fs.toFixed(1)+'px';
+  for(var y=y1;y>=y0;y--){var yy=top+(y1-y+.5)*step;if(y%5===0||n<=7)s+='<text x="0" y="'+(yy+fs*.35)+'"'+ax+'">'+y+'</text><line x1="'+fs*2.6+'" x2="'+W+'" y1="'+yy+'" y2="'+yy+'" stroke="var(--line)"/>';}
+  cs.forEach(function(c){s+='<text x="'+(c.x+sh)+'" y="'+fs+'" text-anchor="middle"'+ax+';fill:var(--ink)">'+c.n+'</text>';c.p.forEach(function(o){s+='<circle data-id="'+o.d.i+'" cx="'+(c.x+sh+o.x).toFixed(1)+'" cy="'+(top+o.y).toFixed(1)+'" r="'+o.r.toFixed(1)+'" fill="'+c.c+'"'+(jst.sel===o.d.i?' stroke="var(--ink)" stroke-width="4"':'')+'><title>'+esc(o.d.personne+", "+yr(o.d))+'</title></circle>';});});
+  return '<div class="frise"><svg data-act="jsel" viewBox="0 0 '+W.toFixed(0)+' '+H.toFixed(0)+'" role="img" aria-label="'+list.length+' condamnations par année et par parti ; le détail est dans la liste sous le graphique">'+s+'</svg></div>';
+}
+function jcard(d){
+  var fin=d.statut==="definitive",rel=d.statut==="relaxe";
+  return '<article class="card"><div class="row"><h3>'+esc(d.personne)+'</h3><span class="tag">'+esc(STATUTS[d.statut]||d.statut)+'</span></div><p class="small muted">'+esc(d.parti)+(d.mandat?" · "+esc(d.mandat):"")+'</p><p>'+esc(up1(d.motif))+'</p><p class="small">'+jdate(d.date)+(d.juridiction?" · "+esc(d.juridiction):"")+(d.peine?"<br>"+esc(up1(d.peine)):"")+'</p>'+
+   (fin||rel?'':'<p class="note">'+(d.statut==="inconnu"?"On ne sait pas si un recours est en cours ou possible. Si c'est le cas, la personne reste présumée innocente.":"Décision non définitive : la personne reste présumée innocente.")+'</p>')+
+   (d.source_url?'<a class="textbtn" href="'+url(d.source_url)+'" target="_blank" rel="noopener">'+esc(d.source_label||"Voir la source")+' ↗</a>':'')+(d.verifie_le?'<span class="note">Vérifié à la main le '+jdate(d.verifie_le)+'</span>':'')+'</article>';
+}
+function sel(id,label,opts,val){return '<label class="small" for="'+id+'">'+label+'<select id="'+id+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(String(o[0])===String(val)?" selected":"")+'>'+esc(o[1])+'</option>';}).join("")+'</select></label>';}
+function viewJustice(){
+  var D=JUSTICE.decisions||[],S=JUSTICE.source,h=head("Justice","Condamnations de personnalités politiques depuis 2000",["plus","Plus"]);
+  if(!D.length)return h+empty("Aucune décision disponible pour le moment.")+linkCard("scale","casier-politique.fr","","https://casier-politique.fr/",true);
+  var L=jlist(),cats=[],s=L.filter(function(d){return d.i===jst.sel;})[0],yn=new Date().getFullYear();
+  D.forEach(function(d){(d.categories||[]).forEach(function(c){if(cats.indexOf(c)<0)cats.push(c);});});cats.sort();
+  h+=searchBox("jq","Nom, parti, infraction",jst.q)+'<div class="filters">'+
+   sel("jparti","Parti",[["","Tous"]].concat(COLS.map(function(c,i){return [i,c[0]];})),jst.parti)+
+   sel("jcat","Infraction",[["","Toutes"]].concat(cats.map(function(c){return [c,c];})),jst.cat)+
+   sel("jstatut","Recours",[["","Tous"]].concat(["definitive","inconnu","appel","cassation"].map(function(k){return [k,STATUTS[k]];})),jst.statut)+
+   sel("jde","Période",[[2000,"Depuis 2000"],[2010,"Depuis 2010"],[2020,"Depuis 2020"],[yn-1,"Depuis "+(yn-1)]],jst.de)+'</div>';
+  h+='<section class="card"><h2>'+pl(L.length,"condamnation")+'</h2>'+(L.length?'<p class="small muted">Touchez un rond pour ouvrir la fiche. Plus il est gros, plus la peine de prison est longue, sursis compris.</p>'+frise(L):'<p class="muted">Rien ne correspond à ces filtres.</p>')+'</section>';
+  h+='<div id="jfiche" aria-live="polite">'+(s?jcard(s):'')+'</div>';
+  h+='<details class="card"><summary>À savoir avant de comparer'+ic("chev")+'</summary><div class="def"><p>Ce graphique ne classe pas les partis. Un grand parti ancien, avec beaucoup d\'élus, a forcément plus de condamnations qu\'un petit parti récent.</p>'+
+   (S?'<p>'+S.gardees+' fiches sur '+S.total+' sont reprises. Civitas a écarté les plus anciennes, celles qui ne sont pas pénales et celles où une relaxe, une annulation ou une amnistie est évoquée. Ce tri automatique ne touche pas tous les partis de la même façon.</p>':'')+
+   '<p>« Centre » réunit MoDem, Renaissance, UDF, UDI, Horizons et Les Centristes. Les Républicains comprennent le RPR et l\'UMP ; le Rassemblement national comprend le Front national.</p></div></details>';
+  h+=sec("Les fiches")+L.slice(0,jst.n).map(jcard).join("")+(L.length>jst.n?'<button class="btn" data-act="jmore">Voir '+Math.min(20,L.length-jst.n)+' fiches de plus</button>':'');
+  if(S)h+='<p class="note">Données : <a href="'+url(S.url)+'" target="_blank" rel="noopener">'+esc(S.nom)+'</a>, '+esc(S.auteur)+', licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener">'+esc(S.licence)+'</a>, sélectionnées et simplifiées par Civitas. Elles sont extraites automatiquement de Wikipédia et peuvent contenir des erreurs. Mise à jour : '+jdate(S.maj)+'.</p>';
+  return h+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler une erreur</span></button>';
+}
+function viewMore(){
+  var dark=theme()==="dark";
+  return head("Plus")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
+   sec("Réglages")+'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button><button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
+   '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Civitas n\'est lié à aucun parti ni à aucune institution.</p>';
+}
+
+// ---------- navigation ----------
+var TABS=[["aujourdhui","Accueil","home"],["votes","Votes","ballot"],null,["actus","Actus","news"],["plus","Plus","more"]];
+var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,justice:viewJustice,comprendre:viewLearn,plus:viewMore,aujourdhui:viewHome};
+function hash(){return (location.hash||"").slice(1)||"aujourdhui";}
 function route(){
-  var h=(location.hash||"").replace("#","")||"aujourdhui",html,cur=h;
-  if(h.indexOf("vote-")===0){html=viewVote(h.slice(5));cur="votes";}
-  else if(h==="votes")html=viewVotes();
-  else if(h==="actus")html=viewNews();
-  else if(h==="avenir")html=viewUpcoming();
-  else if(h==="depute"){html=viewDepute();cur="aujourdhui";}
-  else if(h==="justice")html=viewJustice();
-  else if(h==="comprendre")html=viewLearn();
-  else{html=viewToday();cur="aujourdhui";}
-  app.innerHTML=html;
-  document.getElementById("tabs").innerHTML=TABS.map(function(t){return '<a href="#'+t[0]+'"'+(t[0]===cur?' aria-current="page"':'')+'>'+ic(t[2])+t[1]+'</a>';}).join("");
-  var q=document.getElementById("q");
-  if(q)q.addEventListener("input",function(){st.q=q.value;var pos=q.selectionStart;route();var nq=document.getElementById("q");nq.focus();try{nq.setSelectionRange(pos,pos);}catch(e){}});
-  var ds=document.getElementById("depSel");
-  if(ds)ds.addEventListener("change",function(){depState.dep=ds.value;depState.q="";route();});
-  var dq=document.getElementById("depq");
-  if(dq)dq.addEventListener("input",function(){depState.q=dq.value;var pos=dq.selectionStart;route();var n=document.getElementById("depq");n.focus();try{n.setSelectionRange(pos,pos);}catch(e){}});
-  var jq=document.getElementById("jq");
-  if(jq)jq.addEventListener("input",function(){jst.q=jq.value;var pos=jq.selectionStart;route();var n=document.getElementById("jq");n.focus();try{n.setSelectionRange(pos,pos);}catch(e){}});
+  closeClip();
+  if(!loaded)return;
+  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/avenir|justice|comprendre|depute/.test(h)?"plus":h;
+  if(h==="europe"){st.inst="EU";st.cat="Tous";st.q="";history.replaceState(null,"","#votes");h=cur="votes";}
+  if(h!=="votes"&&!VIEWS[h]&&h.indexOf("vote-"))h=cur="aujourdhui";
+  app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):VIEWS[h]();
+  $("tabs").innerHTML=TABS.map(function(t){return t?'<a href="#'+t[0]+'"'+(t[0]===cur?' aria-current="page"':'')+'>'+ic(t[2])+t[1]+'</a>':'<button data-act="flash" aria-label="Voir l\'essentiel en 1 minute">'+ic("play",30)+'</button>';}).join("");
+  field("q",st,"q");field("depq",dst,"q");field("jq",jst,"q");
+  [["jparti","parti"],["jcat","cat"],["jstatut","statut"],["jde","de"]].forEach(function(x){var e=$(x[0]);if(e)e.addEventListener("change",function(){jst[x[1]]=x[1]==="de"?+e.value:e.value;jst.sel=null;jst.n=20;route();$(x[0]).focus();});});
+  var s=$("depSel");if(s)s.addEventListener("change",function(){dst.dep=s.value;dst.q="";route();});
 }
-var lastList="#aujourdhui";
-window.addEventListener("hashchange",function(){if((location.hash||"").indexOf("#vote-")!==0)lastList=location.hash||"#aujourdhui";route();window.scrollTo(0,0);});
-
-app.addEventListener("click",function(e){
-  var b=e.target.closest("[data-act],[data-vote]");if(!b)return;
-  if(b.dataset.vote){location.hash="vote-"+b.dataset.vote;return;}
-  var a=b.dataset.act;
-  if(a==="theme"){var nt=theme()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",nt);store("civitas-theme",nt);route();}
-  else if(a==="brief"){st.open[b.dataset.id]=!st.open[b.dataset.id];route();}
-  else if(a==="inst"){st.inst=b.dataset.v;st.cat="Tous";route();}
-  else if(a==="cat"){st.cat=b.dataset.v;route();}
-  else if(a==="eu"){st.inst="EU";st.cat="Tous";}
-  else if(a==="myvote"){store("civitas-vote-"+b.dataset.id,b.dataset.v);route();}
-  else if(a==="back"){location.hash=lastList.replace("#","")||"aujourdhui";}
-  else if(a==="jmode"){jst.mode=b.dataset.v;route();}
-  else if(a==="jfilter"){jst.filter=b.dataset.v;route();}
-  else if(a==="uptab"){up.tab=b.dataset.v;route();}
-  else if(a==="deppick"){store("civitas-depute",b.dataset.id);depState.choosing=false;route();window.scrollTo(0,0);}
-  else if(a==="depchange"){depState.choosing=true;route();}
+// Un champ de recherche redessine la liste sans perdre le curseur
+function field(id,o,k){var e=$(id);if(e)e.addEventListener("input",function(){var p=e.selectionStart;o[k]=e.value;route();var n=$(id);n.focus();try{n.setSelectionRange(p,p);}catch(x){}});}
+var trail=[hash()],pos={};
+window.addEventListener("scroll",function(){pos[trail[trail.length-1]]=window.scrollY;},{passive:true});
+window.addEventListener("hashchange",function(){
+  var h=hash(),i=trail.length-2,isBack=trail[i]===h;closeFlash(true);
+  if(isBack)trail.pop();else trail.push(h);
+  var y=isBack?pos[h]||0:0;if(h!=="depute")dst.choosing=false;route();window.scrollTo(0,y);
+});
+// ---------- vidéo à partager ----------
+// Tout se fabrique sur l'appareil : on dessine l'animation et le navigateur l'enregistre. Rien n'est envoyé.
+var CLIP={W:1080,H:1920,DUR:9},clip=null;
+function ease(t){t=Math.max(0,Math.min(1,t));return 1-Math.pow(1-t,3);}
+function clipInfo(v){
+  var p=parts(v),an=v.inst==="AN",cen=isCensure(v),who=an?"Les députés":"Les eurodéputés",w=resWord(v),ok=w!=="Autre issue";
+  // Le titre reste l'intitulé officiel : on retire seulement l'étape de procédure entre parenthèses.
+  var law=p.t.replace(/\s*\((texte de la commission|première lecture|deuxième lecture|nouvelle lecture|lecture définitive)[^)]*\)\s*$/i,"");
+  // Un amendement ou une motion n'est pas la loi : c'est lui qu'on écrit en grand, la loi vient en dessous.
+  var part=an&&!cen&&!/^(Vote sur l.ensemble|Assemblée nationale)/.test(p.k);
+  return {who:who,pts:seatPts(seats(v)),cen:cen&&v.maj,hook:"Qu'ont voté "+who.charAt(0).toLowerCase()+who.slice(1)+" ?",
+   res:cen?"Motion de censure "+w.toLowerCase():ok?who+" ont "+(v.res?"adopté":"rejeté"):"Vote sans adoption ni rejet",
+   main:cen?(v.res?"Le gouvernement doit démissionner":"Le gouvernement reste en place"):part?p.k:law,
+   sub:part?"Sur le texte : "+law:/^Vote sur l.ensemble/.test(p.k)?p.k:"",
+   top:(an?"Assemblée nationale":"Parlement européen")+" · "+new Date(v.date+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"}),
+   src:an?"Source : Assemblée nationale, scrutin n° "+v.n:"Source : Parlement européen"};
+}
+function wrap(x,text,w){var L=[],l="";text.split(/\s+/).forEach(function(m){var n=l?l+" "+m:m;if(l&&x.measureText(n).width>w){L.push(l);l=m;}else l=n;});if(l)L.push(l);return L;}
+function fit(x,text,w,max,sizes,weight){var L;for(var i=0;i<sizes.length;i++){x.font=weight+" "+sizes[i]+"px Nunito,system-ui,sans-serif";L=wrap(x,text,w);if(L.length<=max)return {l:L,s:sizes[i]};}
+  L=L.slice(0,max);L[max-1]=L[max-1].replace(/\s*\S+$/,"")+"…";return {l:L,s:sizes[sizes.length-1]};}
+function drawClip(x,v,I,t){
+  var W=CLIP.W,mid=W/2,P="#82AEFF",C="#F3A25F",A="#CFCDF2",R="rgba(255,255,255,.17)";
+  function txt(s,y,size,color,weight,xx){x.font=(weight||800)+" "+size+"px Nunito,system-ui,sans-serif";x.fillStyle=color;x.fillText(s,xx===undefined?mid:xx,y);}
+  x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.textAlign="center";x.textBaseline="alphabetic";
+  x.fillStyle="#29266B";x.fillRect(0,0,W,CLIP.H);
+  txt(I.top,262,36,"#CFCDF2");txt(I.hook,344,64,"#FFFFFF",900);
+  // Les pour et les contre avancent en même temps, puis les abstentions
+  var g=Math.max(0,Math.min(1,(t-.9)/3.3));g=g*g*(3-2*g);var np=Math.round(v.p*g),nc=Math.round(v.c*g),na=Math.round(v.a*g);
+  I.pts.forEach(function(p,q){
+    var c=q<v.p?(q<np?P:R):q<v.p+v.c?(q-v.p<nc?C:R):q<v.p+v.c+v.a?(q-v.p-v.c<na?A:R):R;
+    x.fillStyle=c;x.beginPath();x.arc(mid+430*p[1]*Math.cos(p[0]),826-430*p[1]*Math.sin(p[0]),I.pts.length>600?8.8:9.8,0,7);x.fill();});
+  var N=I.cen?[[nf(np),"voix pour",P,.3],[nf(v.maj),"voix nécessaires","#FFFFFF",.7]]:[[nf(np),"pour",P,.2],[nf(nc),"contre",C,.5],[nf(na),"abstention"+(v.a>1?"s":""),A,.8]];
+  N.forEach(function(n){txt(n[0],942,88,n[2],900,W*n[3]);txt(n[1],986,34,"#FFFFFF",800,W*n[3]);});
+  // Barre : part des votes, ou chemin vers le seuil pour une censure
+  var tot=I.cen?seats(v):v.p+v.c+v.a||1,X=90,bw=900;
+  x.save();x.beginPath();if(x.roundRect)x.roundRect(X,1020,bw,28,14);else x.rect(X,1020,bw,28);x.clip();
+  x.fillStyle=R;x.fillRect(X,1020,bw,28);x.fillStyle=P;x.fillRect(X,1020,bw*np/tot,28);
+  if(!I.cen){x.fillStyle=A;x.fillRect(X+bw*(v.p/tot),1020,bw*na/tot,28);x.fillStyle=C;x.fillRect(X+bw-bw*nc/tot,1020,bw*nc/tot,28);}
+  x.restore();if(I.cen){x.fillStyle="#FFFFFF";x.fillRect(X+bw*v.maj/tot-3,1008,6,52);}
+  // Le résultat, puis le texte concerné
+  var r=ease((t-4.6)/.45),k=ease((t-5.4)/.6),y=1232;
+  if(r>0){x.save();x.globalAlpha=r;x.translate(mid,1144);x.scale(1.25-.25*r,1.25-.25*r);var f=fit(x,I.res,860,1,[58,52,46],900),w=x.measureText(f.l[0]).width+90;
+    x.fillStyle="#FFFFFF";x.beginPath();if(x.roundRect)x.roundRect(-w/2,-54,w,108,54);else x.rect(-w/2,-54,w,108);x.fill();x.fillStyle="#1D1C3B";x.fillText(f.l[0],0,f.s*.34);x.restore();}
+  if(k>0){x.save();x.globalAlpha=k;x.translate(0,24*(1-k));
+    // On réduit les lettres jusqu'à ce que tout tienne au-dessus du nom de l'appli
+    var M,S,z=52;do{z-=2;M=fit(x,I.main,920,9,[z],900);S=I.sub?fit(x,I.sub,900,9,[Math.max(26,Math.round(z*.68))],800):{l:[],s:0};}while(z>30&&M.l.length*M.s*1.22+S.l.length*S.s*1.3>268);
+    x.font="900 "+M.s+"px Nunito,system-ui,sans-serif";x.fillStyle="#FFFFFF";M.l.forEach(function(l){x.fillText(l,mid,y+M.s*.8);y+=M.s*1.22;});y+=14;
+    x.font="800 "+S.s+"px Nunito,system-ui,sans-serif";x.fillStyle="#CFCDF2";S.l.forEach(function(l){x.fillText(l,mid,y+S.s*.8);y+=S.s*1.3;});I.end=y;x.restore();}
+  txt("Civitas",1590,52,"#FFFFFF",900);if(CFG.site)txt(CFG.site.replace(/^https?:\/\/|\/$/g,""),1634,30,"#CFCDF2");txt(I.src,1676,26,"#CFCDF2",700);
+}
+function clipMime(){if(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream)return "";return ["video/mp4;codecs=avc1.640028","video/mp4;codecs=avc1.4D0028","video/mp4","video/webm;codecs=vp9","video/webm"].filter(function(m){return MediaRecorder.isTypeSupported(m);})[0]||"";}
+function openClip(id){
+  var v=find(id);if(!v)return;closeClip();
+  var box=$("clip"),me=clip={v:v,I:clipInfo(v),from:document.activeElement};
+  box.hidden=false;app.inert=$("nav").inert=true;
+  box.innerHTML='<div class="panel"><div class="row"><h2>Partager ce vote</h2><button class="textbtn" data-act="clipclose">Fermer</button></div><div class="cv"><canvas width="'+CLIP.W+'" height="'+CLIP.H+'" role="img" aria-label="'+esc(me.I.res+". "+me.I.main+". "+me.I.sub)+'"></canvas></div><p class="small muted" id="clipMsg" role="status">La vidéo se prépare, une dizaine de secondes…</p><div class="acts" id="clipActs"></div></div>';
+  box.querySelector("button").focus();
+  var fonts=document.fonts?Promise.all([700,800,900].map(function(w){return document.fonts.load(w+" 40px Nunito");})).catch(function(){}):Promise.resolve();
+  Promise.race([fonts,new Promise(function(k){setTimeout(k,2500);})]).then(function(){if(clip===me)recordClip(me);});
+}
+function recordClip(me){
+  var cv=$("clip").querySelector("canvas"),x=cv.getContext("2d"),mime=clipMime(),bits=[],t0=null,rec=null;
+  drawClip(x,me.v,me.I,0);
+  function image(){drawClip(x,me.v,me.I,CLIP.DUR);cv.toBlob(function(b){if(clip===me)clipReady(me,b,"png");},"image/png");}
+  if(!mime)return image();
+  try{rec=new MediaRecorder(cv.captureStream(30),{mimeType:mime,videoBitsPerSecond:6e6});}catch(e){return image();}
+  me.stop=function(){me.off=true;cancelAnimationFrame(me.raf);if(rec.state!=="inactive")rec.stop();rec.stream.getTracks().forEach(function(k){k.stop();});};
+  rec.ondataavailable=function(e){if(e.data&&e.data.size)bits.push(e.data);};
+  rec.onerror=function(){if(!me.off){me.stop();image();}};
+  rec.onstop=function(){if(me.off||clip!==me)return;me.stop();var b=new Blob(bits,{type:mime.split(";")[0]});if(b.size)clipReady(me,b,/mp4/.test(mime)?"mp4":"webm");else image();};
+  rec.start();
+  me.raf=requestAnimationFrame(function tick(now){
+    if(me.off)return;if(t0===null)t0=now;var t=(now-t0)/1000;
+    drawClip(x,me.v,me.I,t);
+    if(t<CLIP.DUR)me.raf=requestAnimationFrame(tick);else rec.stop();
+  });
+}
+function clipReady(me,blob,ext){
+  me.done=true;me.url=URL.createObjectURL(blob);
+  me.file=new File([blob],"civitas-"+me.v.id+"."+ext,{type:blob.type});
+  var can=false;try{can=!!(navigator.canShare&&navigator.canShare({files:[me.file]}));}catch(e){}
+  $("clipMsg").textContent=ext==="png"?"Ce navigateur ne sait pas créer de vidéo. Voici une image à partager.":"Votre vidéo est prête. Elle n'a pas de son : ajoutez votre voix ou une musique en la publiant.";
+  $("clipActs").innerHTML=(can?'<button class="btn go" data-act="clipshare">Partager</button>':'')+'<a class="btn'+(can?'':' go')+'" href="'+me.url+'" download="'+esc(me.file.name)+'">Enregistrer</a>';
+  if(ext==="png")return;
+  var vd=document.createElement("video"),cv=$("clip").querySelector("canvas");
+  vd.muted=vd.loop=vd.autoplay=vd.playsInline=true;vd.setAttribute("aria-label",cv.getAttribute("aria-label"));
+  vd.oncanplay=function(){if(clip===me&&cv.parentNode)cv.replaceWith(vd);};vd.src=me.url;
+}
+function shareClip(){
+  var me=clip,I=me.I;
+  navigator.share({files:[me.file],text:I.res+(isCensure(me.v)?". ":" : ")+I.main+(I.sub?" ("+I.sub.charAt(0).toLowerCase()+I.sub.slice(1)+")":"")+(CFG.site?"\n"+CFG.site:"")}).catch(function(e){if(e.name!=="AbortError"&&clip===me)$("clipMsg").textContent="Le partage n'a pas marché. Enregistrez la vidéo, puis publiez-la.";});
+}
+function closeClip(){
+  var me=clip;if(!me)return;clip=null;if(me.stop&&!me.done)me.stop();if(me.url)URL.revokeObjectURL(me.url);
+  $("clip").hidden=true;$("clip").innerHTML="";app.inert=$("nav").inert=false;if(me.from&&me.from.isConnected)me.from.focus();
+}
+// Un onglet caché fige l'animation : on recommence au retour pour ne pas livrer une vidéo abîmée
+document.addEventListener("visibilitychange",function(){
+  if(!clip||clip.done)return;
+  if(document.hidden){if(clip.stop){clip.stop();clip.again=true;}}
+  else if(clip.again){clip.again=clip.off=false;recordClip(clip);}
 });
 
-// Signalement de bug : prépare un ticket sur GitHub (ou un e-mail si configuré)
-var sheet=document.getElementById("sheet"),msg=document.getElementById("bugMsg");
-document.getElementById("bugBtn").addEventListener("click",function(){sheet.hidden=false;msg.hidden=true;document.getElementById("bugText").focus();});
-document.getElementById("bugClose").addEventListener("click",function(){sheet.hidden=true;});
-sheet.addEventListener("click",function(e){if(e.target===sheet)sheet.hidden=true;});
-document.getElementById("bugForm").addEventListener("submit",function(e){
-  e.preventDefault();
-  var t=document.getElementById("bugText").value.trim();if(!t)return;
-  var body=t+"\n\n---\nÉcran : "+(location.hash||"#aujourdhui")+"\nAppareil : "+navigator.userAgent;
-  var html="";
-  if(CFG.github)html+='<a class="primary" target="_blank" rel="noopener" href="https://github.com/'+esc(CFG.github)+'/issues/new?title='+encodeURIComponent("Bug : "+t.slice(0,60))+'&body='+encodeURIComponent(body)+'">Envoyer sur GitHub</a> ';
-  if(CFG.email)html+='<span>ou écrivez à <b>'+esc(CFG.email)+'</b> en collant ce texte.</span>';
-  msg.innerHTML=html||"Merci ! Les signalements ne sont pas encore reliés.";msg.hidden=false;
-  try{navigator.clipboard.writeText(body).catch(function(){});}catch(err){}
+var ACT={
+ clip:function(b){openClip(b.dataset.id);},clipclose:function(){closeClip();},clipshare:function(){shareClip();},
+ theme:function(){var t=theme()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",t);store("civitas-theme",t);route();},
+ flash:openFlash,fclose:function(){closeFlash();},fnext:function(){go(1);},fprev:function(){go(-1);},
+ guess:function(b){fl.guess=b.dataset.v;drawFlash();},
+ inst:function(b){st.inst=b.dataset.v;st.cat="Tous";route();},cat:function(b){st.cat=b.dataset.v;route();},
+ all:function(){st.all=!st.all;route();window.scrollTo(0,0);},
+ myvote:function(b){store("civitas-vote-"+b.dataset.id,b.dataset.v);route();},
+ back:function(){if(trail.length>1)history.back();else location.hash="votes";},
+ uptab:function(b){upTab=b.dataset.v;route();},
+ deppick:function(b){store("civitas-depute",b.dataset.id);dst.choosing=false;route();window.scrollTo(0,0);},
+ depchange:function(){dst.choosing=true;route();window.scrollTo(0,0);},
+ jsel:function(b,e){
+  var best=null,dm=22;b.querySelectorAll("circle").forEach(function(c){var q=c.getBoundingClientRect(),d=Math.hypot(q.left+q.width/2-e.clientX,q.top+q.height/2-e.clientY);if(d<dm){dm=d;best=c;}});
+  if(!best)return;jst.sel=+best.dataset.id;route();$("jfiche").scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});},
+ jmore:function(){jst.n+=20;route();},
+ bug:function(){$("sheet").hidden=false;$("bugMsg").hidden=true;$("bugText").focus();}
+};
+document.addEventListener("click",function(e){var b=e.target.closest("[data-act]");if(b&&ACT[b.dataset.act])ACT[b.dataset.act](b,e);});
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape"){$("sheet").hidden=true;closeFlash();closeClip();}
+  if($("flash").hidden)return;
+  if(e.key==="ArrowRight")go(1);else if(e.key==="ArrowLeft")go(-1);
+});
+var tx=null,ty=0;
+$("flash").addEventListener("touchstart",function(e){tx=e.touches[0].clientX;ty=e.touches[0].clientY;},{passive:true});
+$("flash").addEventListener("touchend",function(e){if(tx===null)return;var dx=e.changedTouches[0].clientX-tx,dy=e.changedTouches[0].clientY-ty;tx=null;if(Math.abs(dx)>60&&Math.abs(dx)>2*Math.abs(dy))go(dx<0?1:-1);},{passive:true});
+
+// ---------- signalement ----------
+$("bugClose").addEventListener("click",function(){$("sheet").hidden=true;});
+$("clip").addEventListener("click",function(e){if(e.target===this)closeClip();});
+$("sheet").addEventListener("click",function(e){if(e.target===this)this.hidden=true;});
+$("bugForm").addEventListener("submit",function(e){
+  e.preventDefault();var t=$("bugText").value.trim();if(!t)return;
+  var body=t+"\n\n---\nÉcran : #"+hash()+"\nAppareil : "+navigator.userAgent,h="";
+  if(CFG.github)h+='<a class="btn go" target="_blank" rel="noopener" href="https://github.com/'+esc(CFG.github)+'/issues/new?title='+encodeURIComponent("Bug : "+t.slice(0,60))+'&body='+encodeURIComponent(body)+'">Envoyer sur GitHub</a>';
+  if(CFG.email)h+=' <span>ou écrivez à <b>'+esc(CFG.email)+'</b></span>';
+  $("bugMsg").innerHTML=h||"Les signalements ne sont pas encore reliés.";$("bugMsg").hidden=false;
 });
 
-// Chargement des données
-fetch("data/justice.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j){JUSTICE=j;if((location.hash||"")==="#justice")route();}}).catch(function(){});
-fetch("data/data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
- .then(function(d){DATA=d;DATA.an=d.an||[];DATA.eu=d.eu||[];DATA.news=d.news||[];DATA.agenda=d.agenda||[];DATA.petitions=d.petitions||[];route();})
- .catch(function(){app.innerHTML=header()+'<div class="card"><h2>Données indisponibles</h2><p class="muted" style="margin:0">Vérifiez votre connexion, puis rechargez la page.</p></div>';});
+// ---------- chargement ----------
+fetch("data/justice.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.decisions){JUSTICE=j;if(/^(justice|plus)$/.test(hash()))route();}}).catch(function(){});
+fetch("data/data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+  ["an","eu","news","agenda","petitions"].forEach(function(k){DATA[k]=d[k]||[];});DATA.updated=d.updated;loaded=true;route();
+}).catch(function(e){if(e)console.error(e);app.innerHTML='<h1>Données indisponibles</h1><p class="muted">Vérifiez votre connexion, puis rechargez la page.</p>';});
 
-// Appli installable + mise à jour : on prévient quand une nouvelle version est prête
+// Appli installable : on prévient quand une nouvelle version est prête
 if("serviceWorker" in navigator){
-  navigator.serviceWorker.register("sw.js").then(function(reg){
-    reg.addEventListener("updatefound",function(){var w=reg.installing;if(!w)return;w.addEventListener("statechange",function(){
-      if(w.state==="installed"&&navigator.serviceWorker.controller){
-        var b=document.createElement("div");b.className="banner";b.innerHTML='<span>Une nouvelle version de Civitas est disponible.</span><button class="primary" style="height:38px">Mettre à jour</button>';
-        b.querySelector("button").onclick=function(){w.postMessage("skipWaiting");};app.prepend(b);
-      }});});
-  }).catch(function(){});
-  var reloaded=false;navigator.serviceWorker.addEventListener("controllerchange",function(){if(!reloaded){reloaded=true;location.reload();}});
+  navigator.serviceWorker.register("sw.js").then(function(reg){reg.addEventListener("updatefound",function(){var w=reg.installing;if(w)w.addEventListener("statechange",function(){
+    if(w.state==="installed"&&navigator.serviceWorker.controller){var b=document.createElement("div");b.className="card";b.innerHTML='<span>Une nouvelle version de Civitas est prête.</span><button class="btn go">Mettre à jour</button>';b.querySelector("button").onclick=function(){w.postMessage("skipWaiting");};app.prepend(b);}
+  });});}).catch(function(){});
+  var re=false,had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",function(){if(had&&!re){re=true;location.reload();}});
 }
 })();
 </script>
