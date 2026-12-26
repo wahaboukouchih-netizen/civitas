@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T09:08:30.534Z",
+ "updated": "2026-12-26T11:12:35.024Z",
  "status": {
   "an": "ok",
   "eu": "ok",
   "news": "ok",
-  "agenda": "erreur",
+  "agenda": "ok",
   "petitions": "erreur"
  },
  "an": [
@@ -8554,6 +8554,38 @@
   {
    "id": "RUANR5L17S2027IDS31161",
    "iso": "2027-01-15T08:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31162",
+   "iso": "2027-01-15T14:00:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
+     "vote": false,
+     "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31163",
+   "iso": "2027-01-15T20:30:00.000Z",
    "items": [
     {
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, après engagement de la procédure accélérée, relatif à la lutte contre les ingérences étrangères dans la vie démocratique",
