@@ -31,6 +31,18 @@
   --bg:#13132A;--surface:#1F1F3D;--soft:#2B2B50;--ink:#F2F1FC;--muted:#B4B3D0;--line:#35355C;
   --link:#B9B4FF;--hero:#37338A;--hero-muted:#D6D4F6;
   --pour:#82AEFF;--contre:#F3A25F;--abst:#9A99B5;--rest:#45456C;--shadow:0 8px 24px rgba(0,0,0,.35);color-scheme:dark}
+/* Thèmes au choix. Bleu = pour et orange = contre restent les mêmes partout. */
+:root[data-pal="lagon"]{--bg:#ECF6F5;--surface:#FFFFFF;--soft:#D9ECEA;--ink:#0F2E30;--muted:#466062;--line:#CFE3E1;--prim:#C9F25E;--on-prim:#0F2E30;--link:#0A6A6E;--hero:#0D4A4E;--hero-muted:#C4E8E6;--hero-rest:#2B6B6F;--shadow:0 8px 24px rgba(13,74,78,.10)}
+@media (prefers-color-scheme:dark){:root[data-pal="lagon"]:not([data-theme="light"]){--bg:#0A1E20;--surface:#13302F;--soft:#1D4342;--ink:#E9F8F6;--muted:#A5C6C3;--line:#275250;--prim:#C9F25E;--on-prim:#0F2E30;--link:#7FE3DC;--hero:#0F5559;--hero-muted:#C9EFEC;--hero-rest:#34787B;--rest:#3B5E5D;--shadow:0 8px 24px rgba(0,0,0,.35)}}
+:root[data-pal="lagon"][data-theme="dark"]{--bg:#0A1E20;--surface:#13302F;--soft:#1D4342;--ink:#E9F8F6;--muted:#A5C6C3;--line:#275250;--prim:#C9F25E;--on-prim:#0F2E30;--link:#7FE3DC;--hero:#0F5559;--hero-muted:#C9EFEC;--hero-rest:#34787B;--rest:#3B5E5D;--shadow:0 8px 24px rgba(0,0,0,.35)}
+:root[data-pal="prune"]{--bg:#FAF2F8;--surface:#FFFFFF;--soft:#F2E1EE;--ink:#33142F;--muted:#6F5069;--line:#EAD6E5;--prim:#FFB0D2;--on-prim:#33142F;--link:#8A2A7E;--hero:#4E1D4A;--hero-muted:#F0CFE9;--hero-rest:#7A4675;--shadow:0 8px 24px rgba(78,29,74,.10)}
+@media (prefers-color-scheme:dark){:root[data-pal="prune"]:not([data-theme="light"]){--bg:#1D0E1C;--surface:#30192E;--soft:#452742;--ink:#FBEFF8;--muted:#CDAFC8;--line:#543250;--prim:#FFB0D2;--on-prim:#33142F;--link:#FFA8E6;--hero:#64285F;--hero-muted:#F6DAF1;--hero-rest:#8C5386;--rest:#5C4059;--shadow:0 8px 24px rgba(0,0,0,.35)}}
+:root[data-pal="prune"][data-theme="dark"]{--bg:#1D0E1C;--surface:#30192E;--soft:#452742;--ink:#FBEFF8;--muted:#CDAFC8;--line:#543250;--prim:#FFB0D2;--on-prim:#33142F;--link:#FFA8E6;--hero:#64285F;--hero-muted:#F6DAF1;--hero-rest:#8C5386;--rest:#5C4059;--shadow:0 8px 24px rgba(0,0,0,.35)}
+:root[data-pal="neon"]:root{--bg:#06060F;--surface:#111124;--soft:#1F1F3F;--ink:#F4F6FF;--muted:#AEB4DA;--line:#33336B;--prim:#E9FF3D;--on-prim:#0B0B18;--link:#4DF3FF;--hero:#220A4A;--on-hero:#FFFFFF;--hero-muted:#DCC8FF;--hero-rest:#4A2C86;--pour:#6DB5FF;--contre:#FFA24D;--abst:#A3A2C6;--rest:#3A3A66;--shadow:0 0 0 1px rgba(139,92,255,.55),0 0 20px rgba(139,92,255,.28);color-scheme:dark}
+[data-pal="neon"] .hero,[data-pal="neon"] .flow .end{box-shadow:0 0 0 2px #FF3DCB,0 0 26px rgba(255,61,203,.45)}
+[data-pal="neon"] h1{text-shadow:0 0 18px rgba(77,243,255,.55)}
+.pals{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.pals button{align-items:center;text-align:center;font-weight:900}.pals button[aria-pressed="true"]{outline:3px solid var(--link);outline-offset:-3px}
+.pv{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;height:56px;border-radius:16px}.pv i{width:22px;height:22px;border-radius:99px}
 *{box-sizing:border-box;min-width:0}
 html{padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
 body{margin:0;background:var(--bg);color:var(--ink);font:600 16px/1.5 Nunito,Quicksand,system-ui,sans-serif;
@@ -233,8 +245,15 @@ function fdate(iso,long){if(!iso)return "";var d=new Date(iso.length<=10?iso+"T1
 function ago(iso){var h=Math.round((Date.now()-new Date(iso))/36e5);return isNaN(h)?"":h<1?"à l'instant":h<24?"il y a "+h+" h":fdate(iso);}
 function norm(s){return String(s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
 function find(id){return DATA.an.concat(DATA.eu).filter(function(v){return v.id===id;})[0];}
-function theme(){return document.documentElement.getAttribute("data-theme")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}
+function pal(){return document.documentElement.getAttribute("data-pal")||store("civitas-palette")||"origine";}
+function theme(){return pal()==="neon"?"dark":document.documentElement.getAttribute("data-theme")||(window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");}
 var saved=store("civitas-theme");if(saved)document.documentElement.setAttribute("data-theme",saved);
+var PALS=[["origine","Nuit bleue","#29266B","#FFC93C","#B9B4FF"],["lagon","Lagon","#0D4A4E","#C9F25E","#7FE3DC"],["prune","Prune","#4E1D4A","#FFB0D2","#FFFFFF"],["neon","Néon","#06060F","#E9FF3D","#4DF3FF"]];
+function paint(){
+  document.documentElement.setAttribute("data-pal",pal());
+  var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=getComputedStyle(document.documentElement).getPropertyValue("--bg").trim();
+}
+paint();
 
 // ---------- lire un vote ----------
 function isCensure(v){return /motion de censure/i.test(v.title);}
@@ -398,8 +417,8 @@ function viewHome(){
   loadDep();
   var hr=new Date().getHours(),k=keyVote(),eu=DATA.eu[0],nx=nextSessions()[0],d=myDep(),seen=store("civitas-vu")===DATA.updated,dark=theme()==="dark";
   var upd=DATA.updated?"Mis à jour "+(ago(DATA.updated).indexOf("il y a")===0?ago(DATA.updated):"le "+fdate(DATA.updated)):"";
-  var h='<header class="top"><div><h1>'+(hr>=18||hr<5?"Bonsoir":"Bonjour")+'</h1><p class="small muted">'+up1(fdate(new Date().toISOString(),true))+' · '+upd+'</p></div><button class="round" data-act="theme" aria-label="'+(dark?"Passer en mode jour":"Passer en mode nuit")+'">'+ic(dark?"sun":"moon")+'</button></header>';
-  h+='<button class="hero" data-act="flash">'+(k?'<span class="hm" style="--pour:#8FB6FF;--contre:#FFAA66;--abst:#A9A7D6;--rest:#4B478F">'+voteHemi(k)+'</span>':'')+'<span><b>'+(seen?"Vous êtes à jour":"L'essentiel en 1&nbsp;minute")+'</b><span class="s">'+(seen?"Revoir les cartes":pl(cards().length,"carte")+" et vous êtes à jour")+'</span></span><span class="play">'+ic(seen?"yes":"play",28)+'</span></button>';
+  var h='<header class="top"><div><h1>'+(hr>=18||hr<5?"Bonsoir":"Bonjour")+'</h1><p class="small muted">'+up1(fdate(new Date().toISOString(),true))+' · '+upd+'</p></div>'+(pal()==="neon"?"":'<button class="round" data-act="theme" aria-label="'+(dark?"Passer en mode jour":"Passer en mode nuit")+'">'+ic(dark?"sun":"moon")+'</button>')+'</header>';
+  h+='<button class="hero" data-act="flash">'+(k?'<span class="hm" style="--pour:#8FB6FF;--contre:#FFAA66;--abst:#A9A7D6;--rest:var(--hero-rest,#4B478F)">'+voteHemi(k)+'</span>':'')+'<span><b>'+(seen?"Vous êtes à jour":"L'essentiel en 1&nbsp;minute")+'</b><span class="s">'+(seen?"Revoir les cartes":pl(cards().length,"carte")+" et vous êtes à jour")+'</span></span><span class="play">'+ic(seen?"yes":"play",28)+'</span></button>';
   h+='<div class="tiles">';
   h+=tile("user",d?esc(d.nom):"Mon député",d&&k&&posOf(d,k.id)?"Dernier grand texte : "+POS[posOf(d,k.id)].toLowerCase():"Comment vote-t-il ? Choisissez-le","depute");
   h+=tile("cal","À venir",nx?up1(fdate(nx.iso,true)):"Prochaines séances et pétitions","avenir");
@@ -595,7 +614,8 @@ function viewJustice(){
 function viewMore(){
   var dark=theme()==="dark";
   return head("Plus")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
-   sec("Réglages")+'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button><button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
+   sec("Couleurs")+'<div class="pals">'+PALS.map(function(p){return '<button class="card" data-act="pal" data-v="'+p[0]+'" aria-pressed="'+(pal()===p[0])+'"><span class="pv" style="background:'+p[2]+'"><i style="background:'+p[3]+'"></i><i style="background:'+p[4]+'"></i></span>'+p[1]+'</button>';}).join("")+'</div>'+
+   sec("Réglages")+(pal()==="neon"?'<p class="note">Le thème Néon est toujours en mode nuit.</p>':'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button>')+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
    '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
 }
 
@@ -729,7 +749,8 @@ document.addEventListener("visibilitychange",function(){
 
 var ACT={
  clip:function(b){openClip(b.dataset.id);},clipclose:function(){closeClip();},clipshare:function(){shareClip();},
- theme:function(){var t=theme()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",t);store("civitas-theme",t);route();},
+ theme:function(){var t=theme()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",t);store("civitas-theme",t);paint();route();},
+ pal:function(b){var y=window.scrollY;store("civitas-palette",b.dataset.v);document.documentElement.setAttribute("data-pal",b.dataset.v);paint();route();window.scrollTo(0,y);},
  flash:openFlash,fclose:function(){closeFlash();},fnext:function(){go(1);},fprev:function(){go(-1);},
  guess:function(b){fl.guess=b.dataset.v;drawFlash();},
  inst:function(b){st.inst=b.dataset.v;st.cat="Tous";route();},cat:function(b){st.cat=b.dataset.v;route();},
