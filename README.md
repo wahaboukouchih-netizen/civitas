@@ -1,4 +1,4 @@
-# Civitas
+# Hémiclair
 
 Application citoyenne d'information politique : les votes de l'Assemblée nationale et du Parlement européen, et l'actualité politique, présentés simplement.
 

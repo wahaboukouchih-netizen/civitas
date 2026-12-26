@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Civitas</title>
+<title>Hémiclair</title>
 <meta name="claude:search" content="Appli citoyenne pour suivre la vie politique française : l'essentiel du moment en quelques cartes, les votes de l'Assemblée nationale et du Parlement européen, le vote de son député, l'actualité et l'agenda. Interface ronde et colorée, bleu nuit et jaune.">
 <meta name="description" content="Ce qui se passe dans votre pays, en un clic : les votes de l'Assemblée nationale et du Parlement européen, et l'actualité politique, expliqués simplement.">
 <meta name="theme-color" content="#F3F3FC">
@@ -370,7 +370,7 @@ function cards(){
   });
   if(k&&!dst.failed)c.push(function(){
     var c1=d&&posOf(d,k.id);
-    if(!d)return '<span class="kick">Près de chez vous</span><h2>Et votre député, il a voté quoi ?</h2><p class="muted">Choisissez-le une fois : Civitas vous montrera ses votes à chaque visite.</p><a class="btn go" href="#depute">Trouver mon député</a>';
+    if(!d)return '<span class="kick">Près de chez vous</span><h2>Et votre député, il a voté quoi ?</h2><p class="muted">Choisissez-le une fois : Hémiclair vous montrera ses votes à chaque visite.</p><a class="btn go" href="#depute">Trouver mon député</a>';
     return '<span class="kick">Votre député</span><h2>'+esc(d.nom)+'</h2><p class="muted">Sur « '+esc(parts(k).t)+' » :</p><p style="font-size:24px">'+(c1?posChip(c1).replace('class="res"','style="font-size:26px;font-weight:900" class="res"'):"Pas de donnée")+'</p><a class="textbtn" href="#depute">Tous ses votes '+ic("next",18)+'</a>';
   });
   if(eu)c.push(function(){return '<span class="kick">Parlement européen · '+fdate(eu.date)+'</span><h2 style="font-size:22px">'+esc(eu.title)+'</h2>'+(eu.lang==="en"?'<p class="note">Intitulé officiel, disponible en anglais.</p>':'')+'<div>'+res(eu)+'</div>'+big3(eu)+bar(eu)+'<a class="textbtn" href="#vote-'+esc(eu.id)+'">Le vote des Français '+ic("next",18)+'</a>';});
@@ -427,7 +427,7 @@ function viewVote(id){
 // ---------- actus, à venir ----------
 function viewNews(){
   var s=[];DATA.news.forEach(function(n){if(s.indexOf(n.src)<0)s.push(n.src);});
-  return head("Actus","Que de la politique, du plus récent au plus ancien")+(DATA.news.map(newsCard).join("")||empty("Pas d'actualité disponible pour le moment."))+(s.length?'<p class="note">Source : '+esc(s.join(", "))+'. Civitas affiche les titres et renvoie vers les articles.</p>':'');
+  return head("Actus","Que de la politique, du plus récent au plus ancien")+(DATA.news.map(newsCard).join("")||empty("Pas d'actualité disponible pour le moment."))+(s.length?'<p class="note">Source : '+esc(s.join(", "))+'. Hémiclair affiche les titres et renvoie vers les articles.</p>':'');
 }
 var upTab="odj";
 function viewUpcoming(){
@@ -466,11 +466,11 @@ var WORDS=[
  ["navette","Navette parlementaire","L'Assemblée et le Sénat examinent le texte tour à tour, jusqu'à voter exactement la même version. En cas de désaccord persistant, le gouvernement peut demander à l'Assemblée de trancher.",function(){return flow([["Dépôt du texte"],["Commission","Un petit groupe de parlementaires l'étudie et le modifie"],["Séance publique","Débat, amendements, puis vote sur l'ensemble"],["L'autre chambre","Mêmes étapes, et retour si le texte a changé"],["Commission mixte paritaire","Seulement si les deux chambres ne sont pas d'accord","opt"],["Conseil constitutionnel","S'il est saisi : un mois pour vérifier la loi","opt"],["Promulgation","Le président signe la loi dans les 15 jours","end"]])+'<p class="note">En pointillés : les étapes qui n\'ont pas toujours lieu.</p>';},["proc","cons"]],
  ["cmp","Commission mixte paritaire","Un groupe de parlementaires des deux chambres, chargé de trouver un texte commun. Elle peut être réunie après deux lectures dans chaque chambre, ou une seule en procédure accélérée.",function(){return '<div class="fork"><div><b>7 députés</b>'+dots(7,"link")+'</div><div><b>7 sénateurs</b>'+dots(7,"prim")+'</div></div>';},["proc","cons"]],
  ["amendement","Amendement","Une modification proposée à un texte : ajouter, changer ou supprimer un passage. Les parlementaires et le gouvernement peuvent en déposer. Les amendements sont votés avant l'ensemble du texte.",null,["amdt","proc"]],
- ["ensemble","Vote sur l'ensemble","Le vote d'une chambre sur le texte entier, tel que les amendements adoptés l'ont modifié. C'est celui que Civitas met en avant.",function(){return flow([["Les amendements"],["Les articles, un par un"],["L'ensemble du texte","Le vote qui compte le plus","end"]]);},["proc","vote"]],
+ ["ensemble","Vote sur l'ensemble","Le vote d'une chambre sur le texte entier, tel que les amendements adoptés l'ont modifié. C'est celui qu'Hémiclair met en avant.",function(){return flow([["Les amendements"],["Les articles, un par un"],["L'ensemble du texte","Le vote qui compte le plus","end"]]);},["proc","vote"]],
  ["censure","Motion de censure","Le moyen pour les députés de renverser le gouvernement. Elle doit être signée par un dixième des députés, et le vote a lieu au moins 48 heures après son dépôt. Seules les voix pour sont comptées.",function(){return hemi([["p",289]],577,"289 sièges sur 577, la majorité absolue")+'<p class="small" style="text-align:center">Il faut 289 voix sur 577 quand tous les sièges sont occupés. Le seuil baisse un peu si des sièges sont vides.</p>'+fork(["Adoptée","Le gouvernement démissionne"],["Rejetée","Le gouvernement reste"]);},["resp"]],
  ["493","49.3","L'article 49, alinéa 3, de la Constitution. Le Premier ministre engage la responsabilité du gouvernement sur un texte : le débat s'arrête et le texte passe sans vote, sauf si le gouvernement est renversé. Possible sans limite sur le budget et la Sécurité sociale, et sur un seul autre texte par session.",function(){return flow([["Le gouvernement déclenche le 49.3"],["24 heures","pour déposer une motion de censure"]])+fork(["Pas de motion, ou motion rejetée","Le texte est adopté"],["Motion adoptée","Texte rejeté, gouvernement renversé"]);},["resp"]],
  ["rejet","Motion de rejet préalable","Un vote pour écarter un texte avant même d'examiner ses articles. Son but : faire reconnaître que le texte est contraire à la Constitution, ou qu'il n'y a pas lieu d'en débattre.",function(){return fork(["Adoptée","Le texte est rejeté"],["Rejetée","L'examen continue"]);},["regl","proc"]],
- ["scrutin","Scrutin public","Un vote dont le détail est publié, député par député. La plupart des votes se font à main levée, sans trace de qui a voté quoi : ils n'apparaissent pas dans Civitas.",function(){return fork(["Main levée","Rien n'est enregistré"],["Scrutin public","Chaque vote est publié"]);},["vote","proc"]],
+ ["scrutin","Scrutin public","Un vote dont le détail est publié, député par député. La plupart des votes se font à main levée, sans trace de qui a voté quoi : ils n'apparaissent pas dans Hémiclair.",function(){return fork(["Main levée","Rien n'est enregistré"],["Scrutin public","Chaque vote est publié"]);},["vote","proc"]],
  ["europe-parlement","Parlement européen","720 députés élus pour cinq ans dans les 27 pays de l'Union, dont 81 en France. Il décide des lois européennes avec le Conseil, qui réunit les gouvernements.",function(){return hemi([["p",81]],720,"81 sièges français sur 720")+'<p class="small" style="text-align:center">En bleu, les 81 élus français. Dans la vraie salle, ils siègent par groupe politique et non par pays.</p>';},["euro","eur2"]],
  ["petition","Pétition à l'Assemblée","Chaque pétition recevable est envoyée à une commission. Un député rapporteur l'étudie, puis la commission la classe ou l'examine.",function(){return flow([["100 000 signatures","La pétition est mise en ligne sur le site de l'Assemblée"],["500 000 signatures","venues d'au moins 30 départements ou collectivités d'outre-mer : un débat en séance devient possible, mais pas automatique","end"]]);},["peti"]]
 ];
@@ -527,17 +527,17 @@ function viewJustice(){
   h+='<section class="card"><h2>'+pl(L.length,"condamnation")+'</h2>'+(L.length?'<p class="small muted">Touchez un rond pour ouvrir la fiche. Plus il est gros, plus la peine de prison est longue, sursis compris.</p>'+frise(L):'<p class="muted">Rien ne correspond à ces filtres.</p>')+'</section>';
   h+='<div id="jfiche" aria-live="polite">'+(s?jcard(s):'')+'</div>';
   h+='<details class="card"><summary>À savoir avant de comparer'+ic("chev")+'</summary><div class="def"><p>Ce graphique ne classe pas les partis. Un grand parti ancien, avec beaucoup d\'élus, a forcément plus de condamnations qu\'un petit parti récent.</p>'+
-   (S?'<p>'+S.gardees+' fiches sur '+S.total+' sont reprises. Civitas a écarté les plus anciennes, celles qui ne sont pas pénales et celles où une relaxe, une annulation ou une amnistie est évoquée. Ce tri automatique ne touche pas tous les partis de la même façon.</p>':'')+
+   (S?'<p>'+S.gardees+' fiches sur '+S.total+' sont reprises. Hémiclair a écarté les plus anciennes, celles qui ne sont pas pénales et celles où une relaxe, une annulation ou une amnistie est évoquée. Ce tri automatique ne touche pas tous les partis de la même façon.</p>':'')+
    '<p>« Centre » réunit MoDem, Renaissance, UDF, UDI, Horizons et Les Centristes. Les Républicains comprennent le RPR et l\'UMP ; le Rassemblement national comprend le Front national.</p></div></details>';
   h+=sec("Les fiches")+L.slice(0,jst.n).map(jcard).join("")+(L.length>jst.n?'<button class="btn" data-act="jmore">Voir '+Math.min(20,L.length-jst.n)+' fiches de plus</button>':'');
-  if(S)h+='<p class="note">Données : <a href="'+url(S.url)+'" target="_blank" rel="noopener">'+esc(S.nom)+'</a>, '+esc(S.auteur)+', licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener">'+esc(S.licence)+'</a>, sélectionnées et simplifiées par Civitas. Elles sont extraites automatiquement de Wikipédia et peuvent contenir des erreurs. Mise à jour : '+jdate(S.maj)+'.</p>';
+  if(S)h+='<p class="note">Données : <a href="'+url(S.url)+'" target="_blank" rel="noopener">'+esc(S.nom)+'</a>, '+esc(S.auteur)+', licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener">'+esc(S.licence)+'</a>, sélectionnées et simplifiées par Hémiclair. Elles sont extraites automatiquement de Wikipédia et peuvent contenir des erreurs. Mise à jour : '+jdate(S.maj)+'.</p>';
   return h+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler une erreur</span></button>';
 }
 function viewMore(){
   var dark=theme()==="dark";
   return head("Plus")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
    sec("Réglages")+'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button><button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
-   '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Civitas n\'est lié à aucun parti ni à aucune institution.</p>';
+   '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
 }
 
 // ---------- navigation ----------
@@ -613,7 +613,7 @@ function drawClip(x,v,I,t){
     var M,S,z=52;do{z-=2;M=fit(x,I.main,920,9,[z],900);S=I.sub?fit(x,I.sub,900,9,[Math.max(26,Math.round(z*.68))],800):{l:[],s:0};}while(z>30&&M.l.length*M.s*1.22+S.l.length*S.s*1.3>268);
     x.font="900 "+M.s+"px Nunito,system-ui,sans-serif";x.fillStyle="#FFFFFF";M.l.forEach(function(l){x.fillText(l,mid,y+M.s*.8);y+=M.s*1.22;});y+=14;
     x.font="800 "+S.s+"px Nunito,system-ui,sans-serif";x.fillStyle="#CFCDF2";S.l.forEach(function(l){x.fillText(l,mid,y+S.s*.8);y+=S.s*1.3;});I.end=y;x.restore();}
-  txt("Civitas",1590,52,"#FFFFFF",900);if(CFG.site)txt(CFG.site.replace(/^https?:\/\/|\/$/g,""),1634,30,"#CFCDF2");txt(I.src,1676,26,"#CFCDF2",700);
+  txt("Hémiclair",1590,52,"#FFFFFF",900);if(CFG.site)txt(CFG.site.replace(/^https?:\/\/|\/$/g,""),1634,30,"#CFCDF2");txt(I.src,1676,26,"#CFCDF2",700);
 }
 function clipMime(){if(!window.MediaRecorder||!HTMLCanvasElement.prototype.captureStream)return "";return ["video/mp4;codecs=avc1.640028","video/mp4;codecs=avc1.4D0028","video/mp4","video/webm;codecs=vp9","video/webm"].filter(function(m){return MediaRecorder.isTypeSupported(m);})[0]||"";}
 function openClip(id){
@@ -644,7 +644,7 @@ function recordClip(me){
 }
 function clipReady(me,blob,ext){
   me.done=true;me.url=URL.createObjectURL(blob);
-  me.file=new File([blob],"civitas-"+me.v.id+"."+ext,{type:blob.type});
+  me.file=new File([blob],"hemiclair-"+me.v.id+"."+ext,{type:blob.type});
   var can=false;try{can=!!(navigator.canShare&&navigator.canShare({files:[me.file]}));}catch(e){}
   $("clipMsg").textContent=ext==="png"?"Ce navigateur ne sait pas créer de vidéo. Voici une image à partager.":"Votre vidéo est prête. Elle n'a pas de son : ajoutez votre voix ou une musique en la publiant.";
   $("clipActs").innerHTML=(can?'<button class="btn go" data-act="clipshare">Partager</button>':'')+'<a class="btn'+(can?'':' go')+'" href="'+me.url+'" download="'+esc(me.file.name)+'">Enregistrer</a>';
@@ -717,7 +717,7 @@ fetch("data/data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;ret
 // Appli installable : on prévient quand une nouvelle version est prête
 if("serviceWorker" in navigator){
   navigator.serviceWorker.register("sw.js").then(function(reg){reg.addEventListener("updatefound",function(){var w=reg.installing;if(w)w.addEventListener("statechange",function(){
-    if(w.state==="installed"&&navigator.serviceWorker.controller){var b=document.createElement("div");b.className="card";b.innerHTML='<span>Une nouvelle version de Civitas est prête.</span><button class="btn go">Mettre à jour</button>';b.querySelector("button").onclick=function(){w.postMessage("skipWaiting");};app.prepend(b);}
+    if(w.state==="installed"&&navigator.serviceWorker.controller){var b=document.createElement("div");b.className="card";b.innerHTML='<span>Une nouvelle version d\'Hémiclair est prête.</span><button class="btn go">Mettre à jour</button>';b.querySelector("button").onclick=function(){w.postMessage("skipWaiting");};app.prepend(b);}
   });});}).catch(function(){});
   var re=false,had=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",function(){if(had&&!re){re=true;location.reload();}});
 }
