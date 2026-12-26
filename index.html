@@ -184,6 +184,39 @@ nav.tabs button{justify-self:center;width:68px;height:68px;margin-top:-32px;bord
 .acts{display:flex;gap:10px;min-height:56px}.acts .btn{flex:1;min-height:56px}
 .sheet textarea{width:100%;min-height:120px;border-radius:18px;border:0;background:var(--soft);padding:14px}
 @media(min-width:640px){.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}.hero .hm{width:420px}}
+@media(hover:hover) and (pointer:fine){.chips{flex-wrap:wrap;overflow:visible}button.card:hover,a.card:hover,.tabs a:hover,.btn:hover,.round:hover{filter:brightness(.96)}[data-theme="dark"] .card:hover{filter:brightness(1.12)}}
+.large{display:none}
+@media(max-width:999.98px){[data-page="aujourdhui"]>.sec~.sec~a.card:nth-last-child(1):nth-child(n+11){display:none}}
+/* Tablettes et ordinateurs : fenêtres au centre plutôt que collées en bas */
+@media(min-width:760px){.sheet{align-items:center;padding:20px}.sheet form,.sheet .panel{border-radius:28px;padding-bottom:24px}}
+/* Ordinateurs : menu à gauche, contenu sur deux colonnes */
+@media(min-width:1000px){
+.large{display:inline}.etroit{display:none}
+body{padding-left:270px;padding-right:32px}
+nav.tabs{inset:0 auto 0 0;width:238px;padding:28px 16px;box-shadow:6px 0 24px rgba(20,18,60,.07);overflow:auto}
+nav.tabs .in{display:flex;flex-direction:column;align-items:stretch;gap:6px}
+nav.tabs .in::before{content:"Hémiclair";font-size:26px;font-weight:900;padding:0 14px 18px}
+nav.tabs a{flex-direction:row;justify-content:flex-start;gap:14px;font-size:16px;padding:0 14px;border-radius:16px}
+nav.tabs a[aria-current="page"]{background:var(--soft)}
+nav.tabs button{order:9;justify-self:auto;width:100%;height:56px;margin:14px 0 0;gap:10px;box-shadow:none;font-weight:900;font-size:16px}
+nav.tabs button::after{content:"L'essentiel"}
+.wrap{max-width:1080px;padding-block:32px 60px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 18px;align-items:stretch}
+.wrap>*{grid-column:1/-1}
+.wrap>a.card,.wrap>button.card,.wrap>details.card,.wrap>.hero,.wrap>.tiles{grid-column:auto}
+.wrap>.tiles+a.card,.wrap>.sec+.card:not(:has(+ .card)){grid-column:1/-1}
+.wrap>details.card{align-self:start}.wrap>details[open]{grid-column:1/-1}.wrap[data-page="comprendre"],.wrap[data-page="aide"]{grid-auto-flow:dense}.def>:not(p){width:100%;max-width:620px}
+.wrap>button.btn{justify-self:start}
+.wrap>p,.card>p,.def>p{max-width:74ch}
+h1{font-size:34px}
+.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.hero .hm{width:min(100%,430px)}
+.search,.seg,#depSel{max-width:560px;width:100%}
+.salle{max-width:760px;margin:0 auto}.salle+p{max-width:none}
+.pals{grid-template-columns:repeat(4,minmax(0,1fr))}
+/* Un vote : le résultat et le détail côte à côte */
+.wrap[data-page="vote"]{display:block;columns:2;column-gap:18px}
+.wrap[data-page="vote"]>*{break-inside:avoid;margin-bottom:16px}
+.wrap[data-page="vote"]>:not(.card){column-span:all}
+}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
@@ -430,7 +463,7 @@ function viewHome(){
   h+='</div>';
   h+=linkCard("ballot","Nos députés","Touchez l'hémicycle pour voir qui est qui","#deputes");
   if(k)h+=sec("Le dernier grand vote","votes","Tous les votes")+voteCard(k);
-  if(DATA.news.length)h+=sec("À la une","actus","Toute l'actu")+DATA.news.slice(0,3).map(newsCard).join("");
+  if(DATA.news.length)h+=sec("À la une","actus","Toute l'actu")+DATA.news.slice(0,4).map(newsCard).join("");
   return h;
 }
 
@@ -462,7 +495,7 @@ function cards(){
 // ---------- la visite : quatre cartes, à la première ouverture, puis sur demande ----------
 function tourCards(){return [
   function(){return '<span class="kick">Bienvenue</span><h2>La politique, en clair</h2><p>Hémiclair vous montre ce que votent les députés, à l\'Assemblée et en Europe, avec des mots simples.</p><p class="muted">L\'appli ne dépend d\'aucun parti ni d\'aucune institution. Pas de compte à créer.</p>';},
-  function(){return '<span class="kick">Chaque jour</span><h2>Une minute suffit</h2><p style="display:flex;align-items:center;gap:14px"><span class="hero" style="display:contents"><span class="play" style="flex:none">'+ic("play",28)+'</span></span><span>Touchez le gros bouton, en bas au milieu : quelques cartes, et vous savez l\'essentiel.</span></p>';},
+  function(){return '<span class="kick">Chaque jour</span><h2>Une minute suffit</h2><p style="display:flex;align-items:center;gap:14px"><span class="hero" style="display:contents"><span class="play" style="flex:none">'+ic("play",28)+'</span></span><span>Touchez le gros bouton <span class="etroit">en bas au milieu</span><span class="large">« L\'essentiel », à gauche</span> : quelques cartes, et vous savez l\'essentiel.</span></p>';},
   function(){return '<span class="kick">Lire un vote</span><h2>Un point, un siège</h2>'+hemi([["p",310],["c",190],["a",20]],577,"Exemple : 310 pour, 190 contre, 20 abstentions, sur 577 sièges")+'<div class="big3"><div class="p"><strong>310</strong><span>Pour<br>en bleu</span></div><div class="c"><strong>190</strong><span>Contre<br>en orange</span></div><div class="a"><strong>20</strong><span>Abstention<br>en gris</span></div></div><p class="note">Exemple inventé. Les points les plus pâles sont les sièges sans vote enregistré.</p>';},
   function(){return '<span class="kick">Près de chez vous</span><h2>Suivez votre député</h2><p>Choisissez-le une fois. Vous verrez ses votes, et comment lui écrire ou l\'appeler.</p><p class="muted">Ce choix reste sur votre appareil. Cette visite et toute l\'aide sont dans « Plus », puis « Comment ça marche ».</p><a class="textbtn" href="#depute">'+(myDep()?"Voir mon député ":"Trouver mon député ")+ic("next",18)+'</a>';}
 ];}
@@ -585,7 +618,7 @@ function viewLearn(){return head("Comprendre","Touchez un mot pour l'ouvrir",["p
 // ---------- comment ça marche ----------
 function viewHelp(){
   var H=[
-   ["Savoir l'essentiel, vite","Touchez le gros bouton en bas au milieu. Il ouvre quelques cartes : le dernier grand vote, celui de votre député, l'Europe, l'actualité et la prochaine séance. Glissez d'une carte à l'autre, ou touchez « Suivant ».",'<button class="btn go" data-act="flash">Voir l\'essentiel</button>'],
+   ["Savoir l'essentiel, vite","Touchez le gros bouton <span class='etroit'>en bas au milieu</span><span class='large'>« L'essentiel », à gauche</span>. Il ouvre quelques cartes : le dernier grand vote, celui de votre député, l'Europe, l'actualité et la prochaine séance. Glissez d'une carte à l'autre, ou touchez « Suivant ».",'<button class="btn go" data-act="flash">Voir l\'essentiel</button>'],
    ["Trouver un vote sur un sujet","Ouvrez « Votes » et tapez un mot, comme santé ou logement. Le bouton « Europe », en haut, montre les votes du Parlement européen. Sans recherche, l'Assemblée n'affiche que les grands votes : un bouton en bas de la liste ajoute les amendements.",go2("votes","Ouvrir les votes")],
    ["Lire le résultat d'un vote","Un point par siège. Bleu : pour. Orange : contre. Gris : abstention. Les points les plus pâles : pas de vote enregistré. Les points sont rangés par vote, pas par place dans la salle. Plus bas, vous voyez le vote de chaque groupe politique, quand il est publié.",""],
    ["Voir ce que vote mon député","Choisissez votre département, puis son nom. L'accueil et chaque vote de l'Assemblée afficheront ensuite sa position. Vous pouvez en changer quand vous voulez.",go2("depute","Mon député")],
@@ -681,6 +714,7 @@ function route(){
   var h=hash(),cur=h.indexOf("vote-")===0?"votes":/^aide$|^stories$|avenir|justice|comprendre|depute|^elu-/.test(h)?"plus":h;
   if(h==="europe"){st.inst="EU";st.cat="Tous";st.q="";history.replaceState(null,"","#votes");h=cur="votes";}
   if(h!=="votes"&&!VIEWS[h]&&h.indexOf("vote-")&&h.indexOf("elu-"))h=cur="aujourdhui";
+  app.dataset.page=h.split("-")[0];
   app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):h.indexOf("elu-")===0?viewElu(h.slice(4)):VIEWS[h]();
   $("tabs").innerHTML=TABS.map(function(t){return t?'<a href="#'+t[0]+'"'+(t[0]===cur?' aria-current="page"':'')+'>'+ic(t[2])+t[1]+'</a>':'<button data-act="flash" aria-label="Voir l\'essentiel en 1 minute">'+ic("play",30)+'</button>';}).join("");
   field("q",st,"q");field("depq",dst,"q");field("jq",jst,"q");field("gq",gst,"q");
