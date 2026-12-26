@@ -355,6 +355,27 @@ function groupesPolitiques() {
   }
   return map;
 }
+// Contacts publiés par l'Assemblée : e-mail, permanences avec leur téléphone, site et réseaux sociaux
+function contacts(adresses) {
+  const L = arr(adresses && adresses.adresse), txt = (v) => (typeof v === 'string' ? clean(v).replace(/[\s,]+$/, '') : '');
+  const val = (type) => L.filter((x) => String(x.type) === type).map((x) => txt(x.valElec)).filter(Boolean);
+  const compte = (type, re) => { const v = (val(type)[0] || '').replace(/^(https?:\/\/)?([\w-]+\.)*(x|twitter|facebook|instagram)\.com\//i, '').replace(/^x?@/i, '').replace(/^(?!profile\.php)([^?]*)\?.*$/, '$1').replace(/\/+$/, ''); return re.test(v) ? v : ''; };
+  const mails = val('15').filter((m) => /^[\w.+'-]+@[\w.-]+\.\w+$/.test(m));
+  const site = val('22')[0] || '';
+  const c = {
+    m: mails.find((m) => /@assemblee-nationale\.fr$/i.test(m)) || mails[0] || '',
+    p: L.filter((x) => String(x.type) === '2').map((x) => ({
+      a: [[txt(x.intitule)], [txt(x.numeroRue), txt(x.nomRue)], [txt(x.complementAdresse)], [txt(x.codePostal), txt(x.ville)]].map((g) => g.filter(Boolean).join(' ')).filter(Boolean).join(', '),
+      t: L.filter((y) => String(y.type) === '11' && y.adresseDeRattachement === x.uid).map((y) => txt(y.valElec).replace(/\D/g, '')).filter((t) => /^0\d{9}$/.test(t)),
+    })).filter((x) => x.a),
+    w: /^(https?:\/\/)?[\w-]+(\.[\w-]+)+(\/[\w./%-]*)?$/i.test(site) ? (/^https?:/i.test(site) ? site : 'http://' + site) : '',
+    x: compte('24', /^\w{1,20}$/),
+    f: compte('25', /^(profile\.php\?id=\d+|[\p{L}\p{N}_.%/-]+)$/u),
+    i: compte('29', /^[\w.]+$/),
+  };
+  for (const k of Object.keys(c)) if (!c[k].length) delete c[k];
+  return c;
+}
 function updateDeputes(orgs) {
   const files = walk(path.join(TMP, 'organes')).filter((f) => /[\\/]acteur[\\/]/.test(f) || /PA\d+\.json$/.test(f));
   const deputes = [];
@@ -384,6 +405,7 @@ function updateDeputes(orgs) {
       tri: ident.alpha || ident.nom || '',
       ne: String((a.etatCivil && a.etatCivil.infoNaissance && a.etatCivil.infoNaissance.dateNais) || '').slice(0, 10),
       metier: metier(a.profession && a.profession.libelleCourant),
+      c: contacts(a.adresses),
       v: POSITIONS.ids.map((_, i) => pos[i] || '-').join(''),
       fiche: `https://www.assemblee-nationale.fr/dyn/deputes/${id}`,
     });

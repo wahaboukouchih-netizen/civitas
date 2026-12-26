@@ -1,7 +1,7 @@
 // Service worker d'Hémiclair : l'appli s'ouvre même hors connexion,
 // et les données sont toujours demandées en priorité au réseau.
 // Changez VERSION à chaque modification de l'appli pour proposer la mise à jour.
-const VERSION = 'hemiclair-v2';
+const VERSION = 'hemiclair-v3';
 const SHELL = ['./', 'index.html', 'config.js', 'confidentialite.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png'];
 
 self.addEventListener('install', (e) => {

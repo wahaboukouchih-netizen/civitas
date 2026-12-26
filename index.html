@@ -115,6 +115,7 @@ details summary svg{flex:none;transition:transform .2s;color:var(--link)}
 details[open] summary svg{transform:rotate(180deg)}
 details p{padding-top:8px}
 
+.wrapmail{overflow-wrap:anywhere}.nets{display:flex;flex-wrap:wrap;gap:10px}
 .salle{display:block;width:100%;height:auto;cursor:pointer}.salle circle{stroke:var(--ink);stroke-opacity:.6;stroke-width:1.8}.salle .off{opacity:.16}.salle .me{stroke:var(--ink);stroke-opacity:1;stroke-width:5}
 .sw{display:inline-block;flex:none;width:18px;height:18px;border-radius:99px;margin-right:8px;vertical-align:-3px;box-shadow:0 0 0 2px var(--line)}.link .sw{margin:0}.link>svg:last-child{margin-left:auto;flex:none}
 .def{display:flex;flex-direction:column;gap:14px;padding-top:6px}
@@ -218,6 +219,7 @@ var ICONS={
  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
  more:'<path d="M4 7h16M4 12h16M4 17h10"/>',
  yes:'<path d="M4 12l5 5L20 6"/>',no:'<path d="M6 6l12 12M18 6L6 18"/>',
+ mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/>',tel:'<path d="M6 3h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/>',pin:'<path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>',
  flag:'<path d="M5 21V4h13l-3 4 3 4H5"/>'
 };
 function ic(n,s){s=s||24;return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';}
@@ -363,13 +365,23 @@ function viewDeputes(){
   return h+sec("Les groupes, de gauche à droite de la salle")+G.map(function(x){return '<button class="card link" data-act="grp" data-v="'+esc(x.g.abr)+'">'+swatch(esc(x.g.couleur))+'<span>'+esc(x.g.nom)+'<br><span class="small muted">'+pl(x.n,"député")+'</span></span>'+ic("next")+'</button>';}).join("")+
    '<p class="note">Places, groupes et couleurs : Assemblée nationale (open data). En gris clair, les sièges libres.</p>';
 }
+function contactCard(d){
+  var c=d.c;if(!c||!(c.m||c.p))return "";
+  var f=d.civ==="Mme",body=(f?"Madame la Députée":"Monsieur le Député")+",\n\n\n\nNom et commune : ",tel=function(t){return t.replace(/(..)(?=.)/g,"$1 ");};
+  var net=[["w","Site",""],["x","X","https://x.com/"],["f","Facebook","https://www.facebook.com/"],["i","Instagram","https://www.instagram.com/"]].filter(function(n){return c[n[0]];});
+  return sec(f?"La contacter":"Le contacter")+
+   (c.m?'<a class="card link" href="mailto:'+esc(c.m)+'?body='+encodeURIComponent(body)+'">'+ic("mail")+'<span>Écrire un e-mail<br><span class="small muted wrapmail">'+esc(c.m)+'</span></span></a>':"")+
+   (c.p||[]).map(function(p){return '<a class="card link" target="_blank" rel="noopener" href="https://www.openstreetmap.org/search?query='+encodeURIComponent(p.a)+'">'+ic("pin")+'<span>Permanence<br><span class="small muted">'+esc(p.a)+'</span></span></a>'+(p.t||[]).map(function(t){return '<a class="card link" href="tel:'+esc(t)+'">'+ic("tel")+'<span>Appeler la permanence<br><span class="small muted">'+tel(esc(t))+'</span></span></a>';}).join("");}).join("")+
+   (net.length?'<div class="nets">'+net.map(function(n){return '<a class="btn" target="_blank" rel="noopener" href="'+url(n[2]+c[n[0]])+'">'+n[1]+' ↗</a>';}).join("")+'</div>':"")+
+   '<p class="note">Contacts publiés par l\'Assemblée nationale. Indiquez votre commune, pour montrer que vous habitez sa circonscription.</p>';
+}
 function depCard(d,mine){
   var n={P:0,C:0,A:0,N:0,"-":0};d.v.split("").forEach(function(c){n[c]++;});var tot=d.v.length;
   var list=DEP.scrutins.map(find).filter(Boolean),maj=list.filter(isMajor);
   return '<section class="card"><h2>'+esc(d.nom)+'</h2><p class="muted">'+(DEP.groupes&&d.g?swatch(gcol(d.g)):"")+esc(d.groupe)+'<br>'+esc(d.depNom)+', '+circo(d)+(d.ne||d.metier?'<br>'+[age(d.ne),d.metier?"métier déclaré : "+esc(d.metier.charAt(0).toLowerCase()+d.metier.slice(1)):""].filter(Boolean).join(" · "):"")+'</p>'+
    '<div class="big3"><div class="p"><strong>'+n.P+'</strong><span>Pour</span></div><div class="c"><strong>'+n.C+'</strong><span>Contre</span></div><div class="a"><strong>'+n.A+'</strong><span>Abstention</span></div></div>'+
    '<p class="small">A pris part à '+(tot-n["-"])+' des '+tot+' derniers scrutins.</p><p class="note">Ne pas voter ne veut pas dire être absent : les députés travaillent aussi en commission et en circonscription, et beaucoup de scrutins se tiennent avec peu de votants.</p>'+
-   '<div class="row"><a class="textbtn" href="'+url(d.fiche)+'" target="_blank" rel="noopener">Fiche officielle ↗</a>'+(mine?'<button class="btn" data-act="depchange">Changer</button>':'<button class="btn" data-act="deppick" data-id="'+esc(d.id)+'">C\'est mon député</button>')+'</div></section>'+
+   '<div class="row"><a class="textbtn" href="'+url(d.fiche)+'" target="_blank" rel="noopener">Fiche officielle ↗</a>'+(mine?'<button class="btn" data-act="depchange">Changer</button>':'<button class="btn" data-act="deppick" data-id="'+esc(d.id)+'">C\'est mon député</button>')+'</div></section>'+contactCard(d)+
    sec("Ses votes sur les grands textes")+(maj.length?maj:list.slice(0,10)).map(function(v){var p=parts(v);return '<a class="card" href="#vote-'+esc(v.id)+'"><span class="row"><span class="small muted">'+fdate(v.date)+'</span>'+posChip(posOf(d,v.id))+'</span><span class="title clip">'+esc(p.t)+'</span></a>';}).join("");
 }
 function viewElu(id){
