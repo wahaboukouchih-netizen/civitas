@@ -230,6 +230,8 @@ var ICONS={
  pen:'<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/>',
  user:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
  globe:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+
+ help:'<circle cx="12" cy="12" r="9"/><path d="M9.2 9.3a2.9 2.9 0 1 1 4 2.7c-.8.4-1.2.9-1.2 1.8M12 17v.01"/>',
  more:'<path d="M4 7h16M4 12h16M4 17h10"/>',
  yes:'<path d="M4 12l5 5L20 6"/>',no:'<path d="M6 6l12 12M18 6L6 18"/>',
  mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/>',tel:'<path d="M6 3h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/>',pin:'<path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>',
@@ -418,7 +420,7 @@ function viewHome(){
   loadDep();
   var hr=new Date().getHours(),k=keyVote(),eu=DATA.eu[0],nx=nextSessions()[0],d=myDep(),seen=store("civitas-vu")===DATA.updated,dark=theme()==="dark";
   var upd=DATA.updated?"Mis à jour "+(ago(DATA.updated).indexOf("il y a")===0?ago(DATA.updated):"le "+fdate(DATA.updated)):"";
-  var h='<header class="top"><div><h1>'+(hr>=18||hr<5?"Bonsoir":"Bonjour")+'</h1><p class="small muted">'+up1(fdate(new Date().toISOString(),true))+' · '+upd+'</p></div>'+(pal()==="neon"?"":'<button class="round" data-act="theme" aria-label="'+(dark?"Passer en mode jour":"Passer en mode nuit")+'">'+ic(dark?"sun":"moon")+'</button>')+'</header>';
+  var h='<header class="top"><div><h1>'+(hr>=18||hr<5?"Bonsoir":"Bonjour")+'</h1><p class="small muted" style="text-wrap:balance">'+up1(fdate(new Date().toISOString(),true))+'&nbsp;· '+upd+'</p></div>'+'<div style="display:flex;gap:10px"><a class="round" href="#aide" aria-label="Comment ça marche">'+ic("help")+'</a>'+(pal()==="neon"?"":'<button class="round" data-act="theme" aria-label="'+(dark?"Passer en mode jour":"Passer en mode nuit")+'">'+ic(dark?"sun":"moon")+'</button>')+'</div></header>';
   h+='<button class="hero" data-act="flash">'+(k?'<span class="hm" style="--pour:#8FB6FF;--contre:#FFAA66;--abst:#A9A7D6;--rest:var(--hero-rest,#4B478F)">'+voteHemi(k)+'</span>':'')+'<span><b>'+(seen?"Vous êtes à jour":"L'essentiel en 1&nbsp;minute")+'</b><span class="s">'+(seen?"Revoir les cartes":pl(cards().length,"carte")+" et vous êtes à jour")+'</span></span><span class="play">'+ic(seen?"yes":"play",28)+'</span></button>';
   h+='<div class="tiles">';
   h+=tile("user",d?esc(d.nom):"Mon député",d&&k&&posOf(d,k.id)?"Dernier grand texte : "+POS[posOf(d,k.id)].toLowerCase():"Comment vote-t-il ? Choisissez-le","depute");
@@ -457,7 +459,16 @@ function cards(){
   if(nx)c.push(function(){return '<span class="kick">Bientôt à l\'Assemblée</span><h2>'+up1(fdate(nx.iso,true))+'</h2><div class="hl">'+nx.items.slice(0,3).map(function(it){return '<a href="#avenir">'+esc(it.t)+(it.vote?'<span>Vote prévu</span>':'')+'</a>';}).join("")+'</div>';});
   return c;
 }
+// ---------- la visite : quatre cartes, à la première ouverture, puis sur demande ----------
+function tourCards(){return [
+  function(){return '<span class="kick">Bienvenue</span><h2>La politique, en clair</h2><p>Hémiclair vous montre ce que votent les députés, à l\'Assemblée et en Europe, avec des mots simples.</p><p class="muted">L\'appli ne dépend d\'aucun parti ni d\'aucune institution. Pas de compte à créer.</p>';},
+  function(){return '<span class="kick">Chaque jour</span><h2>Une minute suffit</h2><p style="display:flex;align-items:center;gap:14px"><span class="hero" style="display:contents"><span class="play" style="flex:none">'+ic("play",28)+'</span></span><span>Touchez le gros bouton, en bas au milieu : quelques cartes, et vous savez l\'essentiel.</span></p>';},
+  function(){return '<span class="kick">Lire un vote</span><h2>Un point, un siège</h2>'+hemi([["p",310],["c",190],["a",20]],577,"Exemple : 310 pour, 190 contre, 20 abstentions, sur 577 sièges")+'<div class="big3"><div class="p"><strong>310</strong><span>Pour<br>en bleu</span></div><div class="c"><strong>190</strong><span>Contre<br>en orange</span></div><div class="a"><strong>20</strong><span>Abstention<br>en gris</span></div></div><p class="note">Exemple inventé. Les points les plus pâles sont les sièges sans vote enregistré.</p>';},
+  function(){return '<span class="kick">Près de chez vous</span><h2>Suivez votre député</h2><p>Choisissez-le une fois. Vous verrez ses votes, et comment lui écrire ou l\'appeler.</p><p class="muted">Ce choix reste sur votre appareil. Cette visite et toute l\'aide sont dans « Plus », puis « Comment ça marche ».</p><a class="textbtn" href="#depute">'+(myDep()?"Voir mon député ":"Trouver mon député ")+ic("next",18)+'</a>';}
+];}
+function openTour(){openFlash(true);}
 function drawFlash(){
+  if(fl.tour)return drawTour();
   var c=cards(),f=$("flash");fl.i=Math.max(0,Math.min(fl.i,c.length));var end=fl.i===c.length;
   if(end)store("civitas-vu",DATA.updated||"");
   f.innerHTML='<div class="steps" aria-hidden="true">'+c.map(function(_,i){return '<i'+(i<=fl.i?' class="on"':'')+'></i>';}).join("")+'</div>'+
@@ -466,7 +477,15 @@ function drawFlash(){
    '<div class="ffoot">'+(fl.i?'<button class="btn back" data-act="fprev" aria-label="Carte précédente">'+ic("back")+'</button>':'')+'<button class="btn go"'+(fl.i?'':' style="grid-column:1/-1"')+' data-act="'+(end?"fclose":"fnext")+'">'+(end?"Retour à l'accueil":"Suivant")+'</button></div>';
   f.querySelector(".fcard").focus({preventScroll:true});
 }
-function openFlash(){fl.i=0;fl.guess=null;fl.from=document.activeElement;loadDep();$("flash").hidden=false;app.inert=$("nav").inert=true;document.body.style.overflow="hidden";drawFlash();}
+function drawTour(){
+  var c=tourCards(),f=$("flash"),last;fl.i=Math.max(0,Math.min(fl.i,c.length-1));last=fl.i===c.length-1;
+  f.innerHTML='<div class="steps" aria-hidden="true">'+c.map(function(_,i){return '<i'+(i<=fl.i?' class="on"':'')+'></i>';}).join("")+'</div>'+
+   '<div class="fhead"><span>Visite, '+(fl.i+1)+' sur '+c.length+'</span><button data-act="fclose" style="width:auto;padding:0 18px;font-weight:900">Passer</button></div>'+
+   '<div class="fbody"><div class="fcard" tabindex="-1">'+c[fl.i]()+'</div></div>'+
+   '<div class="ffoot">'+(fl.i?'<button class="btn back" data-act="fprev" aria-label="Carte précédente">'+ic("back")+'</button>':'')+'<button class="btn go"'+(fl.i?'':' style="grid-column:1/-1"')+' data-act="'+(last?"fclose":"fnext")+'">'+(last?"C\'est parti":"Suivant")+'</button></div>';
+  f.querySelector(".fcard").focus({preventScroll:true});
+}
+function openFlash(tour){fl.tour=tour===true;$("flash").setAttribute("aria-label",fl.tour?"Visite de l'appli":"L'essentiel");fl.i=0;fl.guess=null;fl.from=document.activeElement;loadDep();$("flash").hidden=false;app.inert=$("nav").inert=true;document.body.style.overflow="hidden";drawFlash();}
 function closeFlash(stay){if($("flash").hidden)return;$("flash").hidden=true;app.inert=$("nav").inert=false;document.body.style.overflow="";if(!stay){route();var b=document.querySelector("nav.tabs button");if(b)b.focus({preventScroll:true});}}
 function go(n){fl.i+=n;drawFlash();}
 
@@ -555,6 +574,30 @@ var WORDS=[
 ];
 function viewLearn(){return head("Comprendre","Touchez un mot pour l'ouvrir",["plus","Plus"])+WORDS.map(function(w){return '<details class="card"><summary>'+w[1]+ic("chev")+'</summary><div class="def"><p>'+w[2]+'</p>'+(w[3]?w[3]():'')+'<p class="note">Source : '+w[4].map(function(k){return '<a href="'+esc(SRC[k][1])+'" target="_blank" rel="noopener">'+SRC[k][0]+' ↗</a>';}).join(" ; ")+'</p></div></details>';}).join("")+'<p class="note">Définitions vérifiées le 26 décembre 2026.</p>';}
 
+// ---------- comment ça marche ----------
+function viewHelp(){
+  var H=[
+   ["Savoir l'essentiel, vite","Touchez le gros bouton en bas au milieu. Il ouvre quelques cartes : le dernier grand vote, celui de votre député, l'Europe, l'actualité et la prochaine séance. Glissez d'une carte à l'autre, ou touchez « Suivant ».",'<button class="btn go" data-act="flash">Voir l\'essentiel</button>'],
+   ["Trouver un vote sur un sujet","Ouvrez « Votes » et tapez un mot, comme santé ou logement. Le bouton « Europe », en haut, montre les votes du Parlement européen. Sans recherche, l'Assemblée n'affiche que les grands votes : un bouton en bas de la liste ajoute les amendements.",go2("votes","Ouvrir les votes")],
+   ["Lire le résultat d'un vote","Un point par siège. Bleu : pour. Orange : contre. Gris : abstention. Les points les plus pâles : pas de vote enregistré. Les points sont rangés par vote, pas par place dans la salle. Plus bas, vous voyez le vote de chaque groupe politique, quand il est publié.",""],
+   ["Voir ce que vote mon député","Choisissez votre département, puis son nom. L'accueil et chaque vote de l'Assemblée afficheront ensuite sa position. Vous pouvez en changer quand vous voulez.",go2("depute","Mon député")],
+   ["Écrire à un député, ou l'appeler","Ouvrez sa fiche, avec « Mon député » ou « Nos députés ». Sous ses chiffres, vous trouvez son adresse e-mail et, s'ils sont publiés, le téléphone et l'adresse de sa permanence.",go2("deputes","Chercher un député")],
+   ["Savoir qui siège où","Dans « Nos députés », touchez un point de la salle : vous voyez qui occupe ce siège et son groupe. Vous pouvez aussi chercher un nom ou un département.",go2("deputes","Voir la salle")],
+   ["Savoir ce qui va être débattu","« À venir » donne les prochaines séances de l'Assemblée. L'étiquette « Vote prévu » signale les points où un vote est annoncé.",go2("avenir","Voir les séances")],
+   ["Comprendre un mot","49.3, navette, motion de censure : « Comprendre » les explique en quelques lignes, avec un schéma et la source officielle.",go2("comprendre","Ouvrir les mots")],
+   ["Partager un vote en vidéo","Ouvrez un vote, puis touchez « Partager en vidéo ». L'appli fabrique une courte vidéo sur votre appareil. Elle n'a pas de son : ajoutez votre voix ou une musique en la publiant.",""],
+   ["Changer les couleurs","Dans « Plus », choisissez une palette, et le mode jour ou nuit.",go2("plus","Choisir mes couleurs")]
+  ];
+  return head("Comment ça marche","Touchez ce que vous voulez faire",["plus","Plus"])+
+   '<button class="card link" data-act="tour">'+ic("play")+'<span>Revoir la visite<br><span class="small muted">Quatre cartes, moins d\'une minute</span></span>'+ic("next",20)+'</button>'+
+   H.map(function(x){return '<details class="card"><summary>'+x[0]+ic("chev")+'</summary><div class="def"><p>'+x[1]+'</p>'+(x[2]?'<div>'+x[2]+'</div>':'')+'</div></details>';}).join("")+
+   sec("Bon à savoir")+'<section class="card"><h3>D\'où viennent les infos ?</h3><p>Des données publiques de l\'Assemblée nationale, de HowTheyVote.eu pour l\'Europe, et des médias pour l\'actualité. Elles sont mises à jour chaque nuit.</p></section>'+
+   '<section class="card"><h3>Ce que l\'appli ne montre pas</h3><p>Les votes à main levée : personne n\'enregistre qui a voté quoi. Et les votes plus anciens : Hémiclair garde les '+DATA.an.length+' derniers de l\'Assemblée et les '+DATA.eu.length+' derniers du Parlement européen.</p></section>'+
+   '<section class="card"><h3>Et mes choix ?</h3><p>Votre député, vos réponses et vos couleurs restent sur votre appareil. Rien n\'est envoyé.</p></section>'+
+   '<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>';
+}
+function go2(h,t){return '<a class="btn go" href="#'+h+'">'+t+'</a>';}
+
 // ---------- justice ----------
 var JUSTICE={decisions:[]},jst={q:"",parti:"",cat:"",statut:"",de:2000,n:20,sel:null};
 var STATUTS={definitive:"Définitive",appel:"En appel",cassation:"Pourvoi en cassation",relaxe:"Relaxe",inconnu:"Recours non précisé"};
@@ -614,7 +657,7 @@ function viewJustice(){
 }
 function viewMore(){
   var dark=theme()==="dark";
-  return head("Plus")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
+  return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
    sec("Couleurs")+'<div class="pals">'+PALS.map(function(p){return '<button class="card" data-act="pal" data-v="'+p[0]+'" aria-pressed="'+(pal()===p[0])+'"><span class="pv" style="background:'+p[2]+'"><i style="background:'+p[3]+'"></i><i style="background:'+p[4]+'"></i></span>'+p[1]+'</button>';}).join("")+'</div>'+
    sec("Réglages")+(pal()==="neon"?'<p class="note">Le thème Néon est toujours en mode nuit.</p>':'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button>')+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
    '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
@@ -622,12 +665,12 @@ function viewMore(){
 
 // ---------- navigation ----------
 var TABS=[["aujourdhui","Accueil","home"],["votes","Votes","ballot"],null,["actus","Actus","news"],["plus","Plus","more"]];
-var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,deputes:viewDeputes,justice:viewJustice,comprendre:viewLearn,plus:viewMore,aujourdhui:viewHome};
+var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,deputes:viewDeputes,justice:viewJustice,comprendre:viewLearn,aide:viewHelp,plus:viewMore,aujourdhui:viewHome};
 function hash(){return (location.hash||"").slice(1)||"aujourdhui";}
 function route(){
   closeClip();
   if(!loaded)return;
-  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/avenir|justice|comprendre|depute|^elu-/.test(h)?"plus":h;
+  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/^aide$|avenir|justice|comprendre|depute|^elu-/.test(h)?"plus":h;
   if(h==="europe"){st.inst="EU";st.cat="Tous";st.q="";history.replaceState(null,"","#votes");h=cur="votes";}
   if(h!=="votes"&&!VIEWS[h]&&h.indexOf("vote-")&&h.indexOf("elu-"))h=cur="aujourdhui";
   app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):h.indexOf("elu-")===0?viewElu(h.slice(4)):VIEWS[h]();
@@ -752,7 +795,7 @@ var ACT={
  clip:function(b){openClip(b.dataset.id);},clipclose:function(){closeClip();},clipshare:function(){shareClip();},
  theme:function(){var t=theme()==="dark"?"light":"dark";document.documentElement.setAttribute("data-theme",t);store("civitas-theme",t);paint();route();},
  pal:function(b){var y=window.scrollY;store("civitas-palette",b.dataset.v);document.documentElement.setAttribute("data-pal",b.dataset.v);paint();route();window.scrollTo(0,y);},
- flash:openFlash,fclose:function(){closeFlash();},fnext:function(){go(1);},fprev:function(){go(-1);},
+ flash:function(){openFlash();},tour:openTour,fclose:function(){closeFlash();},fnext:function(){go(1);},fprev:function(){go(-1);},
  guess:function(b){fl.guess=b.dataset.v;drawFlash();},
  inst:function(b){st.inst=b.dataset.v;st.cat="Tous";route();},cat:function(b){st.cat=b.dataset.v;route();},
  all:function(){st.all=!st.all;route();window.scrollTo(0,0);},
@@ -797,6 +840,8 @@ $("bugForm").addEventListener("submit",function(e){
 fetch("data/justice.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.decisions){JUSTICE=j;if(/^(justice|plus)$/.test(hash()))route();}}).catch(function(){});
 fetch("data/data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
   ["an","eu","news","agenda","petitions"].forEach(function(k){DATA[k]=d[k]||[];});DATA.updated=d.updated;loaded=true;route();
+  // Première ouverture, sur l'accueil seulement : un lien partagé vers un vote s'ouvre directement
+  if(hash()==="aujourdhui"&&!store("civitas-visite")){store("civitas-visite","1");if(store("civitas-visite"))openTour();}
 }).catch(function(e){if(e)console.error(e);app.innerHTML='<h1>Données indisponibles</h1><p class="muted">Vérifiez votre connexion, puis rechargez la page.</p>';});
 
 // Appli installable : on prévient quand une nouvelle version est prête
