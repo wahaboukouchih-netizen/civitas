@@ -115,6 +115,8 @@ details summary svg{flex:none;transition:transform .2s;color:var(--link)}
 details[open] summary svg{transform:rotate(180deg)}
 details p{padding-top:8px}
 
+.salle{display:block;width:100%;height:auto;cursor:pointer}.salle circle{stroke:var(--ink);stroke-opacity:.6;stroke-width:1.8}.salle .off{opacity:.16}.salle .me{stroke:var(--ink);stroke-opacity:1;stroke-width:5}
+.sw{display:inline-block;flex:none;width:18px;height:18px;border-radius:99px;margin-right:8px;vertical-align:-3px;box-shadow:0 0 0 2px var(--line)}.link .sw{margin:0}.link>svg:last-child{margin-left:auto;flex:none}
 .def{display:flex;flex-direction:column;gap:14px;padding-top:6px}
 .def p{padding:0}
 .flow{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:22px}
@@ -314,13 +316,7 @@ function viewDepute(){
   if(!DEP)return h+empty(dst.failed?"La liste des députés n'est pas disponible pour le moment.":"Chargement de la liste des députés…");
   var d=myDep();
   if(d&&!dst.choosing){
-    var n={P:0,C:0,A:0,N:0,"-":0};d.v.split("").forEach(function(c){n[c]++;});var tot=d.v.length;
-    var list=DEP.scrutins.map(find).filter(Boolean),maj=list.filter(isMajor);
-    return h+'<section class="card"><h2>'+esc(d.nom)+'</h2><p class="muted">'+esc(d.groupe)+'<br>'+esc(d.depNom)+', '+circo(d)+'</p>'+
-     '<div class="big3"><div class="p"><strong>'+n.P+'</strong><span>Pour</span></div><div class="c"><strong>'+n.C+'</strong><span>Contre</span></div><div class="a"><strong>'+n.A+'</strong><span>Abstention</span></div></div>'+
-     '<p class="small">A pris part à '+(tot-n["-"])+' des '+tot+' derniers scrutins.</p><p class="note">Ne pas voter ne veut pas dire être absent : les députés travaillent aussi en commission et en circonscription, et beaucoup de scrutins se tiennent avec peu de votants.</p>'+
-     '<div class="row"><a class="textbtn" href="'+url(d.fiche)+'" target="_blank" rel="noopener">Fiche officielle ↗</a><button class="btn" data-act="depchange">Changer</button></div></section>'+
-     sec("Ses votes sur les grands textes")+(maj.length?maj:list.slice(0,10)).map(function(v){var p=parts(v);return '<a class="card" href="#vote-'+esc(v.id)+'"><span class="row"><span class="small muted">'+fdate(v.date)+'</span>'+posChip(posOf(d,v.id))+'</span><span class="title clip">'+esc(p.t)+'</span></a>';}).join("");
+    return h+depCard(d,true);
   }
   var deps=[],seen={};DEP.deputes.forEach(function(x){if(!seen[x.dep]){seen[x.dep]=1;deps.push(x);}});
   var q=norm(dst.q),list2=DEP.deputes.filter(function(x){return q?norm(x.nom).indexOf(q)>=0:dst.dep&&x.dep===dst.dep;}).slice(0,60);
@@ -330,6 +326,56 @@ function viewDepute(){
    list2.map(function(x){return '<button class="card link" data-act="deppick" data-id="'+esc(x.id)+'">'+ic("user")+'<span>'+esc(x.nom)+'<br><span class="small muted">'+circo(x)+' · '+esc(x.groupe)+'</span></span></button>';}).join("")+
    (q&&!list2.length?empty("Aucun député ne porte ce nom."):"")+
    '<p class="note">Vous ne connaissez pas votre circonscription ? <a href="https://www.assemblee-nationale.fr/dyn/vos-deputes" target="_blank" rel="noopener">La carte de l\'Assemblée ↗</a></p>';
+}
+
+// ---------- nos députés : qui est qui, à sa vraie place ----------
+var SEATS=null,gst={g:"",id:"",q:"",loading:false};
+function loadSeats(){if(SEATS||gst.loading)return;gst.loading=true;fetch("data/sieges.json").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(s){SEATS=s;}).catch(function(){}).then(function(){if(SEATS&&hash()==="deputes")route();});}
+function groupsLR(){ // de gauche à droite, comme sur le plan de la salle ; les non-inscrits à la fin
+  var L=(DEP&&DEP.groupes||[]).map(function(g){var m=DEP.deputes.filter(function(d){return d.g===g.abr;}),x=m.map(function(d){return SEATS&&SEATS[d.place]?SEATS[d.place][0]:0;}).sort(function(a,b){return a-b;});return {g:g,n:m.length,x:g.abr==="NI"?1e4:x[x.length>>1]||0};});
+  return L.sort(function(a,b){return a.x-b.x;});
+}
+function gcol(abr){var g=(DEP.groupes||[]).filter(function(g){return g.abr===abr;})[0];return g?esc(g.couleur):"#8D949A";}
+function swatch(c){return '<i class="sw" style="background:'+c+'"></i>';}
+function salle(show){
+  if(!SEATS)return "";
+  var by={},on={};DEP.deputes.forEach(function(d){by[d.place]=d;});show.forEach(function(d){on[d.id]=1;});
+  var all=show.length===DEP.deputes.length;
+  return '<svg class="salle" data-act="seat" viewBox="8 4 830 470" role="img" aria-label="Plan de l\'hémicycle. Les groupes et les noms sont dans la liste sous le plan.">'+Object.keys(SEATS).map(function(k){
+    var s=SEATS[k],d=by[k];if(!d)return '<circle cx="'+s[0]+'" cy="'+s[1]+'" r="6" fill="var(--rest)"/>';
+    var me=gst.id===d.id;return '<circle data-id="'+esc(d.id)+'" cx="'+s[0]+'" cy="'+s[1]+'" r="'+(me?19:11)+'" fill="'+gcol(d.g)+'" class="'+(me?"me":all||on[d.id]?"":"off")+'"><title>'+esc(d.nom)+'</title></circle>';
+  }).sort(function(a,b){return (a.indexOf('class="me"')>0)-(b.indexOf('class="me"')>0);}).join("")+'</svg>';
+}
+function age(iso){var n=new Date(iso+"T12:00:00"),t=new Date();if(!iso||isNaN(n))return "";var a=t.getFullYear()-n.getFullYear();if(t.getMonth()<n.getMonth()||t.getMonth()===n.getMonth()&&t.getDate()<n.getDate())a--;return a+" ans";}
+function depRow(d){return '<a class="card link" href="#elu-'+esc(d.id)+'">'+swatch(gcol(d.g))+'<span>'+esc(d.nom)+'<br><span class="small muted">'+esc(d.depNom)+', '+circo(d)+'</span></span>'+ic("next")+'</a>';}
+function viewDeputes(){
+  loadDep();loadSeats();
+  var h=head("Nos députés","Qui sont-ils, et où siègent-ils ?",["plus","Plus"]);
+  if(!DEP)return h+empty(dst.failed?"La liste des députés n'est pas disponible pour le moment.":"Chargement de la liste des députés…");
+  if(!DEP.groupes)return h+empty("Cette page arrive avec la prochaine mise à jour des données.");
+  var q=norm(gst.q),G=groupsLR(),cur=G.filter(function(x){return x.g.abr===gst.g;})[0],sel=DEP.deputes.filter(function(d){return d.id===gst.id;})[0];
+  var L=DEP.deputes.filter(function(d){return q?norm(d.nom+" "+d.depNom+" "+d.dep).indexOf(q)>=0:!gst.g||d.g===gst.g;}).sort(function(a,b){return String(a.tri).localeCompare(String(b.tri),"fr");});
+  h+=searchBox("gq","Nom ou département",gst.q);
+  h+='<section class="card">'+salle(L)+'<p class="small muted" style="text-align:center">'+(cur||q?"Touchez un autre siège pour changer.":"Touchez un siège pour voir qui l'occupe et son groupe.")+'</p></section>';
+  if(sel&&!q)h+=depRow(sel);
+  if(q)return h+sec(pl(L.length,"député"))+(L.length?L.slice(0,80).map(depRow).join("")+(L.length>80?'<p class="note">Précisez la recherche pour voir la suite.</p>':""):empty("Aucun député ne correspond à cette recherche."));
+  if(cur)return h+'<section class="card" id="gtop"><div class="row"><h2>'+swatch(esc(cur.g.couleur))+esc(cur.g.nom)+'</h2></div><p class="muted">'+pl(cur.n,"député")+' sur '+DEP.deputes.length+(cur.g.abr==="NI"?". Ils n'appartiennent à aucun groupe.":"")+'</p><button class="btn" data-act="grp" data-v="">Voir tous les groupes</button></section>'+L.map(depRow).join("");
+  return h+sec("Les groupes, de gauche à droite de la salle")+G.map(function(x){return '<button class="card link" data-act="grp" data-v="'+esc(x.g.abr)+'">'+swatch(esc(x.g.couleur))+'<span>'+esc(x.g.nom)+'<br><span class="small muted">'+pl(x.n,"député")+'</span></span>'+ic("next")+'</button>';}).join("")+
+   '<p class="note">Places, groupes et couleurs : Assemblée nationale (open data). En gris clair, les sièges libres.</p>';
+}
+function depCard(d,mine){
+  var n={P:0,C:0,A:0,N:0,"-":0};d.v.split("").forEach(function(c){n[c]++;});var tot=d.v.length;
+  var list=DEP.scrutins.map(find).filter(Boolean),maj=list.filter(isMajor);
+  return '<section class="card"><h2>'+esc(d.nom)+'</h2><p class="muted">'+(DEP.groupes&&d.g?swatch(gcol(d.g)):"")+esc(d.groupe)+'<br>'+esc(d.depNom)+', '+circo(d)+(d.ne||d.metier?'<br>'+[age(d.ne),d.metier?"métier déclaré : "+esc(d.metier.charAt(0).toLowerCase()+d.metier.slice(1)):""].filter(Boolean).join(" · "):"")+'</p>'+
+   '<div class="big3"><div class="p"><strong>'+n.P+'</strong><span>Pour</span></div><div class="c"><strong>'+n.C+'</strong><span>Contre</span></div><div class="a"><strong>'+n.A+'</strong><span>Abstention</span></div></div>'+
+   '<p class="small">A pris part à '+(tot-n["-"])+' des '+tot+' derniers scrutins.</p><p class="note">Ne pas voter ne veut pas dire être absent : les députés travaillent aussi en commission et en circonscription, et beaucoup de scrutins se tiennent avec peu de votants.</p>'+
+   '<div class="row"><a class="textbtn" href="'+url(d.fiche)+'" target="_blank" rel="noopener">Fiche officielle ↗</a>'+(mine?'<button class="btn" data-act="depchange">Changer</button>':'<button class="btn" data-act="deppick" data-id="'+esc(d.id)+'">C\'est mon député</button>')+'</div></section>'+
+   sec("Ses votes sur les grands textes")+(maj.length?maj:list.slice(0,10)).map(function(v){var p=parts(v);return '<a class="card" href="#vote-'+esc(v.id)+'"><span class="row"><span class="small muted">'+fdate(v.date)+'</span>'+posChip(posOf(d,v.id))+'</span><span class="title clip">'+esc(p.t)+'</span></a>';}).join("");
+}
+function viewElu(id){
+  loadDep();var h=head("Fiche","",["deputes","Nos députés"]);if(!DEP)return h+empty(dst.failed?"La liste des députés n'est pas disponible pour le moment.":"Chargement…");
+  var d=DEP.deputes.filter(function(x){return x.id===id;})[0],m=myDep();if(!d)return h+empty("Cette personne ne figure plus parmi les députés en exercice.");
+  return h+depCard(d,!!m&&m.id===d.id);
 }
 
 // ---------- accueil ----------
@@ -348,6 +394,7 @@ function viewHome(){
   h+=tile("globe","Europe",eu?resWord(eu)+" : "+esc(parts(eu).t):"Les votes européens","europe");
   h+=tile("book","Comprendre","49.3, censure, navette : les mots expliqués","comprendre");
   h+='</div>';
+  h+=linkCard("ballot","Nos députés","Touchez l'hémicycle pour voir qui est qui","#deputes");
   if(k)h+=sec("Le dernier grand vote","votes","Tous les votes")+voteCard(k);
   if(DATA.news.length)h+=sec("À la une","actus","Toute l'actu")+DATA.news.slice(0,3).map(newsCard).join("");
   return h;
@@ -535,24 +582,24 @@ function viewJustice(){
 }
 function viewMore(){
   var dark=theme()==="dark";
-  return head("Plus")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
+  return head("Plus")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
    sec("Réglages")+'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button><button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
    '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
 }
 
 // ---------- navigation ----------
 var TABS=[["aujourdhui","Accueil","home"],["votes","Votes","ballot"],null,["actus","Actus","news"],["plus","Plus","more"]];
-var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,justice:viewJustice,comprendre:viewLearn,plus:viewMore,aujourdhui:viewHome};
+var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,deputes:viewDeputes,justice:viewJustice,comprendre:viewLearn,plus:viewMore,aujourdhui:viewHome};
 function hash(){return (location.hash||"").slice(1)||"aujourdhui";}
 function route(){
   closeClip();
   if(!loaded)return;
-  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/avenir|justice|comprendre|depute/.test(h)?"plus":h;
+  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/avenir|justice|comprendre|depute|^elu-/.test(h)?"plus":h;
   if(h==="europe"){st.inst="EU";st.cat="Tous";st.q="";history.replaceState(null,"","#votes");h=cur="votes";}
-  if(h!=="votes"&&!VIEWS[h]&&h.indexOf("vote-"))h=cur="aujourdhui";
-  app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):VIEWS[h]();
+  if(h!=="votes"&&!VIEWS[h]&&h.indexOf("vote-")&&h.indexOf("elu-"))h=cur="aujourdhui";
+  app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):h.indexOf("elu-")===0?viewElu(h.slice(4)):VIEWS[h]();
   $("tabs").innerHTML=TABS.map(function(t){return t?'<a href="#'+t[0]+'"'+(t[0]===cur?' aria-current="page"':'')+'>'+ic(t[2])+t[1]+'</a>':'<button data-act="flash" aria-label="Voir l\'essentiel en 1 minute">'+ic("play",30)+'</button>';}).join("");
-  field("q",st,"q");field("depq",dst,"q");field("jq",jst,"q");
+  field("q",st,"q");field("depq",dst,"q");field("jq",jst,"q");field("gq",gst,"q");
   [["jparti","parti"],["jcat","cat"],["jstatut","statut"],["jde","de"]].forEach(function(x){var e=$(x[0]);if(e)e.addEventListener("change",function(){jst[x[1]]=x[1]==="de"?+e.value:e.value;jst.sel=null;jst.n=20;route();$(x[0]).focus();});});
   var s=$("depSel");if(s)s.addEventListener("change",function(){dst.dep=s.value;dst.q="";route();});
 }
@@ -678,11 +725,15 @@ var ACT={
  myvote:function(b){store("civitas-vote-"+b.dataset.id,b.dataset.v);route();},
  back:function(){if(trail.length>1)history.back();else location.hash="votes";},
  uptab:function(b){upTab=b.dataset.v;route();},
- deppick:function(b){store("civitas-depute",b.dataset.id);dst.choosing=false;route();window.scrollTo(0,0);},
+ deppick:function(b){store("civitas-depute",b.dataset.id);dst.choosing=false;if(hash()!=="depute")location.hash="depute";else route();window.scrollTo(0,0);},
  depchange:function(){dst.choosing=true;route();window.scrollTo(0,0);},
  jsel:function(b,e){
   var best=null,dm=22;b.querySelectorAll("circle").forEach(function(c){var q=c.getBoundingClientRect(),d=Math.hypot(q.left+q.width/2-e.clientX,q.top+q.height/2-e.clientY);if(d<dm){dm=d;best=c;}});
   if(!best)return;jst.sel=+best.dataset.id;route();$("jfiche").scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});},
+ grp:function(b){gst.g=b.dataset.v;gst.id="";route();if(gst.g)$("gtop").scrollIntoView({block:"center"});else window.scrollTo(0,0);},
+ seat:function(b,e){
+  var best=null,dm=26;b.querySelectorAll("circle[data-id]").forEach(function(c){var q=c.getBoundingClientRect(),d=Math.hypot(q.left+q.width/2-e.clientX,q.top+q.height/2-e.clientY);if(d<dm){dm=d;best=c;}});
+  if(!best)return;var d=DEP.deputes.filter(function(x){return x.id===best.dataset.id;})[0];gst.id=d.id;gst.g=d.g;gst.q="";route();},
  jmore:function(){jst.n+=20;route();},
  bug:function(){$("sheet").hidden=false;$("bugMsg").hidden=true;$("bugText").focus();}
 };

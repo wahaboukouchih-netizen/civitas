@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T11:43:09.810Z",
+ "updated": "2026-12-26T08:57:37.083Z",
  "status": {
   "an": "ok",
   "eu": "ok",
   "news": "ok",
-  "agenda": "ok",
+  "agenda": "erreur",
   "petitions": "erreur"
  },
  "an": [

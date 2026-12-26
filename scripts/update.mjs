@@ -344,9 +344,21 @@ async function updatePetitions() {
 
 // ---------- Mon député : liste des députés en exercice + leurs votes ----------
 const uidOf = (u) => (u && typeof u === 'object' ? u['#text'] : u) || '';
+const metier = (m) => (typeof m === 'string' ? clean(m.replace(/^\(\d+\)\s*-\s*/, '')) : '');
+// Nom, sigle et couleur officiels de chaque groupe politique
+function groupesPolitiques() {
+  const map = {};
+  for (const f of walk(path.join(TMP, 'organes'))) {
+    const o = (readJSON(f, null) || {}).organe;
+    if (!o || o.codeType !== 'GP') continue;
+    map[o.uid] = { abr: o.libelleAbrev || o.libelleAbrege || o.uid, nom: o.libelle || '', couleur: /^#[0-9a-f]{6}$/i.test(o.couleurAssociee || '') ? o.couleurAssociee : '#8D949A' };
+  }
+  return map;
+}
 function updateDeputes(orgs) {
   const files = walk(path.join(TMP, 'organes')).filter((f) => /[\\/]acteur[\\/]/.test(f) || /PA\d+\.json$/.test(f));
   const deputes = [];
+  const groupes = groupesPolitiques();
   for (const f of files) {
     const a = (readJSON(f, null) || {}).acteur;
     if (!a) continue;
@@ -367,13 +379,19 @@ function updateDeputes(orgs) {
       depNom: lieu.departement || '',
       circo: num(lieu.numCirco),
       groupe: (gpRef && orgs[gpRef]) || '',
+      g: (gpRef && groupes[gpRef] && groupes[gpRef].abr) || '',
+      place: num(depute.mandature && depute.mandature.placeHemicycle),
+      tri: ident.alpha || ident.nom || '',
+      ne: String((a.etatCivil && a.etatCivil.infoNaissance && a.etatCivil.infoNaissance.dateNais) || '').slice(0, 10),
+      metier: metier(a.profession && a.profession.libelleCourant),
       v: POSITIONS.ids.map((_, i) => pos[i] || '-').join(''),
       fiche: `https://www.assemblee-nationale.fr/dyn/deputes/${id}`,
     });
   }
   if (!deputes.length) throw new Error('aucun député trouvé');
   deputes.sort((x, y) => x.dep.localeCompare(y.dep, 'fr', { numeric: true }) || x.circo - y.circo);
-  return { scrutins: POSITIONS.ids, deputes };
+  const presents = new Set(deputes.map((d) => d.g));
+  return { scrutins: POSITIONS.ids, groupes: Object.values(groupes).filter((g) => presents.has(g.abr)), deputes };
 }
 
 // ---------- programme principal ----------
