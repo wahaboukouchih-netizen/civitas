@@ -143,8 +143,8 @@ details p{padding-top:8px}
 .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .filters select{height:48px;margin-top:4px;font-weight:800;text-overflow:ellipsis}
 .frise{margin-inline:-6px}.frise svg{display:block;width:100%;height:auto}
-.frise svg{cursor:pointer}.ax{font:800 12px Nunito,system-ui,sans-serif;fill:var(--muted)}
-#jfiche:empty{display:none}
+.jh{width:100%;max-width:560px;margin:14px auto 0}.jl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:12px 0}.jl span{display:inline-flex;align-items:center;font-weight:700}.jl b{margin-left:6px}.jt{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.jt th,.jt td{padding:8px 4px;text-align:right;border-bottom:1px solid var(--line)}.jt th:first-child{text-align:left}.ax{font:800 12px Nunito,system-ui,sans-serif;fill:var(--muted)}
+
 
 /* Barre du bas */
 nav.tabs{position:fixed;inset:auto 0 0;z-index:20;background:var(--surface);box-shadow:0 -6px 24px rgba(20,18,60,.09);
@@ -359,6 +359,9 @@ function voteCard(v){
 function head(t,sub,back){
   return '<header class="top"><div>'+(back?'<a class="textbtn" href="#'+back[0]+'">'+ic("back",20)+back[1]+'</a>':'')+'<h1>'+t+'</h1>'+(sub?'<p class="small muted" style="margin-top:4px">'+sub+'</p>':'')+'</div></header>';
 }
+// La source est citée sur chaque page qui montre des chiffres
+function srcA(t,u){return '<a href="'+u+'" target="_blank" rel="noopener">'+t+'</a>';}
+function srcNote(eu){return '<p class="note">Source : '+(eu?srcA("HowTheyVote.eu","https://howtheyvote.eu/")+', d\'après le '+srcA("Parlement européen","https://www.europarl.europa.eu/"):srcA("Assemblée nationale","https://data.assemblee-nationale.fr/")+' (open data)')+'.</p>';}
 function linkCard(icon,t,sub,href,ext){return '<a class="card link" href="'+href+'"'+(ext?' target="_blank" rel="noopener"':'')+'>'+ic(icon)+'<span>'+t+(sub?'<br><span class="small muted">'+sub+'</span>':'')+'</span>'+ic("next",20)+'</a>';}
 function sec(t,href,label){return '<div class="row sec"><h2>'+t+'</h2>'+(href?'<a class="textbtn" href="#'+href+'">'+label+'</a>':'')+'</div>';}
 function searchBox(id,ph,val){return '<label class="search"><span class="vh">'+ph+'</span>'+ic("search",22)+'<input id="'+id+'" type="search" placeholder="'+ph+'" value="'+esc(val)+'"></label>';}
@@ -451,7 +454,7 @@ function depCard(d,mine){
    '<div class="big3"><div class="p"><strong>'+n.P+'</strong><span>Pour</span></div><div class="c"><strong>'+n.C+'</strong><span>Contre</span></div><div class="a"><strong>'+n.A+'</strong><span>Abstention</span></div></div>'+
    '<p class="small">A pris part à '+(tot-n["-"])+' des '+tot+' derniers scrutins.</p><p class="note">Ne pas voter ne veut pas dire être absent : les députés travaillent aussi en commission et en circonscription, et beaucoup de scrutins se tiennent avec peu de votants.</p>'+
    '<div class="row"><a class="textbtn" href="'+url(d.fiche)+'" target="_blank" rel="noopener">Fiche officielle ↗</a>'+(mine?'<button class="btn" data-act="depchange">Changer</button>':'<button class="btn" data-act="deppick" data-id="'+esc(d.id)+'">C\'est mon député</button>')+'</div></section>'+contactCard(d)+
-   sec("Ses votes sur les grands textes")+(maj.length?maj:list.slice(0,10)).map(function(v){var p=parts(v);return '<a class="card" href="#vote-'+esc(v.id)+'"><span class="row"><span class="small muted">'+fdate(v.date)+'</span>'+posChip(posOf(d,v.id))+'</span><span class="title clip">'+esc(p.t)+'</span></a>';}).join("");
+   sec("Ses votes sur les grands textes")+(maj.length?maj:list.slice(0,10)).map(function(v){var p=parts(v);return '<a class="card" href="#vote-'+esc(v.id)+'"><span class="row"><span class="small muted">'+fdate(v.date)+'</span>'+posChip(posOf(d,v.id))+'</span><span class="title clip">'+esc(p.t)+'</span></a>';}).join("")+srcNote();
 }
 function viewElu(id){
   loadDep();var h=head("Fiche","",["deputes","Nos députés"]);if(!DEP)return h+empty(dst.failed?"La liste des députés n'est pas disponible pour le moment.":"Chargement…");
@@ -551,7 +554,7 @@ function viewVotes(){
   list.forEach(function(v){if(v.date!==last){last=v.date;h+='<h2 class="sec">'+up1(fdate(v.date,true))+'</h2>';}h+=voteCard(v);});
   if(!list.length)h+=empty("Aucun vote ne correspond à cette recherche.");
   if(!eu&&!st.q){var rest=src.length-src.filter(isMajor).length;if(rest)h+='<button class="btn" data-act="all">'+(st.all?"Ne garder que les grands votes":"Voir aussi "+pl(rest,"amendement et vote technique","amendements et votes techniques"))+'</button>';}
-  return h;
+  return h+(list.length?srcNote(eu):"");
 }
 function viewVote(id){
   loadDep();loadSeats();
@@ -567,7 +570,7 @@ function viewVote(id){
   if(v.fr){var f={title:"",p:v.fr[0],c:v.fr[1],a:v.fr[2]};h+='<section class="card"><h3>Les eurodéputés français</h3>'+bar(f)+nums(f)+'<p class="note">Sur 81 élus français.</p></section>';}
   h+=(v.links||[]).map(function(l){return linkCard("doc",esc(l[0]),"",url(l[1]),true);}).join("");
   if(v.inst==="AN")h+=linkCard("film","Vidéos des séances","","https://videos.assemblee-nationale.fr/",true);
-  return h;
+  return h+srcNote(v.inst!=="AN");
 }
 
 // ---------- actus, à venir ----------
@@ -591,7 +594,7 @@ function viewUpcoming(){
     A.forEach(function(s){var day=fdate(s.iso,true);if(day!==last){last=day;h+='<h2 class="sec">'+up1(day)+'</h2>';}
       h+='<div class="card"><span class="small muted">'+new Date(s.iso).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+'</span><div class="hl">'+s.items.map(function(it){return '<div style="padding:6px 0">'+esc(it.t)+(it.vote?' <span class="tag">Vote prévu</span>':'')+'</div>';}).join("")+'</div></div>';});
     if(!A.length)h+=empty("Aucune séance annoncée pour l'instant.");
-    return h+'<p class="note">Cet ordre du jour peut changer jusqu\'au dernier moment.</p>'+direct()+linkCard("film","LCP en direct","La chaîne parlementaire","https://lcp.fr/direct-lcp-5434",true)+linkCard("cal","Agenda complet","Site de l'Assemblée","https://www.assemblee-nationale.fr/dyn/agenda",true);
+    return h+'<p class="note">Cet ordre du jour peut changer jusqu\'au dernier moment.</p>'+srcNote()+direct()+linkCard("film","LCP en direct","La chaîne parlementaire","https://lcp.fr/direct-lcp-5434",true)+linkCard("cal","Agenda complet","Site de l'Assemblée","https://www.assemblee-nationale.fr/dyn/agenda",true);
   }
   h+='<p class="muted">Au-delà de 100 000 signatures, une pétition est mise en ligne sur le site de l\'Assemblée. Au-delà de 500 000, venues d\'au moins 30 départements ou collectivités d\'outre-mer, un débat en séance devient possible.</p>';
   h+=DATA.petitions.map(function(p){var has=p.n!=null;return '<a class="card" href="'+url(p.u)+'" target="_blank" rel="noopener"><span class="row"><span class="tag">'+esc(p.cat)+'</span>'+(p.end?'<span class="small muted">Jusqu\'au '+fdate(p.end)+'</span>':'')+'</span><span class="title">'+esc(p.t)+'</span>'+(has?'<div class="bar"><i class="p" style="width:'+Math.min(100,p.n/1000).toFixed(1)+'%"></i></div><span class="small muted">'+pl(p.n,"signature")+' sur 100 000</span>':'')+'</a>';}).join("")||empty("La liste des pétitions n'est pas disponible ici pour le moment.");
@@ -655,65 +658,58 @@ function viewHelp(){
 function go2(h,t){return '<a class="btn go" href="#'+h+'">'+t+'</a>';}
 
 // ---------- justice ----------
-var JUSTICE={decisions:[]},jst={q:"",parti:"",cat:"",statut:"",de:2000,n:20,sel:null};
-var STATUTS={definitive:"Définitive",appel:"En appel",cassation:"Pourvoi en cassation",relaxe:"Relaxe",inconnu:"Recours non précisé"};
-// Colonnes de la frise : même ordre que le graphique de casier-politique.fr
-var COLS=[["PCF",/^Parti communiste français/,"#D8232A"],["LFI",/France insoumise/,"#8A3FFC"],["Écolos",/Écologistes|Verts/,"#2F9E44"],["PS",/^Parti socialiste/,"#E8608F"],["Centre",/^(Mouvement démocrate|Union pour la démocratie|Renaissance|Union des démocrates et ind|Horizons|Les Centristes)/,"#E8912D"],["LR",/^Les Républicains/,"#3B5BDB"],["RN",/^Rassemblement national/,"#8B5A2B"],["Autres",/./,"#8C8BA3"]];
-function col(d){for(var i=0;i<COLS.length;i++)if(COLS[i][1].test(d.parti))return i;return COLS.length-1;}
-function yr(d){return +String(d.date).slice(0,4);}
-function jdate(s){s=String(s);return /-01-01$/.test(s)?s.slice(0,4):new Date(s+"T12:00:00").toLocaleDateString("fr-FR",/-01$/.test(s)?{month:"long",year:"numeric"}:{day:"numeric",month:"long",year:"numeric"});}
-function jlist(){
-  var q=norm(jst.q);
-  return (JUSTICE.decisions||[]).map(function(d,i){d.i=i;return d;}).filter(function(d){return yr(d)>=jst.de&&(jst.parti===""||col(d)===+jst.parti)&&(!jst.cat||(d.categories||[]).indexOf(jst.cat)>=0)&&(!jst.statut||d.statut===jst.statut)&&(!q||norm([d.personne,d.parti,d.motif,d.affaire].join(" ")).indexOf(q)>=0);});
+// Uniquement des totaux par parti et par période : aucun nom ici, le détail est sur casier-politique.fr
+var JUSTICE=null,jvue="hemi",JCOL={PCF:"#D8232A",LFI:"#8A3FFC","Écolos":"#2F9E44",PS:"#E8608F",Centre:"#E8912D",LR:"#4C6EF5",RN:"#9C6B3F",Autres:"#8C8BA3"};
+function jper(i){var a=JUSTICE.depuis+i*JUSTICE.pas,y=new Date().getFullYear();return a+JUSTICE.pas-1>=y?"Depuis "+a:a+" à "+(a+JUSTICE.pas-1);}
+// Un rond par condamnation, tous de la même taille, serrés autour du centre de la case
+function jamas(n){
+  var p=[],i,j,d=9.6,h=d*.866;
+  for(j=-9;j<=9;j++)for(i=-6;i<=6;i++)p.push([i*d+(j%2?d/2:0),j*h]);
+  p.sort(function(a,b){return Math.hypot(a[0]*1.45,a[1])-Math.hypot(b[0]*1.45,b[1])||a[1]-b[1]||a[0]-b[0];});
+  return p.slice(0,n);
 }
-// Un rond par fiche : la hauteur donne l'année, la taille la durée de prison. Les ronds se poussent sans se recouvrir.
-// Toutes les colonnes tiennent toujours dans l'écran : aucun parti ne doit être caché.
-function frise(list){
-  var room=Math.max(280,app.clientWidth-36),small=room<560,y1=new Date().getFullYear(),y0=jst.de,n=y1-y0+1;
-  var step=n>16?(small?44:26):n>7?52:80,cs=COLS.map(function(c,i){return {n:c[0],c:c[2],p:[],w:0};});
-  list.slice().sort(function(a,b){return (b.mois||0)-(a.mois||0);}).forEach(function(d){
-    var c=cs[col(d)],r=4.5+Math.min(7.5,Math.sqrt(d.mois||0)),yc=(y1-yr(d)+.5)*step,best=null,m=Math.max(0,step/2-r-1);
-    for(var x=0;!best;x=x>0?-x:-x+2)[0,-m,m,-m/2,m/2].some(function(dy){
-      if(c.p.some(function(o){return Math.hypot(o.x-x,o.y-yc-dy)<o.r+r+1;}))return false;best={x:x,y:yc+dy,r:r,d:d};return true;});
-    c.p.push(best);c.w=Math.max(c.w,Math.abs(best.x)+r);
-  });
-  cs=cs.filter(function(c){return c.p.length;});
-  var W=360,fs=12,X,i;
-  for(i=0;i<4;i++){X=fs*2.7;cs.forEach(function(c){var h=Math.max(c.w+4,c.n.length*fs*.31+3);c.x=X+h;X+=2*h;});W=Math.max(X,room);fs=Math.max(12,11*W/room);}
-  var top=fs*2,H=top+n*step+4,sh=(W-X)/2,s="",ax=' class="ax" style="font-size:'+fs.toFixed(1)+'px';
-  for(var y=y1;y>=y0;y--){var yy=top+(y1-y+.5)*step;if(y%5===0||n<=7)s+='<text x="0" y="'+(yy+fs*.35)+'"'+ax+'">'+y+'</text><line x1="'+fs*2.6+'" x2="'+W+'" y1="'+yy+'" y2="'+yy+'" stroke="var(--line)"/>';}
-  cs.forEach(function(c){s+='<text x="'+(c.x+sh)+'" y="'+fs+'" text-anchor="middle"'+ax+';fill:var(--ink)">'+c.n+'</text>';c.p.forEach(function(o){s+='<circle data-id="'+o.d.i+'" cx="'+(c.x+sh+o.x).toFixed(1)+'" cy="'+(top+o.y).toFixed(1)+'" r="'+o.r.toFixed(1)+'" fill="'+c.c+'"'+(jst.sel===o.d.i?' stroke="var(--ink)" stroke-width="4"':'')+'><title>'+esc(o.d.personne+", "+yr(o.d))+'</title></circle>';});});
-  return '<div class="frise"><svg data-act="jsel" viewBox="0 0 '+W.toFixed(0)+' '+H.toFixed(0)+'" role="img" aria-label="'+list.length+' condamnations par année et par parti ; le détail est dans la liste sous le graphique">'+s+'</svg></div>';
+function frise(){
+  var J=JUSTICE,W=Math.max(320,Math.min(720,app.clientWidth-36)),np=J.partis[0].n.length,s="",y=38,i,k;
+  var am=J.partis.map(function(p){return p.n.map(jamas);}),dem=function(l,c){return l.reduce(function(m,q){return Math.max(m,Math.abs(q[c]));},0)+5;};
+  var w=am.map(function(l,q){return Math.max(J.partis[q].nom.length*3.6+2,Math.max.apply(null,l.map(function(x){return dem(x,0);})));});
+  var tot=w.reduce(function(a,b){return a+2*b;},0),esp=Math.max(2,(W-tot)/w.length),L=Math.max(W,tot+esp*w.length),x=0,cx=w.map(function(v){var c=x+esp/2+v;x+=2*v+esp;return c;});
+  J.partis.forEach(function(p,q){s+='<text x="'+cx[q].toFixed(1)+'" y="12" text-anchor="middle" class="ax" style="fill:var(--ink)">'+esc(p.nom)+'</text><text x="'+cx[q].toFixed(1)+'" y="28" text-anchor="middle" class="ax">'+p.n.reduce(function(a,b){return a+b;},0)+'</text>';});
+  for(i=np-1;i>=0;i--){
+    var h=Math.max.apply(null,am.map(function(l){return dem(l[i],1);}));
+    s+='<line x1="0" x2="'+L.toFixed(0)+'" y1="'+y+'" y2="'+y+'" stroke="var(--line)"/><text x="0" y="'+(y+15)+'" class="ax">'+jper(i)+'</text>';y+=22+h;
+    for(k=0;k<am.length;k++)am[k][i].forEach(function(q){s+='<circle cx="'+(cx[k]+q[0]).toFixed(1)+'" cy="'+(y+q[1]).toFixed(1)+'" r="4.4" fill="'+(JCOL[J.partis[k].nom]||JCOL.Autres)+'"/>';});
+    y+=h+8;
+  }
+  return '<div class="frise"><svg viewBox="0 0 '+L.toFixed(0)+' '+y.toFixed(0)+'" role="img" aria-label="'+J.total+' condamnations, un rond chacune, par parti et par période ; les chiffres sont dans le tableau sous le graphique">'+s+'</svg></div>';
 }
-function jcard(d){
-  var fin=d.statut==="definitive",rel=d.statut==="relaxe";
-  return '<article class="card"><div class="row"><h3>'+esc(d.personne)+'</h3><span class="tag">'+esc(STATUTS[d.statut]||d.statut)+'</span></div><p class="small muted">'+esc(d.parti)+(d.mandat?" · "+esc(d.mandat):"")+'</p><p>'+esc(up1(d.motif))+'</p><p class="small">'+jdate(d.date)+(d.juridiction?" · "+esc(d.juridiction):"")+(d.peine?"<br>"+esc(up1(d.peine)):"")+'</p>'+
-   (fin||rel?'':'<p class="note">'+(d.statut==="inconnu"?"On ne sait pas si un recours est en cours ou possible. Si c'est le cas, la personne reste présumée innocente.":"Décision non définitive : la personne reste présumée innocente.")+'</p>')+
-   (d.source_url?'<a class="textbtn" href="'+url(d.source_url)+'" target="_blank" rel="noopener">'+esc(d.source_label||"Voir la source")+' ↗</a>':'')+(d.verifie_le?'<span class="note">Vérifié à la main le '+jdate(d.verifie_le)+'</span>':'')+'</article>';
+function jsum(p){return p.n.reduce(function(a,b){return a+b;},0);}
+// Les mêmes ronds rangés de gauche à droite comme dans la salle. « Autres » n'a pas de place unique : à part, dessous
+function jhemi(){
+  var P=JUSTICE.partis.filter(function(p){return p.nom!=="Autres";}),O=JUSTICE.partis.filter(function(p){return p.nom==="Autres";})[0],n=P.reduce(function(a,p){return a+jsum(p);},0);
+  var R0=64,d=10.6,rows=1,cap=function(k){var t=0,i;for(i=0;i<k;i++)t+=Math.floor(Math.PI*(R0+i*d)/d)+1;return t;};while(cap(rows)<n)rows++;
+  var rad=[],tot=0,i,j,seats=[],left=n;for(i=0;i<rows;i++){rad.push(R0+i*d);tot+=R0+i*d;}
+  rad.forEach(function(q,i){var m=i===rows-1?left:Math.round(n*q/tot);left-=m;for(j=0;j<m;j++)seats.push([m<2?Math.PI/2:Math.PI*(1-j/(m-1)),q]);});
+  seats.sort(function(a,b){return b[0]-a[0]||a[1]-b[1];});
+  var ext=rad[rows-1]+6,W=2*ext,s="",k=0;
+  P.forEach(function(p){for(var c=jsum(p);c>0;c--){var q=seats[k++];s+='<circle cx="'+(ext+Math.cos(q[0])*q[1]).toFixed(1)+'" cy="'+(ext-Math.sin(q[0])*q[1]).toFixed(1)+'" r="4.4" fill="'+JCOL[p.nom]+'"/>';}});
+  s+='<text x="'+ext+'" y="'+(ext-14)+'" text-anchor="middle" class="ax" style="font-size:26px;fill:var(--ink)">'+n+'</text><text x="'+ext+'" y="'+(ext+2)+'" text-anchor="middle" class="ax" style="font-size:11px">condamnations</text>';
+  var H=ext+8;
+  if(O){var m=jsum(O),par=Math.floor(W/d)-1;H+=22;s+='<text x="'+ext+'" y="'+(H-4)+'" text-anchor="middle" class="ax">'+m+' dans d\'autres partis ou sans parti</text>';for(i=0;i<m;i++){var l=Math.floor(i/par),nl=Math.min(par,m-l*par);s+='<circle cx="'+(ext+(i%par-(nl-1)/2)*d).toFixed(1)+'" cy="'+(H+10+l*d).toFixed(1)+'" r="4.4" fill="'+JCOL.Autres+'"/>';}H+=10+Math.ceil(m/par)*d;}
+  return '<div class="frise jh"><svg viewBox="0 0 '+W.toFixed(0)+' '+H.toFixed(0)+'" role="img" aria-label="'+JUSTICE.total+' condamnations, un rond chacune, rangées par parti de la gauche à la droite">'+s+'</svg></div><div class="jl">'+P.map(function(p){return '<span>'+swatch(JCOL[p.nom])+p.nom+' <b>'+jsum(p)+'</b></span>';}).join("")+'</div><p class="note">Les partis sont placés de la gauche à la droite, comme dans la salle. Ce ne sont pas des sièges : plus un parti a de ronds, plus il a de condamnations.</p>';
 }
-function sel(id,label,opts,val){return '<label class="small" for="'+id+'">'+label+'<select id="'+id+'">'+opts.map(function(o){return '<option value="'+esc(o[0])+'"'+(String(o[0])===String(val)?" selected":"")+'>'+esc(o[1])+'</option>';}).join("")+'</select></label>';}
 function viewJustice(){
-  var D=JUSTICE.decisions||[],S=JUSTICE.source,h=head("Justice","Condamnations de personnalités politiques depuis 2000",["plus","Plus"]);
-  if(!D.length)return h+empty("Aucune décision disponible pour le moment.")+linkCard("scale","casier-politique.fr","","https://casier-politique.fr/",true);
-  var L=jlist(),cats=[],s=L.filter(function(d){return d.i===jst.sel;})[0],yn=new Date().getFullYear();
-  D.forEach(function(d){(d.categories||[]).forEach(function(c){if(cats.indexOf(c)<0)cats.push(c);});});cats.sort();
-  h+=searchBox("jq","Nom, parti, infraction",jst.q)+'<div class="filters">'+
-   sel("jparti","Parti",[["","Tous"]].concat(COLS.map(function(c,i){return [i,c[0]];})),jst.parti)+
-   sel("jcat","Infraction",[["","Toutes"]].concat(cats.map(function(c){return [c,c];})),jst.cat)+
-   sel("jstatut","Recours",[["","Tous"]].concat(["definitive","inconnu","appel","cassation"].map(function(k){return [k,STATUTS[k]];})),jst.statut)+
-   sel("jde","Période",[[2000,"Depuis 2000"],[2010,"Depuis 2010"],[2020,"Depuis 2020"],[yn-1,"Depuis "+(yn-1)]],jst.de)+'</div>';
-  h+='<section class="card"><h2>'+pl(L.length,"condamnation")+'</h2>'+(L.length?'<p class="small muted">Touchez un rond pour ouvrir la fiche. Plus il est gros, plus la peine de prison est longue, sursis compris.</p>'+frise(L):'<p class="muted">Rien ne correspond à ces filtres.</p>')+'</section>';
-  h+='<div id="jfiche" aria-live="polite">'+(s?jcard(s):'')+'</div>';
-  h+='<details class="card"><summary>À savoir avant de comparer'+ic("chev")+'</summary><div class="def"><p>Ce graphique ne classe pas les partis. Un grand parti ancien, avec beaucoup d\'élus, a forcément plus de condamnations qu\'un petit parti récent.</p>'+
-   (S?'<p>'+S.gardees+' fiches sur '+S.total+' sont reprises. Hémiclair a écarté les plus anciennes, celles qui ne sont pas pénales et celles où une relaxe, une annulation ou une amnistie est évoquée. Ce tri automatique ne touche pas tous les partis de la même façon.</p>':'')+
-   '<p>« Centre » réunit MoDem, Renaissance, UDF, UDI, Horizons et Les Centristes. Les Républicains comprennent le RPR et l\'UMP ; le Rassemblement national comprend le Front national.</p></div></details>';
-  h+=sec("Les fiches")+L.slice(0,jst.n).map(jcard).join("")+(L.length>jst.n?'<button class="btn" data-act="jmore">Voir '+Math.min(20,L.length-jst.n)+' fiches de plus</button>':'');
-  if(S)h+='<p class="note">Données : <a href="'+url(S.url)+'" target="_blank" rel="noopener">'+esc(S.nom)+'</a>, '+esc(S.auteur)+', licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener">'+esc(S.licence)+'</a>, sélectionnées et simplifiées par Hémiclair. Elles sont extraites automatiquement de Wikipédia et peuvent contenir des erreurs. Mise à jour : '+jdate(S.maj)+'.</p>';
+  var J=JUSTICE,V=jvue,U="https://casier-politique.fr/",src='<p class="note">Source : '+srcA("casier-politique.fr",U)+', d\'après Wikipédia.</p>',h=head("Justice","Les condamnations de personnalités politiques, parti par parti",["plus","Plus"]);
+  if(!J)return h+empty("Les chiffres ne sont pas disponibles pour le moment.")+linkCard("scale","casier-politique.fr","Les chiffres à la source",U,true);
+  h+='<section class="card"><h2>'+J.total+' condamnations depuis '+J.depuis+'</h2><p class="small muted">Un rond, une condamnation. Elles concernent '+J.personnes+' personnes.</p><div class="seg"><button data-act="jvue" data-v="hemi" aria-pressed="'+(V==="hemi")+'">Hémicycle</button><button data-act="jvue" data-v="temps" aria-pressed="'+(V!=="hemi")+'">Dans le temps</button></div>'+(V==="hemi"?jhemi():frise())+src+'</section>';
+  h+=linkCard("scale","Voir le détail","Qui, quand et pourquoi, sur casier-politique.fr",U,true);
+  h+='<details class="card" open><summary>À savoir avant de comparer'+ic("chev")+'</summary><div class="def"><p>Ce graphique ne classe pas les partis. Un grand parti ancien, avec beaucoup d\'élus, a forcément plus de condamnations qu\'un petit parti récent. Les années récentes sont aussi mieux documentées.</p><p>Certaines décisions peuvent encore faire l\'objet d\'un recours : la personne reste alors présumée innocente.</p><p>« Centre » réunit MoDem, Renaissance, UDF, UDI, Horizons et Les Centristes. LR comprend le RPR et l\'UMP. RN comprend le Front national. « Autres » réunit tous les autres partis et les personnes sans parti.</p></div></details>';
+  h+='<details class="card"><summary>Les chiffres'+ic("chev")+'</summary><div class="def"><table class="jt"><thead><tr><th scope="col">Parti</th><th scope="col">Condamnations</th><th scope="col">Personnes</th></tr></thead><tbody>'+J.partis.map(function(p){return '<tr><th scope="row">'+esc(p.nom)+'</th><td>'+p.n.reduce(function(a,b){return a+b;},0)+'</td><td>'+p.personnes+'</td></tr>';}).join("")+'</tbody></table><p class="small muted">Une personne condamnée sous deux partis est comptée dans les deux.</p>'+src+'</div></details>';
+  h+='<p class="note">Données : <a href="'+U+'" target="_blank" rel="noopener">casier-politique.fr</a>, Raphaël Jolivet, licence <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr" target="_blank" rel="noopener">'+esc(J.licence)+'</a>. Hémiclair reprend ses chiffres et les regroupe par parti et par période, sans aucun nom. Ils sont tirés automatiquement de Wikipédia et peuvent contenir des erreurs. Mise à jour : '+new Date(J.maj+"T12:00:00").toLocaleDateString("fr-FR",{day:"numeric",month:"long",year:"numeric"})+'.</p>';
   return h+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler une erreur</span></button>';
 }
 function viewMore(){
   var dark=theme()==="dark";
-  return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("film","Stories du jour","L'essentiel, les titres et les votes, à partager","#stories")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE.decisions.length?linkCard("scale","Justice","Les condamnations de personnalités politiques","#justice"):"")+
+  return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("film","Stories du jour","L'essentiel, les titres et les votes, à partager","#stories")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE?linkCard("scale","Justice","Les condamnations, parti par parti","#justice"):"")+
    sec("Couleurs")+'<div class="pals">'+PALS.map(function(p){return '<button class="card" data-act="pal" data-v="'+p[0]+'" aria-pressed="'+(pal()===p[0])+'"><span class="pv" style="background:'+p[2]+'"><i style="background:'+p[3]+'"></i><i style="background:'+p[4]+'"></i></span>'+p[1]+'</button>';}).join("")+'</div>'+
    sec("Réglages")+(pal()==="neon"?'<p class="note">Le thème Néon est toujours en mode nuit.</p>':'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button>')+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
    '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
@@ -732,8 +728,7 @@ function route(){
   app.dataset.page=h.split("-")[0];
   app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):h.indexOf("elu-")===0?viewElu(h.slice(4)):VIEWS[h]();
   $("tabs").innerHTML=TABS.map(function(t){return t?'<a href="#'+t[0]+'"'+(t[0]===cur?' aria-current="page"':'')+'>'+ic(t[2])+t[1]+'</a>':'<button data-act="flash" aria-label="Voir l\'essentiel en 1 minute">'+ic("play",30)+'</button>';}).join("");
-  field("q",st,"q");field("depq",dst,"q");field("jq",jst,"q");field("gq",gst,"q");
-  [["jparti","parti"],["jcat","cat"],["jstatut","statut"],["jde","de"]].forEach(function(x){var e=$(x[0]);if(e)e.addEventListener("change",function(){jst[x[1]]=x[1]==="de"?+e.value:e.value;jst.sel=null;jst.n=20;route();$(x[0]).focus();});});
+  field("q",st,"q");field("depq",dst,"q");field("gq",gst,"q");
   var s=$("depSel");if(s)s.addEventListener("change",function(){dst.dep=s.value;dst.q="";route();});
 }
 // Un champ de recherche redessine la liste sans perdre le curseur
@@ -915,17 +910,14 @@ var ACT={
  all:function(){st.all=!st.all;route();window.scrollTo(0,0);},
  myvote:function(b){store("civitas-vote-"+b.dataset.id,b.dataset.v);if($("flash").hidden)route();else drawFlash();},
  back:function(){if(trail.length>1)history.back();else location.hash="votes";},
+ jvue:function(b){jvue=b.dataset.v;route();var n=document.querySelector('[data-act=jvue][data-v="'+jvue+'"]');if(n)n.focus({preventScroll:true});},
  uptab:function(b){upTab=b.dataset.v;route();},
  deppick:function(b){store("civitas-depute",b.dataset.id);dst.choosing=false;if(hash()!=="depute")location.hash="depute";else route();window.scrollTo(0,0);},
  depchange:function(){dst.choosing=true;route();window.scrollTo(0,0);},
- jsel:function(b,e){
-  var best=null,dm=22;b.querySelectorAll("circle").forEach(function(c){var q=c.getBoundingClientRect(),d=Math.hypot(q.left+q.width/2-e.clientX,q.top+q.height/2-e.clientY);if(d<dm){dm=d;best=c;}});
-  if(!best)return;jst.sel=+best.dataset.id;route();$("jfiche").scrollIntoView({block:"center",behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});},
  grp:function(b){gst.g=b.dataset.v;gst.id="";route();if(gst.g)$("gtop").scrollIntoView({block:"center"});else window.scrollTo(0,0);},
  seat:function(b,e){
   var best=null,dm=26;b.querySelectorAll("circle[data-id]").forEach(function(c){var q=c.getBoundingClientRect(),d=Math.hypot(q.left+q.width/2-e.clientX,q.top+q.height/2-e.clientY);if(d<dm){dm=d;best=c;}});
   if(!best)return;var d=DEP.deputes.filter(function(x){return x.id===best.dataset.id;})[0];gst.id=d.id;gst.g=d.g;gst.q="";route();},
- jmore:function(){jst.n+=20;route();},
  bug:function(){$("sheet").hidden=false;$("bugMsg").hidden=true;$("bugText").focus();}
 };
 document.addEventListener("click",function(e){var b=e.target.closest("[data-act]");if(b&&ACT[b.dataset.act])ACT[b.dataset.act](b,e);});
@@ -951,7 +943,7 @@ $("bugForm").addEventListener("submit",function(e){
 });
 
 // ---------- chargement ----------
-fetch("data/justice.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.decisions){JUSTICE=j;if(/^(justice|plus)$/.test(hash()))route();}}).catch(function(){});
+fetch("data/justice-partis.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.partis){JUSTICE=j;if(/^(justice|plus)$/.test(hash()))(typeof refresh==="function"?refresh:route)();}}).catch(function(){});
 fetch("data/data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
   ["an","eu","news","agenda","petitions"].forEach(function(k){DATA[k]=d[k]||[];});DATA.updated=d.updated;loaded=true;route();
   // Première ouverture, sur l'accueil seulement : un lien partagé vers un vote s'ouvre directement
