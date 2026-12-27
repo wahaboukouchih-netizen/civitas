@@ -143,7 +143,7 @@ details p{padding-top:8px}
 .filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .filters select{height:48px;margin-top:4px;font-weight:800;text-overflow:ellipsis}
 .frise{margin-inline:-6px}.frise svg{display:block;width:100%;height:auto}
-.jh{width:100%;max-width:560px;margin:14px auto 0}.jl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:12px 0}.jl span{display:inline-flex;align-items:center;font-weight:700}.jl b{margin-left:6px}.jt{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.jt th,.jt td{padding:8px 4px;text-align:right;border-bottom:1px solid var(--line)}.jt th:first-child{text-align:left}.ax{font:800 12px Nunito,system-ui,sans-serif;fill:var(--muted)}
+.jh{width:100%;max-width:560px;margin:14px auto 0}.jl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 16px;margin:12px 0}.jl span{display:inline-flex;align-items:center;font-weight:700}.jl b{margin-left:6px}.vids{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px 12px;grid-column:1/-1}.vids figure{margin:0}.vids video{display:block;width:100%;aspect-ratio:9/16;border-radius:20px;background:var(--hero);object-fit:cover}.vids figcaption{font-weight:800;padding:8px 4px 0}@media(max-width:999.98px){.tabs .t-actus{display:none}}.jt{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}.jt th,.jt td{padding:8px 4px;text-align:right;border-bottom:1px solid var(--line)}.jt th:first-child{text-align:left}.ax{font:800 12px Nunito,system-ui,sans-serif;fill:var(--muted)}
 
 
 /* Barre du bas */
@@ -269,6 +269,7 @@ var ICONS={
  more:'<path d="M4 7h16M4 12h16M4 17h10"/>',
  yes:'<path d="M4 12l5 5L20 6"/>',no:'<path d="M6 6l12 12M18 6L6 18"/>',
  mail:'<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/>',tel:'<path d="M6 3h3l2 5-2.500 1.500a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/>',pin:'<path d="M12 21s7-6.500 7-12a7 7 0 0 0-14 0c0 5.500 7 12 7 12z"/><circle cx="12" cy="9" r="2.500"/>',
+ key:'<circle cx="8" cy="15" r="4.500"/><path d="M11.500 11.500L20 3M16 7l3 3"/>',bank:'<path d="M3 9l9-6 9 6M4 9h16M6 9v9M10 9v9M14 9v9M18 9v9M3 20h18"/>',
  flag:'<path d="M5 21V4h13l-3 4 3 4H5"/>'
 };
 function ic(n,s){s=s||24;return '<svg width="'+s+'" height="'+s+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+ICONS[n]+'</svg>';}
@@ -424,7 +425,7 @@ function age(iso){var n=new Date(iso+"T12:00:00"),t=new Date();if(!iso||isNaN(n)
 function depRow(d){return '<a class="card link" href="#elu-'+esc(d.id)+'">'+swatch(gcol(d.g))+'<span>'+esc(d.nom)+'<br><span class="small muted">'+esc(d.depNom)+', '+circo(d)+'</span></span>'+ic("next")+'</a>';}
 function viewDeputes(){
   loadDep();loadSeats();
-  var h=head("Nos députés","Qui sont-ils, et où siègent-ils ?",["plus","Plus"]);
+  var h=head("Nos députés","Qui sont-ils, et où siègent-ils ?",["cles","Les clés"]);
   if(!DEP)return h+empty(dst.failed?"La liste des députés n'est pas disponible pour le moment.":"Chargement de la liste des députés…");
   if(!DEP.groupes)return h+empty("Cette page arrive avec la prochaine mise à jour des données.");
   var q=norm(gst.q),G=groupsLR(),cur=G.filter(function(x){return x.g.abr===gst.g;})[0],sel=DEP.deputes.filter(function(d){return d.id===gst.id;})[0];
@@ -477,9 +478,9 @@ function viewHome(){
   h+=tile("user",d?esc(d.nom):"Mon député",d&&k&&posOf(d,k.id)?"Dernier grand texte : "+POS[posOf(d,k.id)].toLowerCase():"Comment vote-t-il ? Choisissez-le","depute");
   h+=tile("cal","À venir",nx?up1(fdate(nx.iso,true)):"Prochaines séances et pétitions","avenir");
   h+=tile("globe","Europe",eu?resWord(eu)+" : "+esc(parts(eu).t):"Les votes européens","europe");
-  h+=tile("book","Comprendre","49.3, censure, navette : les mots expliqués","comprendre");
+  h+=tile("key","Les clés","Programmes, institutions, mots : tout s'éclaire","cles");
   h+='</div>';
-  h+=linkCard("ballot","Nos députés","Touchez l'hémicycle pour voir qui est qui","#deputes")+direct();
+  h+=linkCard("ballot","Nos députés","Touchez l'hémicycle pour voir qui est qui","#deputes")+linkCard("doc","Que proposent les partis ?","Leurs programmes, sans intermédiaire","#programmes")+direct();
   if(k)h+=sec("Le dernier grand vote","votes","Tous les votes")+voteCard(k);
   if(DATA.news.length)h+=sec("À la une","actus","Toute l'actu")+DATA.news.slice(0,4).map(newsCard).join("");
   return h;
@@ -631,7 +632,50 @@ var WORDS=[
  ["europe-parlement","Parlement européen","720 députés élus pour cinq ans dans les 27 pays de l'Union, dont 81 en France. Il décide des lois européennes avec le Conseil, qui réunit les gouvernements.",function(){return hemi([["p",81]],720,"81 sièges français sur 720")+'<p class="small" style="text-align:center">En bleu, les 81 élus français. Dans la vraie salle, ils siègent par groupe politique et non par pays.</p>';},["euro","eur2"]],
  ["petition","Pétition à l'Assemblée","Chaque pétition recevable est envoyée à une commission. Un député rapporteur l'étudie, puis la commission la classe ou l'examine.",function(){return flow([["100 000 signatures","La pétition est mise en ligne sur le site de l'Assemblée"],["500 000 signatures","venues d'au moins 30 départements ou collectivités d'outre-mer : un débat en séance devient possible, mais pas automatique","end"]]);},["peti"]]
 ];
-function viewLearn(){return head("Comprendre","Touchez un mot pour l'ouvrir",["plus","Plus"])+WORDS.map(function(w){return '<details class="card"><summary>'+w[1]+ic("chev")+'</summary><div class="def"><p>'+w[2]+'</p>'+(w[3]?w[3]():'')+'<p class="note">Source : '+w[4].map(function(k){return '<a href="'+esc(SRC[k][1])+'" target="_blank" rel="noopener">'+SRC[k][0]+' ↗</a>';}).join(" ; ")+'</p></div></details>';}).join("")+'<p class="note">Définitions vérifiées le 26 décembre 2026.</p>';}
+// ---------- les clés : la catégorie pour comprendre et s'informer ----------
+// Pour ajouter une rubrique plus tard : une ligne ici, et sa page dans VIEWS.
+var VIDEOS=false; // passer à true une fois les fichiers du dossier videos/ en ligne
+function rubriques(){return [
+ ["doc","Que proposent les partis ?","Leurs programmes, sans intermédiaire","programmes"],
+ ["bank","Qui décide de quoi ?","Président, gouvernement, députés, sénateurs","institutions"],
+
+ ["book","La politique sans jargon","Navette, censure, amendement : tout s'éclaire","comprendre"],
+ ["ballot","Nos députés","Qui sont-ils, et où siègent-ils ?","deputes"]
+].concat(VIDEOS?[["film","En vidéo","Le 49.3, une loi, un vote : 20 secondes chacun","videos"]]:[]).concat(JUSTICE?[["scale","Justice","Les condamnations, parti par parti","justice"]]:[]);}
+function viewCles(){return head("Les clés","Tout pour vous faire votre propre avis")+rubriques().map(function(x){return linkCard(x[0],x[1],x[2],"#"+x[3]);}).join("");}
+// Faits vérifiés le 27 décembre 2026 sur les pages officielles indiquées et dans la Constitution.
+var INST=[
+ ["Le président de la République","Il est élu pour 5 ans par tous les électeurs, et pas plus de deux fois de suite. Il nomme le Premier ministre, promulgue les lois et peut dissoudre l'Assemblée.","Élysée","https://www.elysee.fr/la-presidence/le-role-du-president"],
+ ["Le gouvernement","Dirigé par le Premier ministre, il décide de la politique du pays et la met en œuvre. L'Assemblée peut le renverser, pas le Sénat.","Élysée","https://www.elysee.fr/la-presidence/les-institutions-de-la-cinquieme-republique"],
+ ["L'Assemblée nationale","577 députés, élus pour 5 ans par tous les électeurs. Avec le Sénat, elle vote les lois et contrôle le gouvernement. En cas de désaccord entre les deux, elle peut avoir le dernier mot si le gouvernement le lui demande.","Assemblée nationale","https://www.assemblee-nationale.fr/dyn/role-et-pouvoir-de-assemblee"],
+ ["Le Sénat","348 sénateurs, élus pour 6 ans, surtout par des élus locaux. La moitié est renouvelée tous les 3 ans. Il vote aussi les lois, et ne peut pas être dissous.","Sénat","https://www.senat.fr/connaitre-le-senat/role-et-fonctionnement.html"],
+ ["Le Conseil constitutionnel","Il vérifie que les lois respectent la Constitution. Neuf membres nommés pour 9 ans, une seule fois. Les anciens présidents de la République peuvent aussi y siéger.","Conseil constitutionnel","https://www.conseil-constitutionnel.fr/le-conseil-constitutionnel/presentation-generale"]
+];
+function viewInst(){return head("Qui décide de quoi ?","Les institutions, en deux phrases",["cles","Les clés"])+INST.map(function(x){return '<section class="card"><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p><p class="note">Source : '+srcA(x[2],x[3])+'.</p></section>';}).join("");}
+var VIDS=[["loi","De l'idée à la loi"],["vote","Lire un vote"],["493","Le 49.3"],["censure","La motion de censure"],["projet","Projet ou proposition de loi ?"],["main-levee","Le vote à main levée"],["europe","Le Parlement européen"],["petition","Les pétitions"],["ecrire","Écrire à son député"]];
+function viewVids(){return head("En vidéo","Une idée, une vingtaine de secondes",["cles","Les clés"])+'<div class="vids">'+VIDS.map(function(v){return '<figure><video controls playsinline preload="none" poster="videos/'+v[0]+'.jpg" src="videos/'+v[0]+'.mp4" aria-label="'+esc(v[1])+'"></video><figcaption>'+esc(v[1])+'</figcaption></figure>';}).join("")+'</div><p class="note">Vidéos faites par Hémiclair, sans voix : tout est écrit à l\'écran. Les sources de chaque explication sont dans '+'<a href="#comprendre">La politique sans jargon</a>.</p>';}
+
+// ---------- programmes ----------
+// Le parti principal de chaque groupe de l'Assemblée, de la gauche à la droite de la salle.
+// Liens relevés le 27 décembre 2026 sur les sites officiels des partis ; Hémiclair ne résume pas et ne commente pas.
+var PROG=[
+ ["Parti communiste français","Les propositions de Fabien Roussel pour 2027","https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions","#D8232A"],
+ ["La France insoumise","« L'Avenir en commun », le programme de Jean-Luc Mélenchon pour 2027","https://melenchon2027.fr/programme/livre/","#8A3FFC"],
+ ["Les Écologistes","Leur projet pour 2027","https://www.lesecologistes.fr/pages/6ImK65GKUnvibm33WGkjkj/projet-2027","#2F9E44"],
+ ["Parti socialiste","Leur projet","https://projet-socialiste.fr/","#E8608F"],
+ ["MoDem","Leurs priorités, thème par thème. Pas de programme complet sur leur site","https://www.mouvementdemocrate.fr/","#E8912D"],
+ ["Renaissance","Leurs propositions, issues de leurs conventions (PDF)","https://doc.parti.re/Conventions-thematiques_Nouvelle-donne.pdf","#7B4591"],
+ ["Horizons","Leur manifeste","https://horizonsleparti.fr/le-manifeste/","#2BA6CB"],
+ ["Les Républicains","Leurs propositions","https://republicains.fr/nos-propositions/","#4C6EF5"],
+ ["Union des droites pour la République","Pas de programme complet sur leur site : voici leur site officiel","https://www.udr.fr/","#3367A7"],
+ ["Rassemblement national","Leur programme des législatives de 2024 (PDF)","https://rassemblementnational.fr/documents/202406-programme.pdf","#9C6B3F"]
+];
+function viewProg(){
+  return head("Que proposent les partis ?","Lisez leurs programmes, sans intermédiaire",["cles","Les clés"])+
+   PROG.map(function(p){return '<a class="card link" href="'+p[2]+'" target="_blank" rel="noopener">'+swatch(p[3])+'<span>'+esc(p[0])+'<br><span class="small muted">'+esc(p[1])+'</span></span>'+ic("next",20)+'</a>';}).join("")+
+   '<p class="note">Le parti principal de chaque groupe de l\'Assemblée, de la gauche à la droite de la salle. Chaque lien mène au site officiel du parti ou de son candidat : Hémiclair ne résume pas, ne note pas et ne recommande personne. Liens relevés le 27 décembre 2026.</p><button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un lien à corriger</span></button>';
+}
+function viewLearn(){return head("La politique sans jargon","Touchez un mot pour l'ouvrir",["cles","Les clés"])+WORDS.map(function(w){return '<details class="card"><summary>'+w[1]+ic("chev")+'</summary><div class="def"><p>'+w[2]+'</p>'+(w[3]?w[3]():'')+'<p class="note">Source : '+w[4].map(function(k){return '<a href="'+esc(SRC[k][1])+'" target="_blank" rel="noopener">'+SRC[k][0]+' ↗</a>';}).join(" ; ")+'</p></div></details>';}).join("")+'<p class="note">Définitions vérifiées le 26 décembre 2026.</p>';}
 
 // ---------- comment ça marche ----------
 function viewHelp(){
@@ -643,7 +687,8 @@ function viewHelp(){
    ["Écrire à un député, ou l'appeler","Ouvrez sa fiche, avec « Mon député » ou « Nos députés ». Sous ses chiffres, vous trouvez son adresse e-mail et, s'ils sont publiés, le téléphone et l'adresse de sa permanence.",go2("deputes","Chercher un député")],
    ["Savoir qui siège où","Dans « Nos députés », touchez un point de la salle : vous voyez qui occupe ce siège et son groupe. Vous pouvez aussi chercher un nom ou un département.",go2("deputes","Voir la salle")],
    ["Savoir ce qui va être débattu","« À venir » donne les prochaines séances de l'Assemblée. L'étiquette « Vote prévu » signale les points où un vote est annoncé.",go2("avenir","Voir les séances")],
-   ["Comprendre un mot","49.3, navette, motion de censure : « Comprendre » les explique en quelques lignes, avec un schéma et la source officielle.",go2("comprendre","Ouvrir les mots")],
+   ["Voir les programmes des partis","Dans « Les clés », chaque parti a son lien officiel. Vous y trouvez aussi les institutions en deux phrases.",go2("cles","Ouvrir Les clés")],
+   ["Comprendre un mot","49.3, navette, motion de censure : « La politique sans jargon » les explique en quelques lignes, avec un schéma et la source officielle.",go2("comprendre","Ouvrir les mots")],
    ["Partager en story ou en vidéo","« Stories du jour » prépare une vidéo de l'essentiel, des titres ou d'un vote. Touchez ensuite « Partager », puis Instagram ou une autre appli. Elle n'a pas de son : ajoutez une musique en la publiant.",go2("stories","Voir les stories")],
    ["Changer les couleurs","Dans « Plus », choisissez une palette, et le mode jour ou nuit.",go2("plus","Choisir mes couleurs")]
   ];
@@ -698,7 +743,7 @@ function jhemi(){
   return '<div class="frise jh"><svg viewBox="0 0 '+W.toFixed(0)+' '+H.toFixed(0)+'" role="img" aria-label="'+JUSTICE.total+' condamnations, un rond chacune, rangées par parti de la gauche à la droite">'+s+'</svg></div><div class="jl">'+P.map(function(p){return '<span>'+swatch(JCOL[p.nom])+p.nom+' <b>'+jsum(p)+'</b></span>';}).join("")+'</div><p class="note">Les partis sont placés de la gauche à la droite, comme dans la salle. Ce ne sont pas des sièges : plus un parti a de ronds, plus il a de condamnations.</p>';
 }
 function viewJustice(){
-  var J=JUSTICE,V=jvue,U="https://casier-politique.fr/",src='<p class="note">Source : '+srcA("casier-politique.fr",U)+', d\'après Wikipédia.</p>',h=head("Justice","Les condamnations de personnalités politiques, parti par parti",["plus","Plus"]);
+  var J=JUSTICE,V=jvue,U="https://casier-politique.fr/",src='<p class="note">Source : '+srcA("casier-politique.fr",U)+', d\'après Wikipédia.</p>',h=head("Justice","Les condamnations de personnalités politiques, parti par parti",["cles","Les clés"]);
   if(!J)return h+empty("Les chiffres ne sont pas disponibles pour le moment.")+linkCard("scale","casier-politique.fr","Les chiffres à la source",U,true);
   h+='<section class="card"><h2>'+J.total+' condamnations depuis '+J.depuis+'</h2><p class="small muted">Un rond, une condamnation. Elles concernent '+J.personnes+' personnes.</p><div class="seg"><button data-act="jvue" data-v="hemi" aria-pressed="'+(V==="hemi")+'">Hémicycle</button><button data-act="jvue" data-v="temps" aria-pressed="'+(V!=="hemi")+'">Dans le temps</button></div>'+(V==="hemi"?jhemi():frise())+src+'</section>';
   h+=linkCard("scale","Voir le détail","Qui, quand et pourquoi, sur casier-politique.fr",U,true);
@@ -709,25 +754,25 @@ function viewJustice(){
 }
 function viewMore(){
   var dark=theme()==="dark";
-  return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("film","Stories du jour","L'essentiel, les titres et les votes, à partager","#stories")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("ballot","Nos députés","Qui sont-ils, groupe par groupe","#deputes")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("book","Comprendre","Les mots de la politique, en clair","#comprendre")+(JUSTICE?linkCard("scale","Justice","Les condamnations, parti par parti","#justice"):"")+
+  return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("film","Stories du jour","L'essentiel, les titres et les votes, à partager","#stories")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("news","Actus","Les derniers titres politiques","#actus")+
    sec("Couleurs")+'<div class="pals">'+PALS.map(function(p){return '<button class="card" data-act="pal" data-v="'+p[0]+'" aria-pressed="'+(pal()===p[0])+'"><span class="pv" style="background:'+p[2]+'"><i style="background:'+p[3]+'"></i><i style="background:'+p[4]+'"></i></span>'+p[1]+'</button>';}).join("")+'</div>'+
    sec("Réglages")+(pal()==="neon"?'<p class="note">Le thème Néon est toujours en mode nuit.</p>':'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button>')+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
    '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
 }
 
 // ---------- navigation ----------
-var TABS=[["aujourdhui","Accueil","home"],["votes","Votes","ballot"],null,["actus","Actus","news"],["plus","Plus","more"]];
-var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,deputes:viewDeputes,justice:viewJustice,comprendre:viewLearn,aide:viewHelp,stories:viewStories,plus:viewMore,aujourdhui:viewHome};
+var TABS=[["aujourdhui","Accueil","home"],["votes","Votes","ballot"],null,["cles","Les clés","key"],["actus","Actus","news"],["plus","Plus","more"]];
+var VIEWS={votes:viewVotes,actus:viewNews,avenir:viewUpcoming,depute:viewDepute,deputes:viewDeputes,justice:viewJustice,comprendre:viewLearn,cles:viewCles,institutions:viewInst,programmes:viewProg,aide:viewHelp,stories:viewStories,plus:viewMore,aujourdhui:viewHome};
 function hash(){return (location.hash||"").slice(1)||"aujourdhui";}
 function route(){
   closeClip();
   if(!loaded)return;
-  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/^aide$|^stories$|avenir|justice|comprendre|depute|^elu-/.test(h)?"plus":h;
+  var h=hash(),cur=h.indexOf("vote-")===0?"votes":/^(justice|comprendre|programmes|institutions|deputes)$|^elu-/.test(h)?"cles":/^(aide|stories|avenir|depute)$/.test(h)?"plus":h;
   if(h==="europe"){st.inst="EU";st.cat="Tous";st.q="";history.replaceState(null,"","#votes");h=cur="votes";}
   if(h!=="votes"&&!VIEWS[h]&&h.indexOf("vote-")&&h.indexOf("elu-"))h=cur="aujourdhui";
   app.dataset.page=h.split("-")[0];
   app.innerHTML=h.indexOf("vote-")===0?viewVote(h.slice(5)):h.indexOf("elu-")===0?viewElu(h.slice(4)):VIEWS[h]();
-  $("tabs").innerHTML=TABS.map(function(t){return t?'<a href="#'+t[0]+'"'+(t[0]===cur?' aria-current="page"':'')+'>'+ic(t[2])+t[1]+'</a>':'<button data-act="flash" aria-label="Voir l\'essentiel en 1 minute">'+ic("play",30)+'</button>';}).join("");
+  $("tabs").innerHTML=TABS.map(function(t){return t?'<a class="t-'+t[0]+'" href="#'+t[0]+'"'+(t[0]===cur?' aria-current="page"':'')+'>'+ic(t[2])+t[1]+'</a>':'<button data-act="flash" aria-label="Voir l\'essentiel en 1 minute">'+ic("play",30)+'</button>';}).join("");
   field("q",st,"q");field("depq",dst,"q");field("gq",gst,"q");
   var s=$("depSel");if(s)s.addEventListener("change",function(){dst.dep=s.value;dst.q="";route();});
 }
@@ -943,7 +988,7 @@ $("bugForm").addEventListener("submit",function(e){
 });
 
 // ---------- chargement ----------
-fetch("data/justice-partis.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.partis){JUSTICE=j;if(/^(justice|plus)$/.test(hash()))(typeof refresh==="function"?refresh:route)();}}).catch(function(){});
+fetch("data/justice-partis.json",{cache:"no-cache"}).then(function(r){return r.ok?r.json():null;}).then(function(j){if(j&&j.partis){JUSTICE=j;if(/^(justice|cles)$/.test(hash()))(typeof refresh==="function"?refresh:route)();}}).catch(function(){});
 fetch("data/data.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
   ["an","eu","news","agenda","petitions"].forEach(function(k){DATA[k]=d[k]||[];});DATA.updated=d.updated;loaded=true;route();
   // Première ouverture, sur l'accueil seulement : un lien partagé vers un vote s'ouvre directement
