@@ -162,6 +162,7 @@ nav.tabs button{justify-self:center;width:68px;height:68px;margin-top:-32px;bord
 .steps i{flex:1;height:5px;border-radius:9px;background:rgba(255,255,255,.28)}
 .steps i.on{background:var(--prim)}
 .fhead{display:flex;align-items:center;justify-content:space-between;padding-block:8px;font-weight:800}
+.fr{display:flex;gap:8px}.ct{display:none}@media(max-width:374px){.fs .lg{display:none}.fs .ct{display:inline}}.fhead button.fs{width:auto;padding:0 16px;gap:8px;font-weight:900}
 .fhead button{width:48px;height:48px;border:0;border-radius:999px;background:rgba(255,255,255,.14);color:inherit;display:flex;align-items:center;justify-content:center}
 .fbody{flex:1;overflow:hidden auto;display:flex;flex-direction:column}
 .fcard{margin:auto 0;background:var(--surface);color:var(--ink);border-radius:30px;padding:24px 22px;display:flex;flex-direction:column;gap:14px;animation:in .22s ease-out}
@@ -417,7 +418,7 @@ function viewDeputes(){
   if(sel&&!q)h+=depRow(sel);
   if(q)return h+sec(pl(L.length,"député"))+(L.length?L.slice(0,80).map(depRow).join("")+(L.length>80?'<p class="note">Précisez la recherche pour voir la suite.</p>':""):empty("Aucun député ne correspond à cette recherche."));
   if(cur)return h+'<section class="card" id="gtop"><div class="row"><h2>'+swatch(esc(cur.g.couleur))+esc(cur.g.nom)+'</h2></div><p class="muted">'+pl(cur.n,"député")+' sur '+DEP.deputes.length+(cur.g.abr==="NI"?". Ils n'appartiennent à aucun groupe.":"")+'</p><button class="btn" data-act="grp" data-v="">Voir tous les groupes</button></section>'+L.map(depRow).join("");
-  return h+sec("Les groupes, de gauche à droite de la salle")+G.map(function(x){return '<button class="card link" data-act="grp" data-v="'+esc(x.g.abr)+'">'+swatch(esc(x.g.couleur))+'<span>'+esc(x.g.nom)+'<br><span class="small muted">'+pl(x.n,"député")+'</span></span>'+ic("next")+'</button>';}).join("")+
+  return h+direct()+sec("Les groupes, de gauche à droite de la salle")+G.map(function(x){return '<button class="card link" data-act="grp" data-v="'+esc(x.g.abr)+'">'+swatch(esc(x.g.couleur))+'<span>'+esc(x.g.nom)+'<br><span class="small muted">'+pl(x.n,"député")+'</span></span>'+ic("next")+'</button>';}).join("")+
    '<p class="note">Places, groupes et couleurs : Assemblée nationale (open data). En gris clair, les sièges libres.</p>';
 }
 function contactCard(d){
@@ -449,6 +450,7 @@ function viewElu(id){
 function lastDay(){var d=DATA.an[0]&&DATA.an[0].date;return DATA.an.filter(function(v){return v.date===d;});}
 function keyVote(){return DATA.an.filter(function(v){return isMajor(v)&&!isCensure(v);})[0]||DATA.an[0];}
 function tile(icon,t,sub,href){return '<a class="card tile" href="#'+href+'"><span class="ico">'+ic(icon)+'</span><b>'+t+'</b><span class="small muted clip">'+sub+'</span></a>';}
+function direct(){return linkCard("play","Le direct de l'Assemblée","Séances et commissions en vidéo","https://videos.assemblee-nationale.fr/direct.php",true);}
 function viewHome(){
   loadDep();
   var hr=new Date().getHours(),k=keyVote(),eu=DATA.eu[0],nx=nextSessions()[0],d=myDep(),seen=store("civitas-vu")===DATA.updated,dark=theme()==="dark";
@@ -461,7 +463,7 @@ function viewHome(){
   h+=tile("globe","Europe",eu?resWord(eu)+" : "+esc(parts(eu).t):"Les votes européens","europe");
   h+=tile("book","Comprendre","49.3, censure, navette : les mots expliqués","comprendre");
   h+='</div>';
-  h+=linkCard("ballot","Nos députés","Touchez l'hémicycle pour voir qui est qui","#deputes");
+  h+=linkCard("ballot","Nos députés","Touchez l'hémicycle pour voir qui est qui","#deputes")+direct();
   if(k)h+=sec("Le dernier grand vote","votes","Tous les votes")+voteCard(k);
   if(DATA.news.length)h+=sec("À la une","actus","Toute l'actu")+DATA.news.slice(0,4).map(newsCard).join("");
   return h;
@@ -505,7 +507,7 @@ function drawFlash(){
   var c=cards(),f=$("flash");fl.i=Math.max(0,Math.min(fl.i,c.length));var end=fl.i===c.length;
   if(end)store("civitas-vu",DATA.updated||"");
   f.innerHTML='<div class="steps" aria-hidden="true">'+c.map(function(_,i){return '<i'+(i<=fl.i?' class="on"':'')+'></i>';}).join("")+'</div>'+
-   '<div class="fhead"><span>'+(end?"Terminé":"Carte "+(fl.i+1)+" sur "+c.length)+'</span><button data-act="fclose" aria-label="Fermer">'+ic("no")+'</button></div>'+
+   '<div class="fhead"><span>'+(end?"Terminé":"Carte "+(fl.i+1)+" sur "+c.length)+'</span><span class="fr">'+(!end&&DATA.an.length?'<button class="fs" data-act="story">'+ic("film",20)+'<span><span class="lg">Partager en story</span><span class="ct">Story</span></span></button>':'')+'<button data-act="fclose" aria-label="Fermer">'+ic("no")+'</button></span></div>'+
    '<div class="fbody"><div class="fcard" tabindex="-1">'+(end?'<span class="tile"><span class="ico" style="width:72px;height:72px;background:var(--prim);color:var(--on-prim)">'+ic("yes",38)+'</span></span><h2>Vous êtes à jour</h2><p class="muted">Vous savez l\'essentiel de ce qui se passe à l\'Assemblée et en Europe. Les données changent chaque jour.</p>'+(DATA.an.length?'<button class="btn" data-act="story">'+ic("film")+'Partager en story</button>':''):c[fl.i]())+'</div></div>'+
    '<div class="ffoot">'+(fl.i?'<button class="btn back" data-act="fprev" aria-label="Carte précédente">'+ic("back")+'</button>':'')+'<button class="btn go"'+(fl.i?'':' style="grid-column:1/-1"')+' data-act="'+(end?"fclose":"fnext")+'">'+(end?"Retour à l'accueil":"Suivant")+'</button></div>';
   f.querySelector(".fcard").focus({preventScroll:true});
@@ -576,7 +578,7 @@ function viewUpcoming(){
     A.forEach(function(s){var day=fdate(s.iso,true);if(day!==last){last=day;h+='<h2 class="sec">'+up1(day)+'</h2>';}
       h+='<div class="card"><span class="small muted">'+new Date(s.iso).toLocaleTimeString("fr-FR",{hour:"2-digit",minute:"2-digit"})+'</span><div class="hl">'+s.items.map(function(it){return '<div style="padding:6px 0">'+esc(it.t)+(it.vote?' <span class="tag">Vote prévu</span>':'')+'</div>';}).join("")+'</div></div>';});
     if(!A.length)h+=empty("Aucune séance annoncée pour l'instant.");
-    return h+'<p class="note">Cet ordre du jour peut changer jusqu\'au dernier moment.</p>'+linkCard("cal","Agenda complet","Site de l'Assemblée","https://www.assemblee-nationale.fr/dyn/agenda",true);
+    return h+'<p class="note">Cet ordre du jour peut changer jusqu\'au dernier moment.</p>'+direct()+linkCard("film","LCP en direct","La chaîne parlementaire","https://lcp.fr/direct-lcp-5434",true)+linkCard("cal","Agenda complet","Site de l'Assemblée","https://www.assemblee-nationale.fr/dyn/agenda",true);
   }
   h+='<p class="muted">Au-delà de 100 000 signatures, une pétition est mise en ligne sur le site de l\'Assemblée. Au-delà de 500 000, venues d\'au moins 30 départements ou collectivités d\'outre-mer, un débat en séance devient possible.</p>';
   h+=DATA.petitions.map(function(p){var has=p.n!=null;return '<a class="card" href="'+url(p.u)+'" target="_blank" rel="noopener"><span class="row"><span class="tag">'+esc(p.cat)+'</span>'+(p.end?'<span class="small muted">Jusqu\'au '+fdate(p.end)+'</span>':'')+'</span><span class="title">'+esc(p.t)+'</span>'+(has?'<div class="bar"><i class="p" style="width:'+Math.min(100,p.n/1000).toFixed(1)+'%"></i></div><span class="small muted">'+pl(p.n,"signature")+' sur 100 000</span>':'')+'</a>';}).join("")||empty("La liste des pétitions n'est pas disponible ici pour le moment.");
@@ -856,7 +858,7 @@ function clipReady(me,blob,ext){
   me.done=true;me.url=URL.createObjectURL(blob);
   me.file=new File([blob],"hemiclair-"+me.name+"."+ext,{type:blob.type});
   var can=false;try{can=!!(navigator.canShare&&navigator.canShare({files:[me.file]}));}catch(e){}
-  $("clipMsg").textContent=ext==="png"?"Ce navigateur ne sait pas créer de vidéo. Voici une image à partager.":"Votre vidéo est prête. Elle n'a pas de son : ajoutez votre voix ou une musique en la publiant.";
+  $("clipMsg").textContent=ext==="png"?"Ce navigateur ne sait pas créer de vidéo. Voici une image à partager.":"Votre vidéo est prête. "+(can?"Touchez « Partager », puis Instagram ou une autre appli. ":"Enregistrez-la, puis publiez-la depuis votre téléphone. ")+"Elle n'a pas de son : ajoutez votre voix ou une musique en la publiant.";
   $("clipActs").innerHTML=(can?'<button class="btn go" data-act="clipshare">Partager</button>':'')+'<a class="btn'+(can?'':' go')+'" href="'+me.url+'" download="'+esc(me.file.name)+'">Enregistrer</a>';
   if(ext==="png")return;
   var vd=document.createElement("video"),cv=$("clip").querySelector("canvas");
