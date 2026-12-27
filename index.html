@@ -369,10 +369,13 @@ function nextSessions(){return DATA.agenda.filter(function(s){return new Date(s.
 // ---------- mon député ----------
 var DEP=null,dst={loading:false,failed:false,dep:"",q:"",choosing:false};
 var POS={P:"Pour",C:"Contre",A:"Abstention",N:"Non-votant","-":"N'a pas pris part"};
+// Redessiner la page ferme la vidéo en préparation : on attend qu'elle soit fermée
+var later=false;
+function refresh(){if(clip)later=true;else route();}
 function loadDep(){
   if(DEP||dst.loading||dst.failed)return;dst.loading=true;
   fetch("data/deputes.json",{cache:"no-cache"}).then(function(r){if(!r.ok)throw 0;return r.json();})
-   .then(function(d){DEP=d;}).catch(function(){dst.failed=true;}).then(function(){dst.loading=false;route();if(!$("flash").hidden)drawFlash();});
+   .then(function(d){DEP=d;}).catch(function(){dst.failed=true;}).then(function(){dst.loading=false;refresh();if(!$("flash").hidden)drawFlash();});
 }
 function myDep(){var id=store("civitas-depute");return id&&DEP?DEP.deputes.filter(function(d){return d.id===id;})[0]:null;}
 function posOf(d,id){if(!d)return null;var i=DEP.scrutins.indexOf(id);return i<0?null:d.v.charAt(i)||"-";}
@@ -398,7 +401,7 @@ function viewDepute(){
 
 // ---------- nos députés : qui est qui, à sa vraie place ----------
 var SEATS=null,gst={g:"",id:"",q:"",loading:false};
-function loadSeats(){if(SEATS||gst.loading)return;gst.loading=true;fetch("data/sieges.json").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(s){SEATS=s;}).catch(function(){}).then(function(){if(!SEATS)return;gst.loading=false;if(/^(deputes|aujourdhui|vote-.*)$/.test(hash()))route();if(!$("flash").hidden)drawFlash();});}
+function loadSeats(){if(SEATS||gst.loading)return;gst.loading=true;fetch("data/sieges.json").then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(s){SEATS=s;}).catch(function(){}).then(function(){if(!SEATS)return;gst.loading=false;if(/^(deputes|aujourdhui|vote-.*)$/.test(hash()))refresh();if(!$("flash").hidden)drawFlash();});}
 function groupsLR(){ // de gauche à droite, comme sur le plan de la salle ; les non-inscrits à la fin
   var L=(DEP&&DEP.groupes||[]).map(function(g){var m=DEP.deputes.filter(function(d){return d.g===g.abr;}),x=m.map(function(d){return SEATS&&SEATS[d.place]?SEATS[d.place][0]:0;}).sort(function(a,b){return a-b;});return {g:g,n:m.length,x:g.abr==="NI"?1e4:x[x.length>>1]||0};});
   return L.sort(function(a,b){return a.x-b.x;});
@@ -893,7 +896,7 @@ function shareClip(){
 }
 function closeClip(){
   var me=clip;if(!me)return;clip=null;if(me.stop&&!me.done)me.stop();if(me.url)URL.revokeObjectURL(me.url);
-  $("clip").hidden=true;$("clip").innerHTML="";app.inert=$("nav").inert=false;if(me.from&&me.from.isConnected)me.from.focus();
+  $("clip").hidden=true;$("clip").innerHTML="";app.inert=$("nav").inert=false;if(me.from&&me.from.isConnected)me.from.focus();if(later){later=false;route();}
 }
 // Un onglet caché fige l'animation : on recommence au retour pour ne pas livrer une vidéo abîmée
 document.addEventListener("visibilitychange",function(){
