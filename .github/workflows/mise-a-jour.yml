@@ -4,6 +4,9 @@ on:
   schedule:
     # Tous les jours à 4 h 30 UTC (5 h 30 à Paris en hiver, 6 h 30 en été)
     - cron: "30 4 * * *"
+    # Deux passages de nuit : GitHub démarre souvent avec plusieurs heures de retard
+    - cron: "17 22 * * *"
+    - cron: "17 1 * * *"
   # Permet aussi de lancer le robot à la main depuis l'onglet « Actions »
   workflow_dispatch:
 
