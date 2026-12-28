@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:07:02.525Z",
+ "updated": "2026-12-28T08:19:39.165Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,13 @@
  ],
  "news": [
   {
+   "iso": "2026-12-28T08:09:56.000Z",
+   "src": "LCP",
+   "t": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte",
+   "u": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-24T07:20:13.000Z",
    "src": "LCP",
    "t": "Faut-il baisser d’urgence le déficit ? Ce qu'en pensent les candidats à la présidentielle",
@@ -8070,13 +8077,6 @@
    "t": "David Lisnard, Marine Le Pen, Ségolène Royal… Les phrases politiques distinguées comme les plus drôles de 2026",
    "u": "https://lcp.fr/actualites/david-lisnard-marine-le-pen-segolene-royal-les-phrases-politiques-distinguees-comme-les",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-16T07:08:53.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: ce que Marine Le Pen peut espérer de la Cour de cassation ce mercredi",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-ce-que-marine-le-pen-peut-esperer-de-la-cour-de-cassation-ce",
-   "tag": "Présidentielle"
   }
  ],
  "agenda": [
