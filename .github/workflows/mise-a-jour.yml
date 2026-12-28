@@ -42,8 +42,15 @@ jobs:
         run: node scripts/update.mjs
 
       - name: Mettre à jour les totaux par parti (sans aucun nom)
+        id: justice
         continue-on-error: true
         run: node scripts/justice-partis.mjs
+
+      - name: Noter quelles sources ont répondu
+        continue-on-error: true
+        env:
+          JUSTICE: ${{ steps.justice.outcome }}
+        run: node scripts/sante.mjs noter
 
       - name: Enregistrer les nouvelles données
         run: |
@@ -51,5 +58,26 @@ jobs:
           git config user.email "civitas-robot@users.noreply.github.com"
           git add data/data.json data/deputes.json 2>/dev/null || git add data/data.json
           git add data/justice-partis.json 2>/dev/null || true
+          git add data/robot.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Mise à jour des données du $(date -u +%Y-%m-%d)"
           git push
+
+  # Une fois par jour : échoue si une source est en panne depuis plus de 3 jours.
+  # GitHub envoie alors un e-mail. Le site, lui, garde les dernières données reçues.
+  alerte:
+    name: Une source ne répond plus
+    needs: update
+    if: github.event.schedule == '30 4 * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Vérifier les sources
+        run: node scripts/sante.mjs alerte
