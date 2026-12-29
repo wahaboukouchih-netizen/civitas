@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T08:26:22.845Z",
+ "updated": "2026-12-29T12:55:56.491Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,27 @@
  ],
  "news": [
   {
+   "iso": "2026-12-29T12:09:14.000Z",
+   "src": "LCP",
+   "t": "Fiscalité sur les indemnités de licenciement, énergie solaire, \"taxe lapin\"... Le Conseil constitutionnel se prononcera ce mercredi sur le budget",
+   "u": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-29T09:47:04.000Z",
+   "src": "LCP",
+   "t": "Frappes sur Cuba: Donald Trump répond sèchement à Emmanuel Macron",
+   "u": "https://lcp.fr/actualites/frappes-sur-cuba-donald-trump-repond-sechement-a-emmanuel-macron-447430",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-29T08:35:58.000Z",
+   "src": "LCP",
+   "t": "L'ex-députée LR Véronique Louwagie nommée à la tête du conseil de la simplification pour les entreprises",
+   "u": "https://lcp.fr/actualites/l-ex-deputee-lr-veronique-louwagie-nommee-a-la-tete-du-conseil-de-la-simplification-pour",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-28T16:01:15.000Z",
    "src": "LCP",
    "t": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
@@ -8056,27 +8077,6 @@
    "t": "Interdiction des réseaux sociaux aux moins de 15 ans: ce que contient le texte présenté en Conseil des ministres",
    "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente",
    "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-17T08:16:42.000Z",
-   "src": "LCP",
-   "t": "\"Il faut qu'il y ait un rassemblement large\": François Hollande fixe ses conditions pour soutenir Raphaël Glucksmann",
-   "u": "https://lcp.fr/actualites/il-faut-qu-il-y-ait-un-rassemblement-large-francois-hollande-fixe-ses-conditions-pour",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-17T06:05:13.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: impôts, retraites, santé... Ce qui va changer pour vous l'année prochaine",
-   "u": "https://lcp.fr/actualites/budget-2027-impots-retraites-sante-ce-qui-va-changer-pour-vous-l-annee-prochaine-446923",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-16T20:50:31.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
-   "tag": "Institutions"
   }
  ],
  "agenda": [
