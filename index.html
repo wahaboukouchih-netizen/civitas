@@ -761,7 +761,7 @@ function viewMore(){
   return head("Plus")+linkCard("help","Comment ça marche","Tout ce que vous pouvez faire ici","#aide")+linkCard("film","Stories du jour","L'essentiel, les titres et les votes, à partager","#stories")+linkCard("user","Mon député","Ses votes, texte par texte","#depute")+linkCard("cal","À venir","Prochaines séances et pétitions","#avenir")+linkCard("news","Actus","Les derniers titres politiques","#actus")+
    sec("Couleurs")+'<div class="pals">'+PALS.map(function(p){return '<button class="card" data-act="pal" data-v="'+p[0]+'" aria-pressed="'+(pal()===p[0])+'"><span class="pv" style="background:'+p[2]+'"><i style="background:'+p[3]+'"></i><i style="background:'+p[4]+'"></i></span>'+p[1]+'</button>';}).join("")+'</div>'+
    sec("Réglages")+(pal()==="neon"?'<p class="note">Le thème Néon est toujours en mode nuit.</p>':'<button class="card link" data-act="theme">'+ic(dark?"sun":"moon")+'<span>'+(dark?"Passer en mode jour":"Passer en mode nuit")+'</span></button>')+'<button class="card link" data-act="bug">'+ic("flag")+'<span>Signaler un problème</span></button>'+
-   '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Confidentialité et sources","","confidentialite.html");
+   '<p class="note">Données : Assemblée nationale (open data), HowTheyVote.eu et flux des médias. Hémiclair n\'est pas une appli officielle et n\'est liée à aucun parti ni à aucune institution.</p>'+linkCard("doc","Politique de confidentialité et sources","","confidentialite.html");
 }
 
 // ---------- navigation ----------
