@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:34:40.683Z",
+ "updated": "2026-12-29T04:15:12.468Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,11 +7799,32 @@
  ],
  "news": [
   {
+   "iso": "2026-12-28T16:01:15.000Z",
+   "src": "LCP",
+   "t": "\"Moins de lois\", recours \"large\" aux ordonnances: David Lisnard précise sa vision de l'exercice du pouvoir",
+   "u": "https://lcp.fr/actualites/moins-de-lois-recours-large-aux-ordonnances-david-lisnard-precise-sa-vision-de-l",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-28T14:42:39.000Z",
+   "src": "LCP",
+   "t": "Plan eau, vie chère, éducation: Teddy Riner dévoile de premières mesures lors d'un meeting en Guadeloupe",
+   "u": "https://lcp.fr/actualites/plan-eau-vie-chere-education-teddy-riner-devoile-de-premieres-mesures-lors-d-un-meeting",
+   "tag": "Éducation"
+  },
+  {
    "iso": "2026-12-28T12:06:37.000Z",
    "src": "LCP",
    "t": "Cuba: Emmanuel Macron \"déplore\" une attaque américaine \"menée en violation du droit international\"",
    "u": "https://lcp.fr/actualites/cuba-emmanuel-macron-deplore-une-attaque-americaine-menee-en-violation-du-droit",
    "tag": "International"
+  },
+  {
+   "iso": "2026-12-28T10:15:25.000Z",
+   "src": "LCP",
+   "t": "Frappe \"unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+   "u": "https://lcp.fr/actualites/frappe-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+   "tag": "Politique"
   },
   {
    "iso": "2026-12-28T10:15:25.000Z",
@@ -8056,27 +8077,6 @@
    "t": "Présidentielle 2027: la Cour de cassation se penchera finalement bien sur le sort judiciaire de Marine Le Pen avant l'élection",
    "u": "https://lcp.fr/actualites/presidentielle-2027-la-cour-de-cassation-se-penchera-finalement-bien-sur-le-sort",
    "tag": "Institutions"
-  },
-  {
-   "iso": "2026-12-16T19:15:24.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: Sébastien Lecornu déclenche les deux derniers 49.3 de la séquence budgétaire",
-   "u": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-declenche-les-deux-derniers-493-de-la-sequence-budgetaire",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-16T18:47:45.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: David Lisnard remet la question de la \"déchéance de nationalité\" sur la table",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-david-lisnard-remet-la-question-de-la-decheance-de-nationalite-sur",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-16T16:33:03.000Z",
-   "src": "LCP",
-   "t": "Ni \"censure\", ni \"sanction\": le président de l'Arcom défend les nouvelles règles fixées aux créateurs de contenus pour la présidentielle",
-   "u": "https://lcp.fr/actualites/ni-censure-ni-sanction-le-president-de-l-arcom-defend-les-nouvelles-regles-fixees-aux",
-   "tag": "Présidentielle"
   }
  ],
  "agenda": [
@@ -8596,6 +8596,38 @@
      "t": "Suite de la discussion du projet de loi, adopté par le Sénat, relatif à la régulation de l’enseignement supérieur privé",
      "vote": false,
      "cat": "Éducation"
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31171",
+   "iso": "2027-01-18T15:00:00.000Z",
+   "items": [
+    {
+     "t": "Discussion de la proposition de loi, adoptée par le Sénat, visant à dématérialiser l’état civil des bénéficiaires de la protection internationale",
+     "vote": false,
+     "cat": "International"
+    },
+    {
+     "t": "Sous réserve de sa transmission, discussion du projet de loi, adopté par le Sénat, portant diverses dispositions relatives au secteur nucléaire",
+     "vote": false,
+     "cat": ""
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31172",
+   "iso": "2027-01-18T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Sous réserve de son dépôt, discussion du projet de loi encadrant l’accès des mineurs aux réseaux sociaux",
+     "vote": false,
+     "cat": ""
     }
    ]
   }
