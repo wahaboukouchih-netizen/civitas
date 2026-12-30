@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:55:56.491Z",
+ "updated": "2026-12-30T02:40:04.261Z",
  "status": {
   "an": "ok",
   "eu": "ok",
@@ -7799,6 +7799,20 @@
  ],
  "news": [
   {
+   "iso": "2026-12-29T17:41:33.000Z",
+   "src": "LCP",
+   "t": "Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement",
+   "u": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433",
+   "tag": "Budget"
+  },
+  {
+   "iso": "2026-12-29T16:58:01.000Z",
+   "src": "LCP",
+   "t": "L'expiration des cartes papier d'invalidité finalement repoussée à 2032",
+   "u": "https://lcp.fr/actualites/l-expiration-des-cartes-papier-d-invalidite-finalement-repoussee-a-2032-447432",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-29T12:09:14.000Z",
    "src": "LCP",
    "t": "Fiscalité sur les indemnités de licenciement, énergie solaire, \"taxe lapin\"... Le Conseil constitutionnel se prononcera ce mercredi sur le budget",
@@ -8063,20 +8077,6 @@
    "t": "Logement: construction et marché locatif, passoires énergétiques, rénovation urbaine... Que prévoit le projet de loi adopté à l'Assemblée?",
    "u": "https://lcp.fr/actualites/logement-construction-et-marche-locatif-passoires-energetiques-renovation-urbaine-que",
    "tag": "Logement"
-  },
-  {
-   "iso": "2026-12-17T11:51:32.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
-   "tag": "Sécurité et justice"
-  },
-  {
-   "iso": "2026-12-17T09:47:44.000Z",
-   "src": "LCP",
-   "t": "Interdiction des réseaux sociaux aux moins de 15 ans: ce que contient le texte présenté en Conseil des ministres",
-   "u": "https://lcp.fr/actualites/interdiction-des-reseaux-sociaux-aux-moins-de-15-ans-ce-que-contient-le-texte-presente",
-   "tag": "Politique"
   }
  ],
  "agenda": [
@@ -8626,6 +8626,53 @@
     },
     {
      "t": "Sous réserve de son dépôt, discussion du projet de loi encadrant l’accès des mineurs aux réseaux sociaux",
+     "vote": false,
+     "cat": ""
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31173",
+   "iso": "2027-01-19T14:00:00.000Z",
+   "items": [
+    {
+     "t": "Questions au Gouvernement",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion, sous réserve de son dépôt, du projet de loi encadrant l’accès des mineurs aux réseaux sociaux",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Sous réserve de sa transmission, discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
+     "vote": false,
+     "cat": ""
+    }
+   ]
+  },
+  {
+   "id": "RUANR5L17S2027IDS31174",
+   "iso": "2027-01-19T20:30:00.000Z",
+   "items": [
+    {
+     "t": "Suite de la discussion du projet de loi portant diverses dispositions relatives au secteur nucléaire",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Suite de la discussion, sous réserve de son dépôt, du projet de loi encadrant l’accès des mineurs aux réseaux sociaux",
+     "vote": false,
+     "cat": ""
+    },
+    {
+     "t": "Sous réserve de sa transmission, suite de la discussion du projet de loi de cohésion républicaine par la lutte contre le racisme et l'antisémitisme",
      "vote": false,
      "cat": ""
     }
