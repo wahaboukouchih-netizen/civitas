@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30T02:40:04.261Z",
+ "updated": "2026-12-30T08:00:30.022Z",
  "status": {
-  "an": "ok",
+  "an": "erreur",
   "eu": "ok",
   "news": "ok",
-  "agenda": "ok",
+  "agenda": "erreur",
   "petitions": "erreur"
  },
  "an": [
@@ -7799,6 +7799,13 @@
  ],
  "news": [
   {
+   "iso": "2026-12-30T06:00:17.000Z",
+   "src": "LCP",
+   "t": "Le site Internet de l’Assemblée nationale victime d’une cyberattaque",
+   "u": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-447444",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-29T17:41:33.000Z",
    "src": "LCP",
    "t": "Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement",
@@ -8070,13 +8077,6 @@
    "t": "La présomption d’usage légal des armes par les forces de l’ordre validée par le Conseil constitutionnel",
    "u": "https://lcp.fr/actualites/la-presomption-d-usage-legal-des-armes-par-les-forces-de-l-ordre-validee-par-le-conseil",
    "tag": "Institutions"
-  },
-  {
-   "iso": "2026-12-17T12:07:59.000Z",
-   "src": "LCP",
-   "t": "Logement: construction et marché locatif, passoires énergétiques, rénovation urbaine... Que prévoit le projet de loi adopté à l'Assemblée?",
-   "u": "https://lcp.fr/actualites/logement-construction-et-marche-locatif-passoires-energetiques-renovation-urbaine-que",
-   "tag": "Logement"
   }
  ],
  "agenda": [
