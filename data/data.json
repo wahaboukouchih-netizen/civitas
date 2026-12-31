@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:08:04.598Z",
+ "updated": "2026-12-31T02:37:23.810Z",
  "status": {
   "an": "erreur",
   "eu": "ok",
@@ -7799,6 +7799,20 @@
  ],
  "news": [
   {
+   "iso": "2026-12-30T19:01:12.000Z",
+   "src": "LCP",
+   "t": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée",
+   "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-le-conseil-constitutionnel-valide-l-essentiel-des-deux",
+   "tag": "Institutions"
+  },
+  {
+   "iso": "2026-12-30T17:40:13.000Z",
+   "src": "LCP",
+   "t": "\"Garantie émeutes\": l'ex-préfet Didier Lallement nommé membre de la commission dédiée",
+   "u": "https://lcp.fr/actualites/garantie-emeutes-l-ex-prefet-didier-lallement-nomme-membre-de-la-commission-dediee",
+   "tag": "Politique"
+  },
+  {
    "iso": "2026-12-30T10:02:01.000Z",
    "src": "LCP",
    "t": "Voici la liste des régions et des départements les plus et les moins peuplés de France",
@@ -7811,6 +7825,13 @@
    "t": "Sébastien Lecornu souhaite que le sujet du logement soit au cœur de la campagne présidentielle",
    "u": "https://lcp.fr/actualites/sebastien-lecornu-souhaite-que-le-sujet-du-logement-soit-au-coeur-de-la-campagne",
    "tag": "Logement"
+  },
+  {
+   "iso": "2026-12-30T06:00:17.000Z",
+   "src": "LCP",
+   "t": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
+   "u": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
+   "tag": "Politique"
   },
   {
    "iso": "2026-12-30T06:00:17.000Z",
@@ -8056,27 +8077,6 @@
    "t": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
    "u": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
    "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-18T09:10:56.000Z",
-   "src": "LCP",
-   "t": "Mobilisation du 19 décembre: le risque d'un \"17 octobre bis\"?",
-   "u": "https://lcp.fr/actualites/mobilisation-du-19-decembre-le-risque-d-un-17-octobre-bis-447101",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-18T07:43:53.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: le dépôt d'une procuration désormais soumis à une date limite",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-le-depot-d-une-procuration-desormais-soumis-a-une-date-limite-447100",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-18T06:05:02.000Z",
-   "src": "LCP",
-   "t": "Budget 2027: adoption définitive en vue, quatre motions de censure pour une journée décisive à l’Assemblée nationale",
-   "u": "https://lcp.fr/actualites/budget-2027-adoption-definitive-en-vue-quatre-motions-de-censure-pour-une-journee",
-   "tag": "Budget"
   }
  ],
  "agenda": [
