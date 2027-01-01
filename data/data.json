@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:37:34.260Z",
+ "updated": "2027-01-01T02:42:48.996Z",
  "status": {
   "an": "erreur",
   "eu": "ok",
@@ -7799,6 +7799,34 @@
  ],
  "news": [
   {
+   "iso": "2026-12-31T19:34:53.000Z",
+   "src": "LCP",
+   "t": "\"Le vote est un acte de résistance\": pour ses derniers vœux, Emmanuel Macron défend son bilan et appelle à l'unité face à 2027",
+   "u": "https://lcp.fr/actualites/le-vote-est-un-acte-de-resistance-pour-ses-derniers-voeux-emmanuel-macron-defend-son",
+   "tag": "Présidentielle"
+  },
+  {
+   "iso": "2026-12-31T18:02:09.000Z",
+   "src": "LCP",
+   "t": "Cyberattaques: les enquêteurs sur la piste d’un auteur commun, deux sites publics temporairement fermés",
+   "u": "https://lcp.fr/actualites/cyberattaques-les-enqueteurs-sur-la-piste-d-un-auteur-commun-deux-sites-publics",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-31T15:48:06.000Z",
+   "src": "LCP",
+   "t": "Piratage du site de l'Assemblée nationale: l'institution porte plainte, une enquête ouverte",
+   "u": "https://lcp.fr/actualites/piratage-du-site-de-l-assemblee-nationale-l-institution-porte-plainte-une-enquete",
+   "tag": "Politique"
+  },
+  {
+   "iso": "2026-12-31T13:24:20.000Z",
+   "src": "LCP",
+   "t": "La ministre Sabrina Roubache a démissionné du gouvernement",
+   "u": "https://lcp.fr/actualites/la-ministre-sabrina-roubache-a-demissionne-du-gouvernement-447462",
+   "tag": "Environnement"
+  },
+  {
    "iso": "2026-12-30T19:01:12.000Z",
    "src": "LCP",
    "t": "Budgets de l'Etat et de la Sécu: le Conseil constitutionnel valide l'essentiel des deux textes, la \"taxe lapin\" censurée",
@@ -8049,34 +8077,6 @@
    "t": "Budgets de l'État et de la Sécu: les deux textes définitivement adoptés après le rejet d'ultimes motions de censure à l'Assemblée",
    "u": "https://lcp.fr/actualites/budgets-de-l-etat-et-de-la-secu-les-deux-textes-definitivement-adoptes-apres-le-rejet-d",
    "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-18T19:47:08.000Z",
-   "src": "LCP",
-   "t": "Le budget de la Sécurité sociale définitivement adopté après le rejet d'ultimes motions de censure à l'Assemblée",
-   "u": "https://lcp.fr/actualites/le-budget-de-la-securite-sociale-definitivement-adopte-apres-le-rejet-d-ultimes-motions",
-   "tag": "Budget"
-  },
-  {
-   "iso": "2026-12-18T17:01:31.000Z",
-   "src": "LCP",
-   "t": "Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
-   "u": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
-   "tag": "Politique"
-  },
-  {
-   "iso": "2026-12-18T14:15:10.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: Yaël Braun-Pivet veut \"un vrai candidat du centre\" et exclut toute idée d'alliance avec le Rassemblement national",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-yael-braun-pivet-veut-un-vrai-candidat-du-centre-et-exclut-toute",
-   "tag": "Présidentielle"
-  },
-  {
-   "iso": "2026-12-18T10:43:02.000Z",
-   "src": "LCP",
-   "t": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
-   "u": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
-   "tag": "Présidentielle"
   }
  ],
  "agenda": [
