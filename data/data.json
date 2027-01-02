@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T07:50:05.770Z",
+ "updated": "2027-01-02T11:41:02.415Z",
  "status": {
   "an": "erreur",
   "eu": "ok",
@@ -7798,6 +7798,13 @@
   }
  ],
  "news": [
+  {
+   "iso": "2027-01-02T07:34:33.000Z",
+   "src": "LCP",
+   "t": "Cyberattaques, agenda législatif, présidentielle: les enjeux de la rentrée politique",
+   "u": "https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494",
+   "tag": "Présidentielle"
+  },
   {
    "iso": "2026-12-31T19:34:53.000Z",
    "src": "LCP",
